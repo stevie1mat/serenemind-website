@@ -136,7 +136,7 @@ export default async function ToolPage({
   };
 
   return (
-    <article className="tool-page">
+    <article className={`tool-page${tool.slug === "community" ? " tool-page-community" : ""}`}>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }}
@@ -146,7 +146,8 @@ export default async function ToolPage({
         <span aria-hidden="true">/</span>
         <span>{tool.category}</span>
       </nav>
-      <header className="tool-page-intro">
+      {tool.slug !== "community" && <header className="tool-page-intro">
+        <p className="eyebrow">{tool.category === "Women+" ? "Your wellbeing, your way" : "A little space for yourself"}</p>
         <h1>{tool.title}</h1>
         <p>{tool.description}</p>
         {tool.personal && (
@@ -154,9 +155,9 @@ export default async function ToolPage({
             <Lock size={14} aria-hidden="true" /> Saves in this browser only. No account.
           </p>
         )}
-      </header>
+      </header>}
       {Component ? <Component /> : <p className="muted">This tool is being prepared.</p>}
-      {(tool.intro || tool.steps) && (
+      {tool.slug !== "community" && (tool.intro || tool.steps) && (
         <details className="card more-details tool-help">
           <summary>How this tool works</summary>
           {tool.intro && <p className="tool-intro">{tool.intro}</p>}
@@ -169,8 +170,11 @@ export default async function ToolPage({
           )}
         </details>
       )}
-      <RelatedReading slug={tool.slug} />
-      <RelatedTools slugs={tool.related} />
+      {tool.slug !== "community" && <details className="quiet-disclosure tool-resources">
+        <summary>More guidance &amp; next steps</summary>
+        <RelatedReading slug={tool.slug} />
+        <RelatedTools slugs={tool.related} />
+      </details>}
     </article>
   );
 }

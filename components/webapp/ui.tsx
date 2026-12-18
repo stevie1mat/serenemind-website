@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { findTool } from "@/lib/workspace";
 import type { ProgressRecord } from "@/lib/local/types";
 import { useProgress } from "./LocalProgressProvider";
 
@@ -221,14 +222,7 @@ export function RelatedTools({ slugs }: { slugs: string[] }) {
       <div className="button-row">
         {slugs.map((slug) => (
           <Link key={slug} href={`/app/${slug}`} className="btn btn-secondary">
-            {slug === "backup"
-              ? "Backup & Restore"
-              : slug === "progress"
-                ? "My Progress"
-                : slug
-                    .split("-")
-                    .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
-                    .join(" ")}{" "}
+            {findTool(slug)?.title ?? slug}{" "}
             →
           </Link>
         ))}

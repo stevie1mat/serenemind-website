@@ -58,7 +58,7 @@ export function Workspace({ children }: { children: ReactNode }) {
       <nav className="workspace-nav" aria-label="Workspace navigation">
         <div className="container-page workspace-nav-inner">
           <div className="workspace-nav-links">
-            {WORKSPACE_NAV.filter(item => pathname !== "/app" || ["/app", "/app/progress", "/app/backup"].includes(item.href)).map((item) => (
+            {WORKSPACE_NAV.filter(item => ["/app", "/app/progress", "/app/backup"].includes(item.href)).map((item) => (
               <Link
                 key={item.href}
                 href={item.href}
@@ -68,6 +68,15 @@ export function Workspace({ children }: { children: ReactNode }) {
                 {item.label}
               </Link>
             ))}
+            <details className="workspace-switcher" key={pathname}>
+              <summary>Switch tool <span aria-hidden="true">⌄</span></summary>
+              <div className="workspace-switcher-menu">
+                {WORKSPACE_NAV.filter(item => !["/app", "/app/progress", "/app/backup"].includes(item.href)).map(item => <Link key={item.href} href={item.href} aria-current={pathname === item.href ? "page" : undefined}>{item.label}</Link>)}
+                <Link href="/app/cycle" aria-current={pathname === "/app/cycle" ? "page" : undefined}>Cycle journal</Link>
+                <Link href="/app/community" aria-current={pathname === "/app/community" ? "page" : undefined}>Support circle</Link>
+                <Link href="/app">Explore all tools →</Link>
+              </div>
+            </details>
           </div>
           <LocalStatusPill />
         </div>

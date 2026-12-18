@@ -322,7 +322,7 @@ export const workspaceTools: WorkspaceTool[] = [
     slug: "community",
     title: "Support Circle",
     category: "Calm & Care",
-    description: "A planned peer-support space. Not enabled yet while participation rules are being decided.",
+    description: "A future space for women to connect through shared experiences.",
     intro:
       "Community is a separate module from personal progress. Personal journals and saved entries are never included in a post.",
     steps: ["Read the planned participation rules below.", "Personal tools stay available with no sign-in.", "Check back when community participation is enabled."],
