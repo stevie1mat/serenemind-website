@@ -7,34 +7,32 @@ import { articles } from "@/lib/articles";
 import { siteConfig } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Women CBT Anxiety Articles",
+  title: "CBT Articles for Women — Mood, PMS & Anxiety",
   description:
-    "Evidence-based women CBT anxiety articles on thought reframing, breathing techniques, and practical mental wellness habits.",
+    "Practical CBT-informed articles on anxiety, thought spirals, breathing, sleep, confidence and women's wellbeing. Educational self-help, not a replacement for therapy.",
   keywords: [
-    "women cbt",
-    "cbt for women",
-    "women cbt articles",
-    "anxiety articles",
-    "cbt articles",
-    "anxiety relief guide",
-    "mental wellness resources",
+    "CBT articles",
+    "anxiety self-help articles",
+    "CBT for anxiety",
+    "cognitive behavioural therapy articles",
+    "women's wellbeing articles",
   ],
   alternates: {
     canonical: "/articles",
   },
   openGraph: {
-    title: "Women CBT Anxiety Articles | SereneMind",
+    title: "CBT Self-Help Articles | SereneMind CBT",
     description:
-      "Read practical women CBT guides on anxiety management, CBT skills, and daily mental wellness routines.",
+      "Practical CBT-informed guides on anxiety, thinking patterns, breathing, sleep and everyday wellbeing.",
     url: "/articles",
     type: "website",
     images: ["/opengraph-image"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Women CBT Anxiety Articles | SereneMind",
+    title: "CBT Self-Help Articles | SereneMind CBT",
     description:
-      "Practical women CBT anxiety guides designed for real daily use.",
+      "Practical CBT-informed guides on anxiety, thinking patterns, breathing, sleep and everyday wellbeing.",
     images: ["/twitter-image"],
   },
 };
@@ -42,7 +40,7 @@ export const metadata: Metadata = {
 const itemListSchema = {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  name: "SereneMind Women CBT Articles",
+  name: "SereneMind CBT Self-Help Articles",
   itemListElement: articles.map((article, index) => ({
     "@type": "ListItem",
     position: index + 1,
@@ -53,63 +51,67 @@ const itemListSchema = {
 
 export default function ArticlesPage() {
   return (
-    <main className="min-h-screen bg-background">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }}
-      />
+    <div className="page-shell" data-scene="garden">
       <Header />
-
-      <section className="container mx-auto max-w-5xl px-4 pb-20 pt-32">
-        <div className="mb-10">
-          <h1 className="mb-3 font-serif text-4xl font-bold text-foreground md:text-5xl">
-            Women CBT Anxiety Articles
-          </h1>
-          <p className="max-w-2xl text-base text-secondary-foreground md:text-lg">
-            Practical, research-aligned women CBT guides on anxiety relief, thought reframing,
-            breathing routines, and behavior change.
-          </p>
-        </div>
-
-        <div className="grid gap-5 md:grid-cols-2">
-          {articles.map((article) => (
-            <article
-              key={article.slug}
-              className="overflow-hidden rounded-2xl border border-accent/60 bg-white/80 shadow-sm"
-            >
-              <Link href={`/articles/${article.slug}`} className="block">
-                <Image
-                  src={article.imageSrc}
-                  alt={article.imageAlt}
-                  width={1200}
-                  height={630}
-                  sizes="(max-width: 768px) 100vw, 50vw"
-                  className="aspect-[16/9] h-auto w-full object-cover"
-                />
+      <main id="main-content">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema).replace(/</g, "\\u003c") }}
+        />
+        <section className="page-hero">
+          <div className="container-page">
+            <p className="eyebrow">CBT-informed reading</p>
+            <h1>CBT articles for women</h1>
+            <p>
+              Practical guides on anxiety, thinking patterns, breathing, sleep, confidence and women&apos;s
+              wellbeing. These articles are educational self-help and do not replace care from a qualified
+              professional.
+            </p>
+            <div className="button-row">
+              <Link href="/app" className="btn btn-primary">
+                Open free CBT tools
               </Link>
-              <div className="p-6">
-              <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-secondary-foreground">
-                {article.readTime}
-              </p>
-              <h2 className="mb-2 text-2xl font-semibold leading-snug text-foreground">
-                <Link href={`/articles/${article.slug}`} className="hover:underline">
-                  {article.title}
-                </Link>
-              </h2>
-              <p className="mb-5 text-sm text-secondary-foreground">{article.excerpt}</p>
-              <Link
-                href={`/articles/${article.slug}`}
-                className="inline-flex items-center rounded-full bg-foreground px-4 py-2 text-sm font-medium text-white transition hover:bg-foreground/90"
-              >
-                Read article
+              <Link href="/cbt" className="btn btn-secondary">
+                Read in-depth CBT guides
               </Link>
-              </div>
-            </article>
-          ))}
-        </div>
-      </section>
-
-      <Footer />
-    </main>
+            </div>
+          </div>
+        </section>
+        <section className="content-page">
+          <div className="container-page">
+            <div className="card" style={{marginBottom:24}}><h2>Find support for an everyday situation</h2><p>Explore practical guides and private worksheets across work, relationships, mental load and life changes.</p><Link className="btn btn-primary" href="/content-library">Browse articles and worksheets</Link></div>
+            <div className="guide-grid">
+              {articles.map((article) => (
+                <article key={article.slug} className="card guide-card" style={{ padding: 0, overflow: "hidden" }}>
+                  <Link href={`/articles/${article.slug}`} className="block">
+                    <Image
+                      src={article.imageSrc}
+                      alt={article.imageAlt}
+                      width={1200}
+                      height={630}
+                      sizes="(max-width: 768px) 100vw, 50vw"
+                      className="aspect-[16/9] h-auto w-full object-cover"
+                    />
+                  </Link>
+                  <div style={{ padding: 20, display: "flex", flexDirection: "column", gap: 8, flex: 1 }}>
+                    <p className="eyebrow" style={{ margin: 0 }}>
+                      {article.readTime}
+                    </p>
+                    <h2>
+                      <Link href={`/articles/${article.slug}`}>{article.title}</Link>
+                    </h2>
+                    <p className="muted small">{article.excerpt}</p>
+                    <Link href={`/articles/${article.slug}`} className="text-link-inline">
+                      Read article →
+                    </Link>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+      </main>
+      <Footer compact />
+    </div>
   );
 }

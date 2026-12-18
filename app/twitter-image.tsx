@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const runtime = "edge";
+export const dynamic = "force-static";
 export const size = {
   width: 1200,
   height: 630,
@@ -17,15 +17,15 @@ export default function TwitterImage() {
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          background: "linear-gradient(135deg, #fff7fa 0%, #fde4ec 55%, #f8d2df 100%)",
-          color: "#3c2430",
+          background: "linear-gradient(135deg, #fff6f8 0%, #fff0f3 50%, #fbcfe0 100%)",
+          color: "#5d3a45",
           padding: "56px",
-          fontFamily: "Inter, sans-serif",
+          fontFamily: "Outfit, Figtree, sans-serif",
         }}
       >
         <div
           style={{
-            display: "inline-flex",
+            display: "flex",
             alignItems: "center",
             gap: "12px",
             fontSize: 34,
@@ -36,7 +36,7 @@ export default function TwitterImage() {
             style={{
               width: 44,
               height: 44,
-              borderRadius: 999,
+              borderRadius: 12,
               display: "flex",
               alignItems: "center",
               justifyContent: "center",
@@ -51,19 +51,18 @@ export default function TwitterImage() {
         </div>
 
         <div style={{ display: "flex", flexDirection: "column", gap: "18px" }}>
-          <div style={{ fontSize: 72, fontWeight: 700, lineHeight: 1.05, maxWidth: "980px" }}>
-            Women CBT Anxiety Relief with AI Guidance
+          <div style={{ fontSize: 68, fontWeight: 700, lineHeight: 1.05, maxWidth: "1020px" }}>
+            CBT for women. Space for you.
           </div>
-          <div style={{ fontSize: 32, opacity: 0.85, maxWidth: "980px" }}>
-            Women-focused mood tracking, CBT exercises, and supportive AI check-ins.
+          <div style={{ fontSize: 30, color: "#6c4c58", maxWidth: "980px", lineHeight: 1.35 }}>
+            Anxiety check-ins, mood tracking and cycle-aware reflections.
+            No account needed. Your entries stay on your device.
           </div>
         </div>
 
-        <div style={{ fontSize: 24, opacity: 0.75 }}>serenemindcbt.com</div>
+        <div style={{ fontSize: 24, color: "#8e6e79" }}>serenemindcbt.com</div>
       </div>
     ),
-    {
-      ...size,
-    }
+    { ...size }
   );
 }

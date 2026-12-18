@@ -3,45 +3,45 @@ import Link from "next/link";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { freeTools } from "@/lib/tools";
+import { allWorkspaceTools, CATEGORIES } from "@/lib/workspace";
 import { siteConfig } from "@/lib/site";
 
 const toolsHubKeywords = Array.from(
   new Set([
     ...freeTools.flatMap((tool) => tool.keywords),
-    "women cbt",
-    "cbt for women",
-    "women cbt tools",
-    "women anxiety cbt tools",
+    "free online CBT tools",
+    "CBT exercises without signup",
+    "private CBT check-in",
   ])
 ).slice(0, 80);
 
 export const metadata: Metadata = {
-  title: "Free Women CBT Anxiety Tools",
+  title: "Free CBT Tools for Women — Mood, PMS & Anxiety",
   description:
-    "Try free interactive women CBT anxiety tools: job rejection reset, interview anxiety planner, and cycle mood insight check.",
+    "Try free CBT-informed self-help checks for anxiety, confidence, work stress, boundaries and women's wellbeing. Nothing you type is uploaded; open the webapp to save progress on your device.",
   keywords: toolsHubKeywords,
   alternates: {
     canonical: "/tools",
   },
   openGraph: {
-    title: "Free Women CBT Anxiety Tools",
+    title: "Free Online CBT Self-Help Tools | SereneMind CBT",
     description:
-      "Interactive women CBT tools for career stress, interview anxiety, and cycle-linked mood support.",
+      "Quick CBT-informed self-help checks for everyday stress, confidence and women's wellbeing. No account needed.",
     url: "/tools",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Free Women CBT Anxiety Tools",
+    title: "Free Online CBT Self-Help Tools | SereneMind CBT",
     description:
-      "Use these free interactive women CBT anxiety tools and continue in SereneMind CBT.",
+      "Quick CBT-informed self-help checks. No account needed; open the webapp to save progress on your device.",
   },
 };
 
 const itemListSchema = {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  name: "SereneMind Women CBT Free Tools",
+  name: "SereneMind CBT Free Self-Help Tools",
   itemListElement: freeTools.map((tool, index) => ({
     "@type": "ListItem",
     position: index + 1,
@@ -52,62 +52,72 @@ const itemListSchema = {
 
 export default function ToolsHubPage() {
   return (
-    <main className="min-h-screen bg-background">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }}
-      />
+    <div className="page-shell" data-scene="garden">
       <Header />
-
-      <section className="container mx-auto max-w-5xl px-4 pb-20 pt-32">
-        <div className="mb-10">
-          <h1 className="mb-3 font-serif text-4xl font-bold text-foreground md:text-5xl">
-            Free Women CBT Anxiety Tools
-          </h1>
-          <p className="max-w-3xl text-base text-secondary-foreground md:text-lg">
-            Use these women-focused CBT tools to get immediate insight and practical next steps for
-            anxiety, confidence, and cycle-linked mood patterns. Each tool ends with a personalized
-            result you can carry into the SereneMind app.
-          </p>
-        </div>
-
-        <div className="grid gap-5 md:grid-cols-3">
-          {freeTools.map((tool) => (
-            <article
-              key={tool.slug}
-              className="rounded-2xl border border-accent/70 bg-white/85 p-6 shadow-sm"
-            >
-              <h2 className="mb-2 text-2xl font-semibold text-foreground">
-                <Link href={`/tools/${tool.slug}`} className="hover:underline">
-                  {tool.shortTitle}
-                </Link>
-              </h2>
-              <p className="mb-5 text-sm text-secondary-foreground">{tool.description}</p>
-              <Link
-                href={`/tools/${tool.slug}`}
-                className="inline-flex items-center rounded-full bg-foreground px-4 py-2 text-sm font-medium text-white transition hover:bg-foreground/90"
-              >
-                Try this tool
+      <main id="main-content">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema).replace(/</g, "\\u003c") }}
+        />
+        <section className="page-hero">
+          <div className="container-page">
+            <p className="eyebrow">Quick self-help checks</p>
+            <h1>Free CBT tools for women</h1>
+            <p>
+              Simple checks for anxiety, confidence and women&apos;s wellbeing. Try one here, or open the
+              toolkit to save your progress privately.
+            </p>
+            <div className="button-row">
+              <Link href="/app" className="btn btn-primary">
+                Open free CBT tools
               </Link>
-            </article>
-          ))}
-        </div>
-
-        <section className="mt-12 rounded-2xl border border-accent/70 bg-white/85 p-6">
-          <h2 className="mb-3 text-2xl font-semibold text-foreground">Why these tools work</h2>
-          <p className="mb-3 text-secondary-foreground">
-            These tools use core CBT principles: identify the thought pattern, test assumptions,
-            regulate physical stress, and choose one practical action. This format helps reduce
-            emotional overload and supports better decisions under pressure.
-          </p>
-          <p className="text-secondary-foreground">
-            For deeper support, daily tracking, and AI-guided planning, continue in the SereneMind
-            CBT app after your result.
-          </p>
+              <Link href="/cbt" className="btn btn-secondary">
+                Learn about CBT
+              </Link>
+            </div>
+          </div>
         </section>
-      </section>
-
-      <Footer />
-    </main>
+        <section className="content-page">
+          <div className="container-page">
+            <details className="card tool-directory">
+              <summary>Personal tools that save on your device</summary>
+              {CATEGORIES.map(category => <section key={category}><h2>{category}</h2><ul className="directory-links">{allWorkspaceTools.filter(tool => tool.indexable && tool.category === category).map(tool => <li key={tool.slug}><Link href={`/app/${tool.slug}`}>{tool.title}</Link></li>)}</ul></section>)}
+            </details>
+            <div className="tool-grid">
+              {freeTools.map((tool) => (
+                <article key={tool.slug} className="card tool-card">
+                  <h2 style={{ margin: 0, fontSize: 22 }}>
+                    <Link href={`/tools/${tool.slug}`}>{tool.shortTitle}</Link>
+                  </h2>
+                  <p className="muted small">{tool.description}</p>
+                  <Link href={`/tools/${tool.slug}`} className="text-link-inline">
+                    Try this check →
+                  </Link>
+                </article>
+              ))}
+            </div>
+            <section className="card" style={{ marginTop: 24 }}>
+              <h2 className="card-title">How these checks fit with the webapp</h2>
+              <p className="muted">
+                These quick checks are educational self-help exercises based on CBT ideas: notice a pattern,
+                look at the evidence and choose one practical step. They are not a diagnosis or a treatment
+                plan. For deeper tools that save on your device, use the free webapp: mood and anxiety
+                check-ins, guided thought records, coping cards, courage ladders, goals, breathing and
+                women&apos;s wellness tools.
+              </p>
+              <div className="button-row">
+                <Link href="/app" className="btn btn-primary">
+                  Open free CBT tools
+                </Link>
+                <Link href="/app/backup" className="btn btn-secondary">
+                  Encrypted backup &amp; restore
+                </Link>
+              </div>
+            </section>
+          </div>
+        </section>
+      </main>
+      <Footer compact />
+    </div>
   );
 }

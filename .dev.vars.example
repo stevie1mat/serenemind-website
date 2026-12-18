@@ -1,0 +1,14 @@
+# Community module is disabled by default. Keep false until sign-in, rules and moderation are approved.
+COMMUNITY_ENABLED=false
+
+# Only needed if the community module is enabled later (separate SereneMind config, never Lampstand credentials)
+SESSION_SECRET=replace-with-random-32-byte-secret
+GOOGLE_CLIENT_ID=
+GOOGLE_CLIENT_SECRET=
+RESEND_API_KEY=
+EMAIL_FROM="SereneMind CBT <noreply@auth.serenemindcbt.com>"
+MODERATOR_TOKEN=
+
+# Optional Renne AI service (server-side only; never sent to browser)
+AI_API_KEY=
+AI_MODEL=

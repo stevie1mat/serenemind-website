@@ -9,7 +9,13 @@ export type ArticleFaq = {
   answer: string;
 };
 
+import { womenArticles } from "./women-articles";
+
 export type Article = {
+  seoTitle?: string;
+  sources?: {label: string; url: string}[];
+  relatedTools?: {label: string; href: string}[];
+  relatedArticles?: string[];
   slug: string;
   title: string;
   description: string;
@@ -27,8 +33,10 @@ export type Article = {
 };
 
 export const articles: Article[] = [
+  ...womenArticles,
   {
     slug: "cbt-for-anxiety-step-by-step",
+    seoTitle: "CBT for Anxiety: A Practical Daily Guide",
     title: "CBT for Anxiety: A Step-by-Step Guide You Can Use Daily",
     description:
       "Learn a practical CBT routine for anxiety relief. Follow a simple daily process to identify anxious thoughts, reframe them, and take helpful action.",
@@ -68,7 +76,7 @@ export const articles: Article[] = [
         heading: "Step 2: Rate intensity before doing anything",
         paragraphs: [
           "Rate anxiety from 0 to 10. This gives you a baseline and helps you see progress after you practice a tool.",
-          "Many people skip this, but it is one of the fastest ways to prove to yourself that skills are working.",
+          "A rating can help describe a change, but a lower number is not proof of treatment success and a higher number does not mean you have failed.",
         ],
       },
       {
@@ -120,6 +128,7 @@ export const articles: Article[] = [
   },
   {
     slug: "stop-anxiety-thought-spirals",
+    seoTitle: "How to Work Through Anxious Thought Spirals",
     title: "How to Stop Anxiety Thought Spirals Before They Take Over",
     description:
       "A practical guide to interrupt anxious rumination. Learn how to catch thought spirals early, regulate your body, and redirect to useful action.",
@@ -162,7 +171,7 @@ export const articles: Article[] = [
           "When your nervous system is activated, logic is harder to access. Use a brief regulation step before trying to think clearly.",
         ],
         bullets: [
-          "Do 4-7-8 breathing for 2 minutes.",
+          "Try a few gentle breaths at a comfortable pace, without forcing a deep breath or holding it.",
           "Name five things you can see and feel.",
           "Relax your jaw and lengthen your exhale.",
         ],
@@ -203,90 +212,104 @@ export const articles: Article[] = [
     ],
   },
   {
-    slug: "breathing-exercises-for-panic-and-anxiety",
-    title: "Breathing Exercises for Panic and Anxiety That Actually Help",
-    description:
-      "Learn simple breathing techniques for panic and anxiety, including 4-7-8 and paced breathing. Use these methods to reduce physical symptoms quickly.",
-    excerpt:
-      "Use short breathing protocols to lower panic intensity and regain control.",
-    imageSrc:
-      "https://images.pexels.com/photos/7520244/pexels-photo-7520244.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
-    imageAlt: "Woman practicing a breathing exercise with eyes closed",
-    imageCreditName: "Darina Belonogova",
-    imageCreditUrl: "https://www.pexels.com/photo/woman-doing-a-breathing-exercise-7520244/",
-    keywords: [
-      "breathing exercises for anxiety",
-      "panic attack breathing technique",
-      "4-7-8 breathing",
-      "how to calm anxiety fast",
-      "nervous system regulation",
-    ],
-    publishedAt: "2026-02-17T08:00:00.000Z",
-    updatedAt: "2026-02-17T08:00:00.000Z",
-    readTime: "6 min read",
-    sections: [
-      {
-        heading: "Why breathing works during anxiety",
-        paragraphs: [
-          "Anxiety increases heart rate, muscle tension, and shallow breathing. Slow, structured breathing signals safety to your nervous system and can reduce symptoms within minutes.",
-          "Breathing does not solve every cause of anxiety, but it helps you regain enough control to think clearly and choose the next step.",
-        ],
-      },
-      {
-        heading: "Method 1: 4-7-8 breathing",
-        paragraphs: [
-          "Inhale through your nose for 4 counts, hold for 7, exhale slowly for 8. Repeat for 4 rounds.",
-          "Keep your exhale soft and longer than your inhale. The long exhale is what helps downshift your stress response.",
-        ],
-      },
-      {
-        heading: "Method 2: Box breathing",
-        paragraphs: [
-          "Inhale for 4, hold for 4, exhale for 4, hold for 4. Repeat for 2 to 3 minutes.",
-          "This pattern is useful when your mind feels scattered and you need a steady rhythm.",
-        ],
-      },
-      {
-        heading: "Method 3: Extended exhale breathing",
-        paragraphs: [
-          "Inhale for 4 counts and exhale for 6 to 8 counts without holding. Continue for 2 to 5 minutes.",
-          "This is often the easiest option during panic because it has fewer steps.",
-        ],
-      },
-      {
-        heading: "Common mistakes that reduce results",
-        paragraphs: [
-          "Many people breathe too fast, force deep breaths, or stop after 20 seconds. Slow and gentle is better than intense.",
-        ],
-        bullets: [
-          "Do not force full lung breaths.",
-          "Keep shoulders relaxed and jaw unclenched.",
-          "Use a visible timer so you complete at least two minutes.",
-        ],
-      },
-      {
-        heading: "When to use each method",
-        paragraphs: [
-          "Use 4-7-8 for strong anxiety spikes. Use box breathing for focus before meetings or tasks. Use extended exhale when panic symptoms feel intense.",
-          "In SereneMind CBT, you can pair breathing with a quick check-in and thought reframing so physical and cognitive symptoms are addressed together.",
-        ],
-      },
-    ],
-    faq: [
-      {
-        question: "Can breathing stop a panic attack immediately?",
-        answer:
-          "It may not stop panic instantly, but it often lowers intensity and shortens recovery time when used early and consistently.",
-      },
-      {
-        question: "How often should I practice anxiety breathing?",
-        answer:
-          "Practice once or twice daily when calm, then use it during stress. Training in calm moments improves results under pressure.",
-      },
-    ],
-  },
+  "slug": "breathing-exercises-for-panic-and-anxiety",
+  "title": "Gentle Breathing Exercises for Anxiety: Finding a Comfortable Pace",
+  "seoTitle": "Breathing Exercises for Anxiety: A Gentle Guide",
+  "description": "Try gentle breathing for anxiety with clear pacing, no forced breaths and guidance on when to stop. Learn what a breathing timer can and cannot do.",
+  "excerpt": "A comfortable breath, a simple pace and permission to stop.",
+  "imageSrc": "https://images.pexels.com/photos/7520244/pexels-photo-7520244.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
+  "imageAlt": "Woman practising a gentle breathing exercise with her eyes closed",
+  "imageCreditName": "Darina Belonogova",
+  "imageCreditUrl": "https://www.pexels.com/photo/woman-doing-a-breathing-exercise-7520244/",
+  "keywords": [
+    "breathing exercises for anxiety",
+    "gentle breathing timer",
+    "paced breathing",
+    "breathing exercise without breath holds"
+  ],
+  "publishedAt": "2026-02-17T08:00:00.000Z",
+  "updatedAt": "2026-12-17T12:00:00.000Z",
+  "readTime": "4 min read",
+  "sections": [
+    {
+      "heading": "Start with comfort, not a target",
+      "paragraphs": [
+        "A breathing guide offers a rhythm to follow. It does not measure your breathing or tell you the right pace for your body. You can breathe naturally, pause or stop at any point.",
+        "Some people find a gentle breathing exercise useful during stress. It is not a guaranteed way to end panic, and it should not delay medical help for new or severe symptoms."
+      ]
+    },
+    {
+      "heading": "Try a gentle breath without holding",
+      "paragraphs": [
+        "Sit or stand in a supported position. Let your breath move comfortably rather than trying to fill your lungs as much as possible. If helpful, count slowly on the way in and again on the way out.",
+        "NHS stress-breathing guidance suggests counting up to five each way if comfortable, while noting you may not reach five at first. There is no need to force the count."
+      ]
+    },
+    {
+      "heading": "What the SereneMind pace buttons mean",
+      "paragraphs": [
+        "In the homepage guide, 3s / 3s means three seconds breathing in and three seconds breathing out. The other choices are 4s / 4s and 4s / 6s. None includes a breath hold. These are preset options, not personalised recommendations.",
+        "The circle expands during the inhale and contracts during the exhale. The outer ring tracks three complete breaths. Changing the pace resets the guide so you can begin again without switching halfway through a breath."
+      ]
+    },
+    {
+      "heading": "Make the guide work for you",
+      "paragraphs": [
+        "Choose a count only if it feels easy. Following the circle exactly is optional. If a slower rhythm makes you strain or feel short of air, return to natural breathing rather than trying harder.",
+        "If focusing on breathing feels uncomfortable, try looking around and naming a few things you can see. You can also step away from the exercise entirely."
+      ],
+      "bullets": [
+        "Avoid forced or unusually large breaths.",
+        "Pause when you need to. There is no minimum time to complete.",
+        "Stop if you feel dizzy, breathless or worse."
+      ]
+    },
+    {
+      "heading": "Breathing practice is not emergency care",
+      "paragraphs": [
+        "Do not assume chest pain, severe breathlessness or other concerning symptoms are caused by anxiety. Seek appropriate medical help; if you are in immediate danger, contact local emergency services.",
+        "For persistent anxiety or repeated panic symptoms, a qualified health professional can help assess what is happening and discuss suitable support. A browser timer cannot make that assessment."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is 4 seconds in and 6 seconds out correct for everyone?",
+      "answer": "No. It is one optional preset. Choose only a comfortable rhythm and return to natural breathing if the guide does not feel right."
+    },
+    {
+      "question": "Can this stop a panic attack immediately?",
+      "answer": "No breathing exercise can promise that. This is an optional self-help guide, not emergency care or a treatment guarantee."
+    },
+    {
+      "question": "Do I need to hold my breath?",
+      "answer": "No. The homepage guide uses inhale and exhale phases without breath holds."
+    }
+  ],
+  "sources": [
+    {
+      "label": "NHS — Breathing exercises for stress",
+      "url": "https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/"
+    }
+  ],
+  "relatedTools": [
+    {
+      "label": "Try the homepage breathing guide",
+      "href": "/"
+    },
+    {
+      "label": "Try a grounding exercise",
+      "href": "/app/quick-relief"
+    }
+  ],
+  "relatedArticles": [
+    "daily-mood-check-in-for-women",
+    "stop-anxiety-thought-spirals"
+  ]
+},
   {
     slug: "anxiety-journal-prompts-that-help",
+    seoTitle: "Anxiety Journal Prompts: Examples & Next Steps",
     title: "20 Anxiety Journal Prompts That Help You Reframe Faster",
     description:
       "Use these anxiety journal prompts to identify thought patterns, challenge fear-based beliefs, and build balanced responses you can reuse.",
@@ -382,6 +405,7 @@ export const articles: Article[] = [
   },
   {
     slug: "exposure-therapy-ladder-for-anxiety",
+    seoTitle: "Fear Ladder for Anxiety: A Gentle Starting Guide",
     title: "Exposure Therapy Ladder for Anxiety: Build Confidence Step by Step",
     description:
       "Create an exposure ladder to reduce avoidance and anxiety. Learn how to rank fears, choose starting steps, and track progress safely.",

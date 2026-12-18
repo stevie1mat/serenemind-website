@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "serenemind-webapp",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-09-29",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {"directory": "./out", "binding": "ASSETS", "html_handling": "drop-trailing-slash", "not_found_handling": "404-page", "run_worker_first": ["/api/*"]},
+  "vars": {"EMAIL_FROM": "SereneMind CBT <noreply@auth.serenemindcbt.com>", "COMMUNITY_ENABLED": "false"},
+  "d1_databases": [{"binding": "DB", "database_name": "serenemind", "database_id": "REPLACE_WITH_SERENEMIND_D1_ID", "migrations_dir": "migrations"}]
+}

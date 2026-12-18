@@ -1,25 +1,17 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Playfair_Display } from "next/font/google";
 import "./globals.css";
+import "./lampstand.css";
+import "./compact.css";
+import "./serene.css";
+import "./inner-theme.css";
 import { Toaster } from "sonner";
-import { cn } from "@/lib/utils";
 import { siteConfig } from "@/lib/site";
-
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-inter",
-});
-
-const playfair = Playfair_Display({
-  subsets: ["latin"],
-  variable: "--font-playfair",
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
     default: siteConfig.defaultTitle,
-    template: "%s | Women CBT | SereneMind CBT",
+    template: "%s | SereneMind CBT",
   },
   description: siteConfig.description,
   applicationName: siteConfig.name,
@@ -44,7 +36,7 @@ export const metadata: Metadata = {
         url: "/opengraph-image",
         width: 1200,
         height: 630,
-        alt: "SereneMind CBT app preview and anxiety support tools",
+        alt: "SereneMind CBT for women — private anxiety tools and mood tracking",
       },
     ],
   },
@@ -68,7 +60,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#f6e7ed",
+  themeColor: "#FFF0F3",
 };
 
 export default function RootLayout({
@@ -78,13 +70,31 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-        className={cn(
-          "min-h-screen bg-background font-sans antialiased",
-          inter.variable,
-          playfair.variable
-        )}
-      >
+      <head>
+        <link
+          rel="preload"
+          href="/fonts/figtree-400-normal.woff2"
+          as="font"
+          type="font/woff2"
+          crossOrigin="anonymous"
+        />
+        <link
+          rel="preload"
+          href="/fonts/outfit-500-normal.woff2"
+          as="font"
+          type="font/woff2"
+          crossOrigin="anonymous"
+        />
+      </head>
+      <body className="min-h-screen bg-background font-sans antialiased">
+        <a className="skip-link" href="#main-content">
+          Skip to content
+        </a>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({
+          "@context":"https://schema.org", "@graph":[
+            {"@type":"Organization","@id":`${siteConfig.url}/#organization`,name:siteConfig.name,url:siteConfig.url,logo:`${siteConfig.url}/icon.png`,sameAs:[siteConfig.playStoreUrl]},
+            {"@type":"WebSite","@id":`${siteConfig.url}/#website`,name:siteConfig.name,alternateName:"SereneMind CBT for Women",url:siteConfig.url,inLanguage:"en",publisher:{"@id":`${siteConfig.url}/#organization`}}
+          ]}).replace(/</g,"\\u003c")}} />
         {children}
         <Toaster />
       </body>

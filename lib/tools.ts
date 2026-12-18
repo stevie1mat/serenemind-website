@@ -82,7 +82,7 @@ export const freeTools: FreeTool[] = [
       "Use this CBT tool after a job rejection to identify emotional load, reframe self-talk, and get a practical next-step plan.",
     intro: [
       "Job rejection can trigger catastrophic thinking and confidence drops. This tool gives you a structured reset instead of a spiral.",
-      "You will get a result profile, immediate coping actions, and a next-step recommendation linked to the app.",
+      "You will get a result profile, immediate coping actions, and a next-step suggestion. For a deeper version that saves on your device, open the webapp.",
     ],
     keywords: ["job rejection anxiety", "cbt for job rejection", "how to deal with job rejection", "career confidence tool", "confidence after rejection"],
     ctaText: "Get full confidence plan in SereneMind",
@@ -106,7 +106,7 @@ export const freeTools: FreeTool[] = [
     keywords: ["interview anxiety help", "how to calm interview anxiety", "cbt interview preparation", "job interview confidence", "interview stress tool"],
     ctaText: "Save this interview plan in SereneMind",
     faq: [
-      { question: "Can I use this one day before an interview?", answer: "Yes. Even short focused reps can reduce anxiety and improve control." },
+      { question: "Can I use this one day before an interview?", answer: "Yes. A short, focused plan can help you feel more prepared. It does not guarantee how the interview will go." },
       { question: "Does this replace interview coaching?", answer: "No. It complements coaching by improving emotional regulation and execution." },
     ],
     questions: DEFAULT_QUESTIONS,
@@ -119,8 +119,8 @@ export const freeTools: FreeTool[] = [
     description:
       "Check how menstrual-cycle-related stress patterns may be affecting mood and anxiety, then get a practical daily plan.",
     intro: [
-      "Hormonal shifts can change emotional sensitivity and energy. This tool helps translate symptoms into useful action.",
-      "You get a same-day support profile and a clear next-step recommendation.",
+      "Notice your current mood and stress without assuming a cycle phase explains them. Your own observations matter more than a calendar prediction.",
+      "This one-off reflection does not identify a hormonal pattern. Use Cycle Reflections to keep notes over time, or discuss persistent symptoms with a clinician.",
     ],
     keywords: ["menstrual anxiety symptoms", "cycle mood tracker", "pms anxiety help", "women anxiety tool", "hormones and anxiety"],
     ctaText: "Track cycle and anxiety patterns in SereneMind",
@@ -137,13 +137,13 @@ export const freeTools: FreeTool[] = [
     shortTitle: "PMS Overwhelm Reset",
     description: "Quick tool for PMS emotional overload. Get immediate grounding steps and a simple recovery plan.",
     intro: [
-      "PMS overwhelm can amplify irritability, worry, and fatigue. This tool helps reduce overload before it escalates.",
-      "Use your result to prioritize energy protection, emotional regulation, and realistic daily goals.",
+      "If you feel overwhelmed before your period, use this reflection to describe what is happening and choose one manageable step.",
+      "Your answers are a snapshot of today, not a clinical scale or proof that hormones caused a feeling. If symptoms disrupt daily life or you suspect PMDD, speak with a qualified health professional.",
     ],
     keywords: ["pms overwhelm", "pms anxiety help", "how to calm pms mood swings", "premenstrual stress", "women mental health tool"],
     ctaText: "Open PMS support in SereneMind",
     faq: [
-      { question: "Is this only for severe PMS?", answer: "No. It helps at mild, moderate, and high symptom levels." },
+      { question: "Is this only for severe PMS?", answer: "No. You can reflect at any point, but severe or disruptive symptoms need professional support. This tool does not assess PMS severity." },
       { question: "Should I track results over time?", answer: "Yes. Tracking helps identify repeating patterns and better interventions." },
     ],
     questions: DEFAULT_QUESTIONS,
@@ -200,7 +200,7 @@ export const freeTools: FreeTool[] = [
     keywords: ["work boundary script", "assertive communication at work", "people pleasing anxiety", "work stress boundaries", "women workplace anxiety"],
     ctaText: "Save boundary scripts in SereneMind",
     faq: [
-      { question: "Will this write full scripts?", answer: "This version gives your boundary profile and action framework. In-app tools provide deeper script support." },
+      { question: "Will this write full scripts?", answer: "This version gives your boundary profile and action framework. The webapp's Boundary Scripts tool helps you write and save your own scripts." },
       { question: "Can this help with manager conversations?", answer: "Yes. It is designed for workload, deadlines, and expectation-setting stress." },
     ],
     questions: DEFAULT_QUESTIONS,
@@ -238,7 +238,7 @@ export const freeTools: FreeTool[] = [
     keywords: ["social anxiety conversation", "how to stop social anxiety", "social anxiety planning tool", "conversation anxiety help", "overthinking after social events"],
     ctaText: "Track social confidence in SereneMind",
     faq: [
-      { question: "Will this remove social anxiety immediately?", answer: "It aims to reduce intensity and recovery time through structured practice." },
+      { question: "Will this remove social anxiety immediately?", answer: "It offers a structured way to prepare and reflect. It does not guarantee a particular outcome." },
       { question: "Can I use this for work networking?", answer: "Yes. It works well for networking, meetings, and difficult conversations." },
     ],
     questions: DEFAULT_QUESTIONS,
@@ -257,7 +257,7 @@ export const freeTools: FreeTool[] = [
     keywords: ["panic attack recovery", "panic episode help", "panic attack coping plan", "anxiety panic tool", "how to calm panic fast"],
     ctaText: "Open panic tools in SereneMind",
     faq: [
-      { question: "Can this stop panic instantly?", answer: "It may not stop panic immediately but can reduce intensity and speed recovery." },
+      { question: "Can this stop panic instantly?", answer: "It may not stop panic immediately. It offers steps to ride out the wave and reflect afterwards." },
       { question: "Should I seek medical care for severe symptoms?", answer: "Yes. New or severe symptoms should be medically evaluated." },
     ],
     questions: DEFAULT_QUESTIONS,
@@ -277,7 +277,7 @@ export const freeTools: FreeTool[] = [
     ctaText: "Build sleep plan in SereneMind",
     faq: [
       { question: "Can this help with insomnia?", answer: "It supports anxiety-related sleep disruption but is not a medical treatment plan." },
-      { question: "Should I do this nightly?", answer: "Yes. Repetition improves nervous-system predictability at bedtime." },
+      { question: "Should I do this nightly?", answer: "Many people find a consistent wind-down helpful. It is not a treatment for insomnia." },
     ],
     questions: DEFAULT_QUESTIONS,
     resultBands: makeBands("High Sleep-Anxiety Activation", "Moderate Sleep-Anxiety Activation", "Stable Night Routine"),
@@ -295,7 +295,7 @@ export const freeTools: FreeTool[] = [
     keywords: ["how to stop overthinking", "rumination anxiety help", "overthinking tool", "cbt overthinking", "anxious thought loops"],
     ctaText: "Break thought loops in SereneMind",
     faq: [
-      { question: "Will this stop thoughts completely?", answer: "No. It helps reduce loop duration and improve your recovery speed." },
+      { question: "Will this stop thoughts completely?", answer: "No. It offers a structured way to interrupt a loop and choose a next action." },
       { question: "Can I use this multiple times a day?", answer: "Yes. It is designed for repeated short interventions." },
     ],
     questions: DEFAULT_QUESTIONS,
@@ -486,7 +486,7 @@ export const freeTools: FreeTool[] = [
     ctaText: "Build boundary confidence in SereneMind",
     faq: [
       { question: "Can this help with family boundaries too?", answer: "Yes. The same framework applies across partners, family, and friends." },
-      { question: "What if setting boundaries increases anxiety first?", answer: "That is common. Structured practice usually improves confidence over time." },
+      { question: "What if setting boundaries increases anxiety first?", answer: "That is common. Some people find structured practice helps them feel more confident over time." },
     ],
     questions: DEFAULT_QUESTIONS,
     resultBands: makeBands("High Relationship Boundary Strain", "Moderate Relationship Boundary Strain", "Boundary Confidence Growth"),

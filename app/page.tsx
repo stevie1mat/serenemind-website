@@ -1,101 +1,211 @@
-import { Metadata } from "next";
+import type { Metadata } from "next";
+import Link from "next/link";
+import { ArrowUpRight, Lock, KeyRound, Leaf } from "lucide-react";
 import { Header } from "@/components/Header";
-import { Hero } from "@/components/Hero";
-import { Science } from "@/components/Science";
-import { Features } from "@/components/Features";
-import { HowItWorks } from "@/components/HowItWorks";
-import { Testimonials } from "@/components/Testimonials";
-import { FAQ } from "@/components/FAQ";
-import { Privacy } from "@/components/Privacy";
 import { Footer } from "@/components/Footer";
+import { BreathingMoment } from "@/components/landing/BreathingMoment";
+import { WebappPreview } from "@/components/landing/WebappPreview";
 import { siteConfig } from "@/lib/site";
-import { FreeToolsSection } from "@/components/FreeToolsSection";
 
 export const metadata: Metadata = {
-  alternates: {
-    canonical: "/",
+  title: {
+    absolute: siteConfig.defaultTitle,
   },
-};
-
-const softwareApplicationSchema = {
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  name: siteConfig.name,
-  applicationCategory: "HealthApplication",
-  operatingSystem: "iOS, Android",
   description: siteConfig.description,
-  offers: {
-    "@type": "Offer",
-    price: "0",
-    priceCurrency: "USD",
+  alternates: { canonical: "/" },
+  openGraph: {
+    title: siteConfig.defaultTitle,
+    description: siteConfig.supportingMessage,
+    url: "/",
+    type: "website",
   },
-  url: siteConfig.url,
+  twitter: {
+    card: "summary_large_image",
+    title: siteConfig.defaultTitle,
+    description: siteConfig.supportingMessage,
+  },
 };
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: [
-    {
-      "@type": "Question",
-      name: "Is my data private?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Your mental health data is encrypted and stored securely. We do not sell your personal information to third parties.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "What is CBT?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Cognitive Behavioral Therapy (CBT) is an evidence-based method that helps identify and reframe unhelpful thought patterns.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Is the app free to use?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Core features are free, including mood tracking and anxiety relief tools. Optional premium features may include deeper insights.",
-      },
-    },
-  ],
-};
+const homeFaq = [
+  { question: "Do I need an account?", answer: "No. Use the tools without signing in. Entries you save stay in this browser on your device." },
+  { question: "What if I clear my browser data?", answer: "Clearing site data or losing your device can erase your entries. Keep an encrypted backup somewhere safe. You’ll need its password to restore it." },
+  { question: "Is this a replacement for therapy?", answer: "No. These are educational self-help exercises, not diagnosis or treatment. A qualified professional can help you find the right support." },
+];
 
-const organizationSchema = {
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  name: siteConfig.name,
-  url: siteConfig.url,
-  email: siteConfig.email,
-};
+export default function HomePage() {
+  const appSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    name: siteConfig.name,
+    url: `${siteConfig.url}/app`,
+    description: siteConfig.supportingMessage,
+    applicationCategory: "HealthApplication",
+    audience: { "@type": "PeopleAudience", suggestedGender: "female" },
+    operatingSystem: "Any device with a modern web browser",
+    browserRequirements: "Requires JavaScript and browser storage for saving progress",
+    offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+    featureList: [
+      "Mood and anxiety check-ins",
+      "Guided CBT thought journal",
+      "Coping cards",
+      "Belief experiments",
+      "Courage ladders",
+      "Comfort-zone challenges",
+      "Goals and daily rituals",
+      "Guided breathing",
+      "Quick relief and grounding",
+      "Personal anchor plan",
+      "Anxiety practice plans",
+      "Learn library",
+      "Women's wellness tools",
+      "Encrypted backup and restore in the browser",
+    ],
+  };
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: homeFaq.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: { "@type": "Answer", text: item.answer },
+    })),
+  };
 
-export default function Home() {
   return (
-    <main className="flex min-h-screen flex-col bg-background">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareApplicationSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
-      />
+    <>
       <Header />
-      <Hero />
-      <Science />
-      <Features />
-      <FreeToolsSection />
-      <HowItWorks />
-      <Testimonials />
-      <FAQ />
-      <Privacy />
-      <Footer />
-    </main>
+      <main id="main-content">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(appSchema).replace(/</g, "\\u003c") }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, "\\u003c") }}
+        />
+
+        <section className="landing-hero scenic-hero" aria-labelledby="hero-heading">
+          <div className="hero-scenery" aria-hidden="true">
+            <svg viewBox="0 0 1392 752" preserveAspectRatio="xMidYMax slice" className="scenery-scene">
+              <defs>
+                <clipPath id="cloud-left"><rect x="60" y="45" width="440" height="190" rx="55" /></clipPath>
+                <clipPath id="cloud-right"><rect x="870" y="45" width="455" height="190" rx="55" /></clipPath>
+                <clipPath id="plants-left"><path d="M0 475 L95 475 L160 570 L350 752 H0Z" /></clipPath>
+                <clipPath id="plants-right"><path d="M1392 520 L1300 520 L1250 600 L1110 752 H1392Z" /></clipPath>
+                <mask id="still-landscape">
+                  <rect width="1392" height="752" fill="white" />
+                  <rect x="55" y="40" width="450" height="200" fill="black" />
+                  <rect x="865" y="40" width="465" height="200" fill="black" />
+                </mask>
+              </defs>
+              <rect width="1392" height="752" fill="#f9f4ee" />
+              <image href="/images/hero-landscape.webp" width="1392" height="752" mask="url(#still-landscape)" />
+              <g className="wind-cloud wind-cloud-left"><image href="/images/hero-landscape.webp" width="1392" height="752" clipPath="url(#cloud-left)" /></g>
+              <g className="wind-cloud wind-cloud-right"><image href="/images/hero-landscape.webp" width="1392" height="752" clipPath="url(#cloud-right)" /></g>
+              <g className="wind-plant wind-plant-left"><image href="/images/hero-landscape.webp" width="1392" height="752" clipPath="url(#plants-left)" /></g>
+              <g className="wind-plant wind-plant-right"><image href="/images/hero-landscape.webp" width="1392" height="752" clipPath="url(#plants-right)" /></g>
+            </svg>
+          </div>
+          <div className="hero-birds" aria-hidden="true">
+            {[0, 1, 2].map((bird) => (
+              <div key={bird} className={`hero-bird hero-bird-${bird}`}>
+                <svg viewBox="0 0 48 24" fill="none">
+                  <path className="bird-wing bird-wing-left" d="M24 17Q14 2 3 9" />
+                  <path className="bird-wing bird-wing-right" d="M24 17Q34 2 45 9" />
+                </svg>
+              </div>
+            ))}
+          </div>
+          <div className="container-page scenic-layout">
+            <div className="scenic-copy">
+              <p className="eyebrow">CBT designed for women</p>
+              <h1 className="hero-title" id="hero-heading">A calmer mind,<br /><span>one small step.</span></h1>
+              <p className="hero-lead">Free CBT tools for women navigating anxiety, overthinking and everyday overwhelm. Check in, track your mood and take one small step.</p>
+              <div className="button-row hero-actions">
+                <Link href="/app" className="btn btn-primary">Find your starting point <ArrowUpRight size={17} aria-hidden="true" /></Link>
+              </div>
+
+            </div>
+            <div className="hero-tool-panel">
+              <h2>Take a quiet moment.</h2>
+              <BreathingMoment />
+              <Link href="/app" className="hero-all-tools">Explore all tools <span aria-hidden="true">→</span></Link>
+            </div>
+          </div>
+        </section>
+
+        <section className="landing-section landing-section-tint preview-section" id="try">
+          <div className="container-page preview-center">
+            <div className="section-head">
+              <div>
+                                <h2 className="section-title">A quiet check-in, right here.</h2>
+                <p className="section-lead">
+                  Check in with yourself, or settle into your surroundings.
+                </p>
+              </div>
+            </div>
+            <WebappPreview />
+          </div>
+        </section>
+
+        <section className="quiet-section" id="progress">
+          <div className="container-page quiet-split">
+            <div className="quiet-copy">
+              <p className="eyebrow">Your space. Your pace.</p>
+              <h2>Your progress<br /><span>stays yours.</span></h2>
+              <p>Your entries stay in this browser. No account, no uploading your personal notes.</p>
+              <Link href="/privacy" className="quiet-link">How we protect your privacy <ArrowUpRight size={17} aria-hidden="true" /></Link>
+            </div>
+            <div className="quiet-panel">
+              <Lock className="quiet-feature-icon" size={28} aria-hidden="true" />
+              <h3>A little peace of mind.</h3>
+              <p>Keep a password-protected backup somewhere safe, so your progress can come with you.</p>
+              <Link href="/app/backup" className="quiet-action"><KeyRound size={18} aria-hidden="true" /> Backup &amp; restore <span aria-hidden="true">→</span></Link>
+              <p className="quiet-note">Clearing site data or losing your device can erase entries. We can’t recover a forgotten backup password.</p>
+            </div>
+          </div>
+        </section>
+
+        <section className="quiet-section" id="about-cbt">
+          <div className="container-page quiet-split quiet-split-reverse">
+            <div className="quiet-copy">
+              <p className="eyebrow">Made for your everyday</p>
+              <h2>Support for women.<br /><span>Through every season.</span></h2>
+              <p>Explore mood and cycle patterns, PMS overwhelm and life changes with CBT-informed reflections. Your experience leads the way.</p>
+              <Link href="/cbt/womens-wellbeing-and-cbt" className="quiet-link">Learn about CBT for women <ArrowUpRight size={17} aria-hidden="true" /></Link>
+              <p><Link href="/articles" className="quiet-link">Read mood and anxiety articles →</Link></p>
+            </div>
+            <div className="quiet-panel quiet-reflection">
+              <Leaf className="quiet-feature-icon" size={28} aria-hidden="true" />
+              <p className="quiet-reflection-prompt">A little space for what you’re carrying.</p>
+              <p>Cycle reflections, perimenopause, postpartum and the everyday mental load.</p>
+              <Link href="/app?category=Women%2B" className="quiet-action">Explore women’s tools <span aria-hidden="true">→</span></Link>
+            </div>
+          </div>
+        </section>
+
+        <section className="quiet-section" id="faq">
+          <div className="container-page quiet-split">
+            <div className="quiet-copy">
+              <p className="eyebrow">A few helpful answers</p>
+              <h2>Feel at home<br /><span>before you start.</span></h2>
+              <p>These are educational self-help tools, not a replacement for professional care.</p>
+            </div>
+            <div className="quiet-questions">
+              {homeFaq.map(item => <details key={item.question}>
+                <summary>{item.question}<span aria-hidden="true">+</span></summary>
+                <p>{item.answer}</p>
+              </details>)}
+            </div>
+          </div>
+        </section>
+
+        <section className="quiet-finish container-page">
+          <h2>One small step is enough.</h2>
+          <Link href="/app" className="btn btn-primary">Find your starting point <ArrowUpRight size={17} aria-hidden="true" /></Link>
+        </section>
+      </main>
+      <Footer compact />
+    </>
   );
 }

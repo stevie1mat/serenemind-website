@@ -1,36 +1,58 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SereneMind CBT webapp
 
-## Getting Started
+**Your mind. Your progress. Your device.**
 
-First, run the development server:
+Free CBT tools in your browser. No account needed for personal tools. Save progress on your device and download an encrypted backup whenever you choose.
+
+## What is here
+
+- **Landing site** (`app/page.tsx`): privacy-first positioning, live webapp preview, progress/backup walkthrough, CBT categories, women's wellness tools, CBT self-help limits, privacy/backup FAQs, final CTA.
+- **Webapp** (`app/app/**`): 22 personal CBT tools plus My Progress, Encrypted Backup & Restore, optional Renne AI and a disabled Support Circle module.
+- **Local-first storage** (`lib/local/**`): versioned IndexedDB database (`serenemind-progress`, v2 with migrations), honest save/error states, cross-tab sync, merge/replace restore in one transaction.
+- **Encrypted backups** (`lib/local/backup.ts`): Web Crypto only — PBKDF2-HMAC-SHA-256 (600,000 iterations, random 16-byte salt), AES-256-GCM (fresh 12-byte IV, 128-bit tag, AAD-bound header), versioned `serenemind-encrypted-backup` v1 format. Password, key and contents never leave the browser.
+- **SEO content**: `/cbt` hub + 8 guides, preserved `/articles` and `/tools` URLs, sitemap, robots, canonicals, OG/Twitter images, JSON-LD. Private screens (`progress`, `backup`, `community`, `renne`, `account`, `delete-account`) are noindex and excluded from the sitemap.
+- **Worker** (`worker/index.ts`): optional Renne proxy with server-side API key; community/auth routes gated behind `COMMUNITY_ENABLED` (default false). No personal-progress upload API.
+
+## Local development
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev          # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Build, preview and checks
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run build        # static export to out/ (78 pages)
+npm run typecheck    # tsc --noEmit
+npm run lint         # eslint .
+npm test             # 33 unit/static/build-output tests (run build first for build-output tests)
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+To preview the static export locally, serve `out/` with a static server that maps extensionless URLs to `.html` files (for example `npx serve out` or a small Node server). `npm run preview:cloudflare` runs `wrangler dev` against `out/` and the worker.
 
-## Learn More
+## Privacy model
 
-To learn more about Next.js, take a look at the following resources:
+- Personal tool entries save in this browser's IndexedDB. They are not uploaded to our servers.
+- No account is needed to use tools, save progress, view history, or back up and restore.
+- Clearing site data or storage, losing the device, or private browsing can cause data loss. Clearing history or cached images alone does not necessarily delete progress.
+- We cannot recover local data or a forgotten backup password.
+- Hosting requests, optional AI requests and a future community module have separate data flows; see `/privacy`.
+- No advertising trackers, session replay or analytics that capture personal tool content.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Documentation
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- [`docs/feature-coverage.md`](docs/feature-coverage.md) — mobile-app feature to web implementation and verification status.
+- [`docs/test-results.md`](docs/test-results.md) — automated and browser verification results.
+- [`docs/external-configuration.md`](docs/external-configuration.md) — hosting, AI, community and env configuration still required.
+- [`docs/mindshift-research.md`](docs/mindshift-research.md) — competitor research notes and claims policy.
 
-## Deploy on Vercel
+## Not done here
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+No deployment, DNS changes, paid services, git push or production data changes. Community sign-in requirement is still an open decision before enabling that module.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Vercel production deployment
+
+The live `serenemindcbt.com` project is `serenemind-website` in the existing Vercel account, connected to this repository's `main` branch. A push to `main` starts its production deployment. The user explicitly authorized this release on 18 December 2026; that authorization supersedes the earlier local-only restriction for this release. The Cloudflare Worker configuration remains optional and is not the production deployment target.
+
+The expanded public content includes 260 everyday guides, 260 private reflection worksheets and 26 topic collections. Legacy draft URLs redirect to the finished article URLs through `vercel.json`.

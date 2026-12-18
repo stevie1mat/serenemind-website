@@ -1,3 +1,4 @@
+export const dynamic = "force-static";
 import { MetadataRoute } from "next";
 import { siteConfig } from "@/lib/site";
 
@@ -6,13 +7,13 @@ export default function manifest(): MetadataRoute.Manifest {
     name: siteConfig.name,
     short_name: siteConfig.shortName,
     description: siteConfig.description,
-    start_url: "/",
+    start_url: "/app",
     display: "standalone",
-    background_color: "#fff5f8",
-    theme_color: "#f6e7ed",
+    background_color: "#fff0f3",
+    theme_color: "#e06c88",
     icons: [
       {
-        src: "/icon",
+        src: "/icon.png",
         sizes: "32x32",
         type: "image/png",
       },

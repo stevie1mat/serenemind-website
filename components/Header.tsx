@@ -1,103 +1,150 @@
 "use client";
 
-import { motion } from "framer-motion";
-import { useEffect, useState } from "react";
-import { Menu, X } from "lucide-react";
-import { cn } from "@/lib/utils";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { useEffect, useRef, useState } from "react";
+import { Menu, X } from "lucide-react";
+import { BrandMark } from "@/components/BrandMark";
+
+const NAV = [
+  { href: "/app", label: "CBT tools" },
+  { href: "/cbt", label: "Learn CBT" },
+  { href: "/tools", label: "Free tools" },
+  { href: "/articles", label: "Articles" },
+  { href: "/privacy", label: "Privacy" },
+];
 
 export function Header() {
-    const [isScrolled, setIsScrolled] = useState(false);
-    const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const pathname = usePathname() || "/";
+  const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+  const closeRef = useRef<HTMLButtonElement>(null);
+  const menuButtonRef = useRef<HTMLButtonElement>(null);
 
-    // Change background opacity based on scroll
-    useEffect(() => {
-        const updateScroll = () => {
-            setIsScrolled(window.scrollY > 20);
-        };
-        window.addEventListener("scroll", updateScroll);
-        return () => window.removeEventListener("scroll", updateScroll);
-    }, []);
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 8);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
-    return (
-        <header
-            className={cn(
-                "fixed top-0 left-0 right-0 z-50 transition-all duration-300 ease-in-out",
-                isScrolled
-                    ? "bg-white/80 backdrop-blur-md shadow-sm border-b border-gray-100 py-4"
-                    : "bg-transparent py-6"
-            )}
-        >
-            <div className="container mx-auto px-4 md:px-6">
-                <div className="flex items-center justify-between">
-                    <div className="flex items-center">
-                        <Link href="/" className="text-2xl font-serif font-bold text-foreground">
-                            SereneMind
-                        </Link>
-                    </div>
+  useEffect(() => {
+    setOpen(false);
+  }, [pathname]);
 
-                    {/* Desktop Navigation */}
-                    <nav className="hidden md:flex items-center gap-8">
-                        <Link href="/#features" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors">
-                            Features
-                        </Link>
-                        <Link href="/#science" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors">
-                            Science
-                        </Link>
-                        <Link href="/tools" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors">
-                            Tools
-                        </Link>
-                        <Link href="/articles" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors">
-                            Articles
-                        </Link>
-                        <Link href="/privacy" className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors">
-                            Privacy
-                        </Link>
-                        <Link href="/app" className="rounded-full bg-foreground text-background px-6 py-2.5 text-sm font-medium hover:bg-foreground/90 transition-colors">
-                            Download App
-                        </Link>
-                    </nav>
+  useEffect(() => {
+    if (!open) return;
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    closeRef.current?.focus();
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") {
+        setOpen(false);
+        menuButtonRef.current?.focus();
+      }
+    };
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [open]);
 
-                    {/* Mobile Menu Button */}
-                    <button
-                        className="md:hidden p-2 text-foreground"
-                        onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-                    >
-                        {isMobileMenuOpen ? <X /> : <Menu />}
-                    </button>
-                </div>
+  const isCurrent = (href: string) =>
+    href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(`${href}/`);
+
+  return (
+    <header className={`site-header ${scrolled ? "is-scrolled" : ""}`}>
+      <div className="container-page header-inner">
+        <Link href="/" className="brand" aria-label="SereneMind CBT home">
+          <BrandMark />
+          <span>
+            Serene<span className="brand-accent">Mind</span>
+            <small>CBT tools that stay yours</small>
+          </span>
+        </Link>
+
+        <nav className="site-nav" aria-label="Main navigation">
+          {NAV.map((item) => (
+            <Link
+              key={item.href}
+              href={item.href}
+              className="nav-link"
+              aria-current={isCurrent(item.href) ? "page" : undefined}
+            >
+              {item.label}
+            </Link>
+          ))}
+        </nav>
+
+        <div className="header-actions">
+          <Link href="/app" className="btn btn-primary header-cta">
+            Open free CBT tools
+          </Link>
+          <button
+            ref={menuButtonRef}
+            type="button"
+            className="menu-toggle"
+            aria-label={open ? "Close menu" : "Open menu"}
+            aria-expanded={open}
+            aria-controls="mobile-nav"
+            onClick={() => setOpen((value) => !value)}
+          >
+            {open ? <X aria-hidden="true" size={20} /> : <Menu aria-hidden="true" size={20} />}
+          </button>
+        </div>
+      </div>
+
+      {open && (
+        <div className="mobile-sheet-root">
+          <div
+            className="mobile-sheet-backdrop"
+            aria-hidden="true"
+            onClick={() => setOpen(false)}
+          />
+          <div
+            id="mobile-nav"
+            className="mobile-nav"
+            role="dialog"
+            aria-modal="true"
+            aria-label="Menu"
+          >
+            <div className="mobile-nav-head">
+              <span className="mobile-nav-title">Menu</span>
+              <button
+                ref={closeRef}
+                type="button"
+                className="mobile-nav-close"
+                aria-label="Close menu"
+                onClick={() => setOpen(false)}
+              >
+                <X aria-hidden="true" size={20} />
+              </button>
             </div>
-
-            {/* Mobile Menu Overlay */}
-            {isMobileMenuOpen && (
-                <motion.div
-                    initial={{ opacity: 0, y: -20 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0, y: -20 }}
-                    className="absolute top-full left-0 right-0 bg-white border-b border-gray-100 p-4 md:hidden shadow-lg"
+            <nav className="mobile-nav-inner" aria-label="Mobile navigation">
+              {NAV.map((item) => (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  className="mobile-nav-link"
+                  aria-current={isCurrent(item.href) ? "page" : undefined}
+                  onClick={() => setOpen(false)}
                 >
-                    <nav className="flex flex-col gap-4">
-                        <Link href="/#features" className="text-base font-medium text-muted-foreground hover:text-foreground p-2">
-                            Features
-                        </Link>
-                        <Link href="/#science" className="text-base font-medium text-muted-foreground hover:text-foreground p-2">
-                            Science
-                        </Link>
-                        <Link href="/tools" className="text-base font-medium text-muted-foreground hover:text-foreground p-2">
-                            Tools
-                        </Link>
-                        <Link href="/articles" className="text-base font-medium text-muted-foreground hover:text-foreground p-2">
-                            Articles
-                        </Link>
-                        <Link href="/privacy" className="text-base font-medium text-muted-foreground hover:text-foreground p-2">
-                            Privacy
-                        </Link>
-                        <Link href="/app" className="w-full rounded-full bg-foreground text-background px-6 py-3 text-sm font-medium hover:bg-foreground/90 transition-colors text-center">
-                            Download App
-                        </Link>
-                    </nav>
-                </motion.div>
-            )}
-        </header>
-    );
+                  {item.label}
+                </Link>
+              ))}
+            </nav>
+            <div className="mobile-nav-actions">
+              <Link href="/app/backup" className="btn btn-secondary" onClick={() => setOpen(false)}>
+                Backup &amp; restore
+              </Link>
+              <Link href="/app" className="btn btn-primary" onClick={() => setOpen(false)}>
+                Open free CBT tools
+              </Link>
+            </div>
+          </div>
+        </div>
+      )}
+    </header>
+  );
 }

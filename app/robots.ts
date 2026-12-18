@@ -1,4 +1,5 @@
-import { MetadataRoute } from "next";
+export const dynamic = "force-static";
+import type { MetadataRoute } from "next";
 import { siteConfig } from "@/lib/site";
 
 export default function robots(): MetadataRoute.Robots {
@@ -7,6 +8,15 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
+        disallow: [
+          "/app/progress",
+          "/app/backup",
+          "/app/community",
+          "/app/renne",
+          "/account",
+          "/delete-account",
+          "/api/",
+        ],
       },
     ],
     sitemap: `${siteConfig.url}/sitemap.xml`,

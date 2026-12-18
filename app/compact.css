@@ -1,0 +1,443 @@
+/*
+  Compact, tool-first layout refinements.
+  Less visible copy, larger tap targets, details for secondary information.
+*/
+
+.landing-section-tint {
+  background: var(--canvas);
+}
+
+/* Quick tool launcher */
+.quick-tool-grid {
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 16px;
+}
+
+.quick-tool-card {
+  padding: 20px;
+  gap: 8px;
+  margin-bottom: 0;
+}
+
+.quick-tool-icon {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius-control);
+  background: var(--action-soft);
+  color: var(--action-ink);
+}
+
+.quick-tool-card h3 {
+  margin: 4px 0 0;
+  font-size: 20px;
+}
+
+.quick-tool-card p {
+  flex: 1;
+  margin: 0;
+  font-size: 14px;
+}
+
+.quick-tool-card .tool-card-link {
+  margin-top: 4px;
+}
+
+/* Compact privacy strip */
+.privacy-strip {
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 16px;
+}
+
+.privacy-strip .pillar-card {
+  padding: 20px;
+  margin-bottom: 0;
+}
+
+.privacy-strip .pillar-card h3 {
+  font-size: 18px;
+}
+
+.privacy-strip .pillar-card p {
+  font-size: 14px;
+}
+
+/* Details blocks */
+.more-details {
+  margin-top: 16px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card-sm);
+  background: var(--card);
+  box-shadow: none;
+}
+
+.more-details summary {
+  cursor: pointer;
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.more-details[open] summary {
+  margin-bottom: 10px;
+}
+
+.more-details p {
+  margin: 8px 0 0;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.backup-note {
+  margin: 12px 0 0;
+}
+
+/* Category cards */
+.category-grid {
+  gap: 16px;
+}
+
+.category-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px;
+  margin-bottom: 0;
+}
+
+.category-card h3 {
+  margin: 2px 0 0;
+  font-size: 20px;
+}
+
+.category-card p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.category-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 4px 0 8px;
+}
+
+.category-links .tag {
+  height: auto;
+  padding: 5px 9px;
+  white-space: normal;
+  line-height: 1.3;
+  font-size: 12.5px;
+  color: var(--body);
+  background: var(--wash);
+  border: 1px solid var(--line);
+}
+
+.category-links .tag:hover {
+  background: var(--action-soft);
+  border-color: var(--action);
+  color: var(--action-ink);
+}
+
+.category-card .text-link-inline {
+  margin-top: auto;
+  font-size: 13.5px;
+}
+
+/* Women's tools: compact link grid */
+.women-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+}
+
+.women-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 52px;
+  padding: 12px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card-sm);
+  background: var(--card);
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--ink);
+  transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+
+.women-link:hover {
+  border-color: var(--action);
+  background: var(--action-soft);
+  color: var(--action-ink);
+}
+
+.women-link svg {
+  flex: 0 0 auto;
+  color: var(--action-ink);
+}
+
+/* CBT explanation */
+.cbt-copy {
+  margin-top: 12px;
+  line-height: 1.7;
+}
+
+.cbt-sources {
+  padding: 24px;
+  margin-bottom: 0;
+}
+
+.cbt-sources h3 {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+
+.cbt-sources .source-list {
+  margin-top: 0;
+}
+
+.cbt-sources .small {
+  margin: 12px 0 0;
+}
+
+/* FAQ: two compact columns on the landing page */
+.landing-section .faq-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 10px;
+  align-items: start;
+}
+
+.landing-section .faq-list details {
+  margin-bottom: 0;
+}
+
+/* Dashboard: compact, action-first */
+.dashboard-hero {
+  padding: 28px;
+  gap: 24px;
+  margin-bottom: 14px;
+}
+
+.dashboard-hero h1 {
+  margin-bottom: 8px;
+  font-size: clamp(32px, 4vw, 44px);
+}
+
+.dashboard-hero-copy > p:not(.eyebrow) {
+  margin: 0;
+  font-size: 15.5px;
+}
+
+.dashboard-hero-side {
+  padding: 20px;
+}
+
+.dashboard-hero-side h2 {
+  margin-bottom: 0;
+  font-size: 22px;
+}
+
+.dashboard-hero-side .eyebrow {
+  margin-bottom: 4px;
+}
+
+.quick-mood-row {
+  margin: 10px 0 0;
+}
+
+.dashboard-quick-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  margin: 14px 0 24px;
+}
+
+.quick-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card-sm);
+  background: var(--card);
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.quick-link:hover {
+  border-color: var(--line-strong);
+  background: var(--wash);
+}
+
+.quick-link span {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.quick-link strong {
+  font-family: var(--font-display);
+  font-size: 15.5px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.quick-link small {
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
+.quick-link svg {
+  flex: 0 0 auto;
+  color: var(--action-ink);
+}
+
+.dashboard .section-title {
+  font-size: clamp(26px, 3vw, 32px);
+}
+
+.privacy-details summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.privacy-details summary svg {
+  color: var(--action-ink);
+}
+
+.privacy-details .privacy-grid {
+  margin: 14px 0;
+}
+
+.privacy-details .privacy-grid h3 {
+  margin: 0 0 4px;
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.privacy-details .privacy-grid p {
+  margin: 0;
+}
+
+.extras-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+  margin: 14px 0;
+}
+
+.extras-details .mini-feature {
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card-sm);
+  background: var(--wash);
+  box-shadow: none;
+}
+
+.extras-details .mini-feature h3 {
+  margin: 0 0 4px;
+  font-size: 17px;
+}
+
+.extras-details .mini-feature p {
+  margin: 0;
+}
+
+.extras-details .mini-feature svg {
+  color: var(--action-ink);
+}
+
+.disabled-subscription {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+
+.disabled-subscription p {
+  margin: 0 0 8px;
+  color: var(--muted);
+}
+
+/* Tool pages: action first, help in details */
+.tool-page-intro {
+  margin-bottom: 16px;
+}
+
+.tool-page-intro h1 {
+  margin: 0 0 8px;
+}
+
+.tool-page-intro > p:not(.privacy-pill) {
+  margin: 0;
+}
+
+.tool-page-intro .privacy-pill {
+  margin-top: 8px;
+}
+
+.tool-help {
+  margin-top: 18px;
+}
+
+.tool-help .tool-intro {
+  margin: 12px 0 0;
+  font-size: 14.5px;
+  line-height: 1.7;
+}
+
+.tool-help .plain-list {
+  margin-top: 8px;
+}
+
+.optional-details {
+  margin: 0 0 16px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card-sm);
+  background: var(--wash);
+}
+
+.optional-details summary {
+  cursor: pointer;
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.optional-details[open] summary {
+  margin-bottom: 10px;
+}
+
+.optional-details .field {
+  margin-bottom: 0;
+}
+
+@media (max-width: 640px) {
+  .dashboard-hero {
+    padding: 22px;
+  }
+
+  .dashboard-quick-links {
+    grid-template-columns: 1fr;
+  }
+
+  .landing-section .faq-list {
+    grid-template-columns: 1fr;
+  }
+
+  .quick-tool-grid {
+    grid-template-columns: 1fr;
+  }
+}

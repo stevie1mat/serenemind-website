@@ -1,0 +1,4975 @@
+{
+  "pages": 621,
+  "sitemapUrls": 614,
+  "issues": [],
+  "rows": [
+    {
+      "path": "_not-found.html",
+      "title": "404: This page could not be found.",
+      "descriptionLength": 160,
+      "h1": 1,
+      "indexable": false,
+      "structuredBlocks": 1
+    },
+    {
+      "path": "about.html",
+      "title": "About SereneMind CBT & Our Editorial Approach | SereneMind CBT",
+      "descriptionLength": 129,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 1
+    },
+    {
+      "path": "account.html",
+      "title": "Your Account | SereneMind CBT",
+      "descriptionLength": 102,
+      "h1": 1,
+      "indexable": false,
+      "structuredBlocks": 1
+    },
+    {
+      "path": "app/anchor-plan.html",
+      "title": "Personal Anchor Plan | SereneMind CBT",
+      "descriptionLength": 97,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "app/anxiety-plan.html",
+      "title": "Anxiety Practice Plan | SereneMind CBT",
+      "descriptionLength": 76,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "app/backup.html",
+      "title": "Encrypted Backup & Restore | SereneMind CBT",
+      "descriptionLength": 93,
+      "h1": 1,
+      "indexable": false,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "app/boundary-scripts.html",
+      "title": "Boundary Scripts | SereneMind CBT",
+      "descriptionLength": 79,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "app/breathing.html",
+      "title": "Guided Breathing Timer — Free Online | SereneMind CBT",
+      "descriptionLength": 136,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "app/care-notes.html",
+      "title": "Appointment Preparation | SereneMind CBT",
+      "descriptionLength": 95,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "app/challenges.html",
+      "title": "Comfort-Zone Challenges | SereneMind CBT",
+      "descriptionLength": 86,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "app/check-in.html",
+      "title": "Mood Check-In for Women — Free & Private | SereneMind CBT",
+      "descriptionLength": 132,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "app/community.html",
+      "title": "Support Circle | SereneMind CBT",
+      "descriptionLength": 90,
+      "h1": 1,
+      "indexable": false,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "app/coping-cards.html",
+      "title": "Coping Cards | SereneMind CBT",
+      "descriptionLength": 67,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "app/cycle.html",
+      "title": "Cycle & Mood Journal for Women | SereneMind CBT",
+      "descriptionLength": 151,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "app/experiments.html",
+      "title": "Belief Experiments | SereneMind CBT",
+      "descriptionLength": 87,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "app/fear-ladder.html",
+      "title": "Courage Ladders | SereneMind CBT",
+      "descriptionLength": 78,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "app/goals.html",
+      "title": "Goals | SereneMind CBT",
+      "descriptionLength": 82,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "app/habits.html",
+      "title": "Daily Rituals | SereneMind CBT",
+      "descriptionLength": 74,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "app/journal.html",
+      "title": "CBT Thought Journal — Free Online Tool | SereneMind CBT",
+      "descriptionLength": 142,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "app/learn.html",
+      "title": "Learn Library | SereneMind CBT",
+      "descriptionLength": 76,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "app/life-stage-circles.html",
+      "title": "Life-Stage Circles | SereneMind CBT",
+      "descriptionLength": 89,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "app/life-stage.html",
+      "title": "Life-Stage Check-In | SereneMind CBT",
+      "descriptionLength": 95,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "app/perimenopause.html",
+      "title": "Perimenopause Toolkit | SereneMind CBT",
+      "descriptionLength": 88,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "app/postpartum.html",
+      "title": "Postpartum Pathway | SereneMind CBT",
+      "descriptionLength": 75,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "app/progress.html",
+      "title": "My Progress | SereneMind CBT",
+      "descriptionLength": 88,
+      "h1": 1,
+      "indexable": false,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "app/quick-relief.html",
+      "title": "Quick Relief | SereneMind CBT",
+      "descriptionLength": 83,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "app/relief-packs.html",
+      "title": "Women's Quick Relief Packs | SereneMind CBT",
+      "descriptionLength": 95,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "app/renne.html",
+      "title": "Optional AI Practice Companion | SereneMind CBT",
+      "descriptionLength": 100,
+      "h1": 1,
+      "indexable": false,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "app/thinking-traps.html",
+      "title": "Thinking Traps | SereneMind CBT",
+      "descriptionLength": 97,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "app.html",
+      "title": "Free CBT Tools for Women — Mood & Anxiety | SereneMind CBT",
+      "descriptionLength": 167,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 1
+    },
+    {
+      "path": "articles/anxiety-journal-prompts-that-help.html",
+      "title": "Anxiety Journal Prompts: Examples & Next Steps | SereneMind CBT",
+      "descriptionLength": 137,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 4
+    },
+    {
+      "path": "articles/appointments-asking-for-an-explanation-in-plain-language.html",
+      "title": "Asking for an explanation in plain language | SereneMind CBT",
+      "descriptionLength": 154,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/appointments-choosing-which-question-to-ask-first.html",
+      "title": "Choosing which question to ask first | SereneMind CBT",
+      "descriptionLength": 146,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/appointments-describing-how-a-symptom-affects-your-day.html",
+      "title": "Describing how a symptom affects your day | SereneMind CBT",
+      "descriptionLength": 160,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/appointments-feeling-nervous-in-a-waiting-room.html",
+      "title": "Feeling nervous in a waiting room | SereneMind CBT",
+      "descriptionLength": 127,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/appointments-following-up-on-a-question-afterwards.html",
+      "title": "Following up on a question afterwards | SereneMind CBT",
+      "descriptionLength": 150,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/appointments-keeping-appointment-notes-privately.html",
+      "title": "Keeping appointment notes privately | SereneMind CBT",
+      "descriptionLength": 169,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/appointments-not-feeling-heard-in-a-conversation.html",
+      "title": "Not feeling heard in a conversation | SereneMind CBT",
+      "descriptionLength": 145,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/appointments-wanting-a-support-person-at-a-visit.html",
+      "title": "Wanting a support person at a visit | SereneMind CBT",
+      "descriptionLength": 156,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/appointments-worrying-you-will-forget-a-detail.html",
+      "title": "Worrying you will forget a detail | SereneMind CBT",
+      "descriptionLength": 127,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/appointments-writing-down-a-concern-before-a-visit.html",
+      "title": "Writing down a concern before a visit | SereneMind CBT",
+      "descriptionLength": 129,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/body-kindness-a-changing-body-through-life-stages.html",
+      "title": "A changing body through life stages | SereneMind CBT",
+      "descriptionLength": 122,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/body-kindness-a-comment-about-your-appearance.html",
+      "title": "A comment about your appearance | SereneMind CBT",
+      "descriptionLength": 134,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/body-kindness-a-feed-full-of-appearance-advice.html",
+      "title": "A feed full of appearance advice | SereneMind CBT",
+      "descriptionLength": 126,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/body-kindness-avoiding-a-photo-with-friends.html",
+      "title": "Avoiding a photo with friends | SereneMind CBT",
+      "descriptionLength": 160,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/body-kindness-clothes-fitting-differently.html",
+      "title": "Clothes fitting differently | SereneMind CBT",
+      "descriptionLength": 137,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/body-kindness-comparing-your-body-with-an-edited-image.html",
+      "title": "Comparing your body with an edited image | SereneMind CBT",
+      "descriptionLength": 150,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/body-kindness-feeling-pressure-to-earn-a-meal.html",
+      "title": "Feeling pressure to earn a meal | SereneMind CBT",
+      "descriptionLength": 183,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/body-kindness-feeling-self-conscious-in-a-new-setting.html",
+      "title": "Feeling self-conscious in a new setting | SereneMind CBT",
+      "descriptionLength": 163,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/body-kindness-judging-yourself-for-needing-comfortable-shoes.html",
+      "title": "Judging yourself for needing comfortable shoes | SereneMind CBT",
+      "descriptionLength": 115,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/body-kindness-seeing-an-unflattering-photograph.html",
+      "title": "Seeing an unflattering photograph | SereneMind CBT",
+      "descriptionLength": 141,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/breathing-exercises-for-panic-and-anxiety.html",
+      "title": "Breathing Exercises for Anxiety: A Gentle Guide | SereneMind CBT",
+      "descriptionLength": 147,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 4
+    },
+    {
+      "path": "articles/caregiving-a-relative-questioning-your-approach.html",
+      "title": "A relative questioning your approach | SereneMind CBT",
+      "descriptionLength": 153,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/caregiving-asking-another-person-to-help.html",
+      "title": "Asking another person to help | SereneMind CBT",
+      "descriptionLength": 132,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/caregiving-comparing-care-with-another-household.html",
+      "title": "Comparing care with another household | SereneMind CBT",
+      "descriptionLength": 135,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/caregiving-explaining-your-capacity-to-others.html",
+      "title": "Explaining your capacity to others | SereneMind CBT",
+      "descriptionLength": 147,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/caregiving-feeling-alert-even-during-quiet-time.html",
+      "title": "Feeling alert even during quiet time | SereneMind CBT",
+      "descriptionLength": 190,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/caregiving-feeling-mixed-emotions-about-caring.html",
+      "title": "Feeling mixed emotions about caring | SereneMind CBT",
+      "descriptionLength": 135,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/caregiving-finding-time-for-an-appointment-of-your-own.html",
+      "title": "Finding time for an appointment of your own | SereneMind CBT",
+      "descriptionLength": 129,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/caregiving-having-to-change-your-own-plans.html",
+      "title": "Having to change your own plans | SereneMind CBT",
+      "descriptionLength": 142,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/caregiving-preparing-for-a-care-conversation.html",
+      "title": "Preparing for a care conversation | SereneMind CBT",
+      "descriptionLength": 135,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/caregiving-taking-a-break-from-a-caring-role.html",
+      "title": "Taking a break from a caring role | SereneMind CBT",
+      "descriptionLength": 167,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/cbt-for-anxiety-step-by-step.html",
+      "title": "CBT for Anxiety: A Practical Daily Guide | SereneMind CBT",
+      "descriptionLength": 148,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 4
+    },
+    {
+      "path": "articles/comparison-a-fitness-milestone-online.html",
+      "title": "A fitness milestone online | SereneMind CBT",
+      "descriptionLength": 159,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/comparison-a-friends-promotion.html",
+      "title": "A friend's promotion | SereneMind CBT",
+      "descriptionLength": 144,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/comparison-a-highly-productive-morning-routine-online.html",
+      "title": "A highly productive morning routine online | SereneMind CBT",
+      "descriptionLength": 109,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/comparison-a-sibling-receiving-praise.html",
+      "title": "A sibling receiving praise | SereneMind CBT",
+      "descriptionLength": 152,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/comparison-comparing-earnings-with-a-friend.html",
+      "title": "Comparing earnings with a friend | SereneMind CBT",
+      "descriptionLength": 137,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/comparison-comparing-parenting-choices.html",
+      "title": "Comparing parenting choices | SereneMind CBT",
+      "descriptionLength": 157,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/comparison-different-relationship-timelines.html",
+      "title": "Different relationship timelines | SereneMind CBT",
+      "descriptionLength": 139,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/comparison-feeling-envy-and-judging-yourself-for-it.html",
+      "title": "Feeling envy and judging yourself for it | SereneMind CBT",
+      "descriptionLength": 116,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/comparison-measuring-yourself-against-an-earlier-version-of-you.html",
+      "title": "Measuring yourself against an earlier version of you | SereneMind CBT",
+      "descriptionLength": 122,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/comparison-scrolling-through-polished-home-photos.html",
+      "title": "Scrolling through polished home photos | SereneMind CBT",
+      "descriptionLength": 141,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/cycle-reflection-a-cycle-app-predicting-your-mood.html",
+      "title": "A cycle app predicting your mood | SereneMind CBT",
+      "descriptionLength": 122,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/cycle-reflection-a-cycle-related-conversation-at-work.html",
+      "title": "A cycle-related conversation at work | SereneMind CBT",
+      "descriptionLength": 161,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/cycle-reflection-comparing-symptoms-with-a-friend.html",
+      "title": "Comparing symptoms with a friend | SereneMind CBT",
+      "descriptionLength": 129,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/cycle-reflection-explaining-a-need-for-a-quieter-day.html",
+      "title": "Explaining a need for a quieter day | SereneMind CBT",
+      "descriptionLength": 130,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/cycle-reflection-feeling-frustrated-while-keeping-cycle-notes.html",
+      "title": "Feeling frustrated while keeping cycle notes | SereneMind CBT",
+      "descriptionLength": 111,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/cycle-reflection-finding-tracking-makes-you-preoccupied.html",
+      "title": "Finding tracking makes you preoccupied | SereneMind CBT",
+      "descriptionLength": 148,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/cycle-reflection-forgetting-to-make-a-cycle-note.html",
+      "title": "Forgetting to make a cycle note | SereneMind CBT",
+      "descriptionLength": 141,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/cycle-reflection-interpreting-irritability-as-your-whole-personality.html",
+      "title": "Interpreting irritability as your whole personality | SereneMind CBT",
+      "descriptionLength": 141,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/cycle-reflection-noticing-a-harder-day-before-your-period.html",
+      "title": "Noticing a harder day before your period | SereneMind CBT",
+      "descriptionLength": 117,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/cycle-reflection-preparing-cycle-observations-for-an-appointment.html",
+      "title": "Preparing cycle observations for an appointment | SereneMind CBT",
+      "descriptionLength": 147,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/daily-mood-check-in-for-women.html",
+      "title": "Daily Mood Check-In for Women: A Simple Guide | SereneMind CBT",
+      "descriptionLength": 144,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 4
+    },
+    {
+      "path": "articles/decisions-asking-several-people-for-reassurance.html",
+      "title": "Asking several people for reassurance | SereneMind CBT",
+      "descriptionLength": 128,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/decisions-choosing-a-course-or-qualification.html",
+      "title": "Choosing a course or qualification | SereneMind CBT",
+      "descriptionLength": 165,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/decisions-choosing-between-two-reasonable-options.html",
+      "title": "Choosing between two reasonable options | SereneMind CBT",
+      "descriptionLength": 157,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/decisions-deciding-how-to-spend-a-free-afternoon.html",
+      "title": "Deciding how to spend a free afternoon | SereneMind CBT",
+      "descriptionLength": 143,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/decisions-leaving-a-decision-until-the-last-minute.html",
+      "title": "Leaving a decision until the last minute | SereneMind CBT",
+      "descriptionLength": 144,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/decisions-making-a-decision-that-others-dislike.html",
+      "title": "Making a decision that others dislike | SereneMind CBT",
+      "descriptionLength": 133,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/decisions-making-a-small-purchase-slowly.html",
+      "title": "Making a small purchase slowly | SereneMind CBT",
+      "descriptionLength": 118,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/decisions-revisiting-a-decision-after-new-information.html",
+      "title": "Revisiting a decision after new information | SereneMind CBT",
+      "descriptionLength": 123,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/decisions-saying-yes-before-checking-your-capacity.html",
+      "title": "Saying yes before checking your capacity | SereneMind CBT",
+      "descriptionLength": 104,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/decisions-turning-down-an-otherwise-good-opportunity.html",
+      "title": "Turning down an otherwise good opportunity | SereneMind CBT",
+      "descriptionLength": 123,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/exposure-therapy-ladder-for-anxiety.html",
+      "title": "Fear Ladder for Anxiety: A Gentle Starting Guide | SereneMind CBT",
+      "descriptionLength": 133,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 4
+    },
+    {
+      "path": "articles/family-expectations-a-family-question-about-your-life-timeline.html",
+      "title": "A family question about your life timeline | SereneMind CBT",
+      "descriptionLength": 147,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/family-expectations-a-relative-comparing-you-with-someone-else.html",
+      "title": "A relative comparing you with someone else | SereneMind CBT",
+      "descriptionLength": 135,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/family-expectations-being-expected-to-organise-every-gathering.html",
+      "title": "Being expected to organise every gathering | SereneMind CBT",
+      "descriptionLength": 151,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/family-expectations-choosing-not-to-attend-an-event.html",
+      "title": "Choosing not to attend an event | SereneMind CBT",
+      "descriptionLength": 147,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/family-expectations-ending-a-tiring-phone-conversation.html",
+      "title": "Ending a tiring phone conversation | SereneMind CBT",
+      "descriptionLength": 138,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/family-expectations-explaining-a-boundary-more-than-once.html",
+      "title": "Explaining a boundary more than once | SereneMind CBT",
+      "descriptionLength": 127,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/family-expectations-feeling-pulled-between-two-households.html",
+      "title": "Feeling pulled between two households | SereneMind CBT",
+      "descriptionLength": 137,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/family-expectations-feeling-responsible-for-everyones-mood.html",
+      "title": "Feeling responsible for everyone's mood | SereneMind CBT",
+      "descriptionLength": 131,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/family-expectations-protecting-a-tradition-that-no-longer-fits.html",
+      "title": "Protecting a tradition that no longer fits | SereneMind CBT",
+      "descriptionLength": 134,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/family-expectations-unsolicited-advice-about-your-choices.html",
+      "title": "Unsolicited advice about your choices | SereneMind CBT",
+      "descriptionLength": 105,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/friendships-a-friend-cancelling-twice.html",
+      "title": "A friend cancelling twice | SereneMind CBT",
+      "descriptionLength": 155,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/friendships-a-friend-taking-longer-to-reply.html",
+      "title": "A friend taking longer to reply | SereneMind CBT",
+      "descriptionLength": 128,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/friendships-a-friendship-changing-after-a-move.html",
+      "title": "A friendship changing after a move | SereneMind CBT",
+      "descriptionLength": 147,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/friendships-asking-a-friend-for-support.html",
+      "title": "Asking a friend for support | SereneMind CBT",
+      "descriptionLength": 141,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/friendships-declining-a-social-invitation.html",
+      "title": "Declining a social invitation | SereneMind CBT",
+      "descriptionLength": 140,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/friendships-feeling-left-out-of-a-group-plan.html",
+      "title": "Feeling left out of a group plan | SereneMind CBT",
+      "descriptionLength": 146,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/friendships-feeling-socially-tired.html",
+      "title": "Feeling socially tired | SereneMind CBT",
+      "descriptionLength": 149,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/friendships-making-friends-in-a-new-place.html",
+      "title": "Making friends in a new place | SereneMind CBT",
+      "descriptionLength": 132,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/friendships-naming-a-hurt-feeling.html",
+      "title": "Naming a hurt feeling | SereneMind CBT",
+      "descriptionLength": 148,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/friendships-not-sharing-the-same-interests-anymore.html",
+      "title": "Not sharing the same interests anymore | SereneMind CBT",
+      "descriptionLength": 135,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/gentle-habits-a-day-with-no-predictable-free-time.html",
+      "title": "A day with no predictable free time | SereneMind CBT",
+      "descriptionLength": 132,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/gentle-habits-a-habit-tracker-showing-an-empty-square.html",
+      "title": "A habit tracker showing an empty square | SereneMind CBT",
+      "descriptionLength": 133,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/gentle-habits-a-helpful-ritual-becoming-another-obligation.html",
+      "title": "A helpful ritual becoming another obligation | SereneMind CBT",
+      "descriptionLength": 121,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/gentle-habits-a-routine-that-takes-too-much-effort.html",
+      "title": "A routine that takes too much effort | SereneMind CBT",
+      "descriptionLength": 130,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/gentle-habits-comparing-your-routine-with-a-friends.html",
+      "title": "Comparing your routine with a friend's | SereneMind CBT",
+      "descriptionLength": 143,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/gentle-habits-finishing-a-small-step-and-dismissing-it.html",
+      "title": "Finishing a small step and dismissing it | SereneMind CBT",
+      "descriptionLength": 122,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/gentle-habits-missing-one-day-of-a-routine.html",
+      "title": "Missing one day of a routine | SereneMind CBT",
+      "descriptionLength": 126,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/gentle-habits-not-feeling-motivated-before-a-small-task.html",
+      "title": "Not feeling motivated before a small task | SereneMind CBT",
+      "descriptionLength": 141,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/gentle-habits-returning-after-an-illness-or-disruption.html",
+      "title": "Returning after an illness or disruption | SereneMind CBT",
+      "descriptionLength": 154,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/gentle-habits-starting-several-habits-at-once.html",
+      "title": "Starting several habits at once | SereneMind CBT",
+      "descriptionLength": 118,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/interviews-a-video-call-with-technical-problems.html",
+      "title": "A video call with technical problems | SereneMind CBT",
+      "descriptionLength": 135,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/interviews-an-interview-after-a-poor-night-of-sleep.html",
+      "title": "An interview after a poor night of sleep | SereneMind CBT",
+      "descriptionLength": 144,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/interviews-an-interviewer-with-a-neutral-expression.html",
+      "title": "An interviewer with a neutral expression | SereneMind CBT",
+      "descriptionLength": 123,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/interviews-an-unfamiliar-interview-question.html",
+      "title": "An unfamiliar interview question | SereneMind CBT",
+      "descriptionLength": 125,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/interviews-asking-about-flexible-work.html",
+      "title": "Asking about flexible work | SereneMind CBT",
+      "descriptionLength": 145,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/interviews-comparing-yourself-with-other-candidates.html",
+      "title": "Comparing yourself with other candidates | SereneMind CBT",
+      "descriptionLength": 139,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/interviews-discussing-salary-expectations.html",
+      "title": "Discussing salary expectations | SereneMind CBT",
+      "descriptionLength": 140,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/interviews-forgetting-part-of-an-example.html",
+      "title": "Forgetting part of an example | SereneMind CBT",
+      "descriptionLength": 129,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/interviews-replaying-an-interview-afterwards.html",
+      "title": "Replaying an interview afterwards | SereneMind CBT",
+      "descriptionLength": 144,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/interviews-waiting-for-an-interview-to-begin.html",
+      "title": "Waiting for an interview to begin | SereneMind CBT",
+      "descriptionLength": 132,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/job-search-a-job-description-with-a-long-wish-list.html",
+      "title": "A job description with a long wish list | SereneMind CBT",
+      "descriptionLength": 156,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/job-search-a-recruiter-cancelling-a-call.html",
+      "title": "A recruiter cancelling a call | SereneMind CBT",
+      "descriptionLength": 145,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/job-search-a-rejection-after-a-promising-interview.html",
+      "title": "A rejection after a promising interview | SereneMind CBT",
+      "descriptionLength": 153,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/job-search-explaining-a-change-of-industry.html",
+      "title": "Explaining a change of industry | SereneMind CBT",
+      "descriptionLength": 154,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/job-search-feeling-drained-by-job-boards.html",
+      "title": "Feeling drained by job boards | SereneMind CBT",
+      "descriptionLength": 155,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/job-search-no-reply-to-an-application.html",
+      "title": "No reply to an application | SereneMind CBT",
+      "descriptionLength": 124,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/job-search-receiving-vague-feedback.html",
+      "title": "Receiving vague feedback | SereneMind CBT",
+      "descriptionLength": 154,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/job-search-returning-after-a-career-break.html",
+      "title": "Returning after a career break | SereneMind CBT",
+      "descriptionLength": 147,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/job-search-rewriting-a-cv-for-the-tenth-time.html",
+      "title": "Rewriting a CV for the tenth time | SereneMind CBT",
+      "descriptionLength": 138,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/job-search-seeing-a-peer-announce-a-new-job.html",
+      "title": "Seeing a peer announce a new job | SereneMind CBT",
+      "descriptionLength": 145,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/life-transitions-a-child-becoming-more-independent.html",
+      "title": "A child becoming more independent | SereneMind CBT",
+      "descriptionLength": 148,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/life-transitions-a-familiar-role-becoming-smaller.html",
+      "title": "A familiar role becoming smaller | SereneMind CBT",
+      "descriptionLength": 155,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/life-transitions-a-friendship-changing-with-a-life-stage.html",
+      "title": "A friendship changing with a life stage | SereneMind CBT",
+      "descriptionLength": 146,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/life-transitions-a-plan-ending-unexpectedly.html",
+      "title": "A plan ending unexpectedly | SereneMind CBT",
+      "descriptionLength": 152,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/life-transitions-feeling-both-relieved-and-sad-about-change.html",
+      "title": "Feeling both relieved and sad about change | SereneMind CBT",
+      "descriptionLength": 116,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/life-transitions-feeling-uncertain-on-a-milestone-birthday.html",
+      "title": "Feeling uncertain on a milestone birthday | SereneMind CBT",
+      "descriptionLength": 125,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/life-transitions-moving-to-a-different-home.html",
+      "title": "Moving to a different home | SereneMind CBT",
+      "descriptionLength": 135,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/life-transitions-returning-to-study.html",
+      "title": "Returning to study | SereneMind CBT",
+      "descriptionLength": 124,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/life-transitions-starting-again-after-a-pause.html",
+      "title": "Starting again after a pause | SereneMind CBT",
+      "descriptionLength": 137,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/life-transitions-starting-in-a-new-workplace.html",
+      "title": "Starting in a new workplace | SereneMind CBT",
+      "descriptionLength": 149,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/loneliness-a-friend-being-unavailable.html",
+      "title": "A friend being unavailable | SereneMind CBT",
+      "descriptionLength": 138,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/loneliness-a-quiet-weekend-with-no-plans.html",
+      "title": "A quiet weekend with no plans | SereneMind CBT",
+      "descriptionLength": 151,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/loneliness-being-new-in-a-neighbourhood.html",
+      "title": "Being new in a neighbourhood | SereneMind CBT",
+      "descriptionLength": 142,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/loneliness-feeling-disappointed-after-reaching-out.html",
+      "title": "Feeling disappointed after reaching out | SereneMind CBT",
+      "descriptionLength": 142,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/loneliness-feeling-lonely-around-other-people.html",
+      "title": "Feeling lonely around other people | SereneMind CBT",
+      "descriptionLength": 149,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/loneliness-finding-group-activities-tiring.html",
+      "title": "Finding group activities tiring | SereneMind CBT",
+      "descriptionLength": 105,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/loneliness-missing-an-old-support-network.html",
+      "title": "Missing an old support network | SereneMind CBT",
+      "descriptionLength": 115,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/loneliness-not-knowing-what-to-say-when-reconnecting.html",
+      "title": "Not knowing what to say when reconnecting | SereneMind CBT",
+      "descriptionLength": 132,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/loneliness-seeing-social-plans-online.html",
+      "title": "Seeing social plans online | SereneMind CBT",
+      "descriptionLength": 127,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/loneliness-sending-the-first-message.html",
+      "title": "Sending the first message | SereneMind CBT",
+      "descriptionLength": 118,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/mental-load-a-list-that-grows-faster-than-it-shrinks.html",
+      "title": "A list that grows faster than it shrinks | SereneMind CBT",
+      "descriptionLength": 141,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/mental-load-being-the-default-person-for-questions.html",
+      "title": "Being the default person for questions | SereneMind CBT",
+      "descriptionLength": 144,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/mental-load-delegating-a-task-but-keeping-the-planning.html",
+      "title": "Delegating a task but keeping the planning | SereneMind CBT",
+      "descriptionLength": 150,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/mental-load-explaining-how-to-help-repeatedly.html",
+      "title": "Explaining how to help repeatedly | SereneMind CBT",
+      "descriptionLength": 139,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/mental-load-feeling-resentful-about-invisible-work.html",
+      "title": "Feeling resentful about invisible work | SereneMind CBT",
+      "descriptionLength": 139,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/mental-load-leaving-a-task-undone-on-purpose.html",
+      "title": "Leaving a task undone on purpose | SereneMind CBT",
+      "descriptionLength": 142,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/mental-load-planning-meals-while-handling-other-tasks.html",
+      "title": "Planning meals while handling other tasks | SereneMind CBT",
+      "descriptionLength": 130,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/mental-load-remembering-every-household-appointment.html",
+      "title": "Remembering every household appointment | SereneMind CBT",
+      "descriptionLength": 118,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/mental-load-tracking-birthdays-and-gifts-alone.html",
+      "title": "Tracking birthdays and gifts alone | SereneMind CBT",
+      "descriptionLength": 154,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/mental-load-trying-to-rest-while-planning-tomorrow.html",
+      "title": "Trying to rest while planning tomorrow | SereneMind CBT",
+      "descriptionLength": 152,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/money-worries-avoiding-a-conversation-about-pay.html",
+      "title": "Avoiding a conversation about pay | SereneMind CBT",
+      "descriptionLength": 139,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/money-worries-comparing-savings-with-a-peer.html",
+      "title": "Comparing savings with a peer | SereneMind CBT",
+      "descriptionLength": 131,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/money-worries-declining-an-expensive-outing.html",
+      "title": "Declining an expensive outing | SereneMind CBT",
+      "descriptionLength": 130,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/money-worries-discussing-a-shared-household-cost.html",
+      "title": "Discussing a shared household cost | SereneMind CBT",
+      "descriptionLength": 146,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/money-worries-feeling-embarrassed-about-asking-a-billing-question.html",
+      "title": "Feeling embarrassed about asking a billing question | SereneMind CBT",
+      "descriptionLength": 117,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/money-worries-feeling-pressure-to-buy-a-gift-beyond-your-means.html",
+      "title": "Feeling pressure to buy a gift beyond your means | SereneMind CBT",
+      "descriptionLength": 128,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/money-worries-making-a-small-budgeting-mistake.html",
+      "title": "Making a small budgeting mistake | SereneMind CBT",
+      "descriptionLength": 126,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/money-worries-needing-qualified-financial-guidance.html",
+      "title": "Needing qualified financial guidance | SereneMind CBT",
+      "descriptionLength": 155,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/money-worries-opening-a-routine-bill.html",
+      "title": "Opening a routine bill | SereneMind CBT",
+      "descriptionLength": 153,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/money-worries-thinking-about-every-future-expense-at-once.html",
+      "title": "Thinking about every future expense at once | SereneMind CBT",
+      "descriptionLength": 126,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/motherhood-a-child-not-enjoying-your-plan.html",
+      "title": "A child not enjoying your plan | SereneMind CBT",
+      "descriptionLength": 126,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/motherhood-a-difficult-school-or-childcare-morning.html",
+      "title": "A difficult school or childcare morning | SereneMind CBT",
+      "descriptionLength": 130,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/motherhood-a-home-that-does-not-look-organised.html",
+      "title": "A home that does not look organised | SereneMind CBT",
+      "descriptionLength": 144,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/motherhood-asking-for-help-with-childcare.html",
+      "title": "Asking for help with childcare | SereneMind CBT",
+      "descriptionLength": 129,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/motherhood-comparing-your-routine-with-another-parent.html",
+      "title": "Comparing your routine with another parent | SereneMind CBT",
+      "descriptionLength": 149,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/motherhood-feeling-uncertain-about-a-parenting-decision.html",
+      "title": "Feeling uncertain about a parenting decision | SereneMind CBT",
+      "descriptionLength": 124,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/motherhood-losing-patience-during-a-tiring-day.html",
+      "title": "Losing patience during a tiring day | SereneMind CBT",
+      "descriptionLength": 148,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/motherhood-missing-a-nonessential-activity.html",
+      "title": "Missing a nonessential activity | SereneMind CBT",
+      "descriptionLength": 143,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/motherhood-wanting-time-for-your-own-interests.html",
+      "title": "Wanting time for your own interests | SereneMind CBT",
+      "descriptionLength": 162,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/motherhood-working-while-a-child-is-in-care.html",
+      "title": "Working while a child is in care | SereneMind CBT",
+      "descriptionLength": 145,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/perfectionism-changing-a-plan-halfway-through.html",
+      "title": "Changing a plan halfway through | SereneMind CBT",
+      "descriptionLength": 142,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/perfectionism-ending-the-day-with-tasks-remaining.html",
+      "title": "Ending the day with tasks remaining | SereneMind CBT",
+      "descriptionLength": 133,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/perfectionism-finishing-something-at-a-good-enough-standard.html",
+      "title": "Finishing something at a good-enough standard | SereneMind CBT",
+      "descriptionLength": 124,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/perfectionism-learning-something-slowly.html",
+      "title": "Learning something slowly | SereneMind CBT",
+      "descriptionLength": 127,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/perfectionism-leaving-a-nonessential-chore-unfinished.html",
+      "title": "Leaving a nonessential chore unfinished | SereneMind CBT",
+      "descriptionLength": 146,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/perfectionism-letting-someone-see-a-draft.html",
+      "title": "Letting someone see a draft | SereneMind CBT",
+      "descriptionLength": 142,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/perfectionism-receiving-a-minor-suggestion.html",
+      "title": "Receiving a minor suggestion | SereneMind CBT",
+      "descriptionLength": 114,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/perfectionism-sending-an-email-with-a-small-typo.html",
+      "title": "Sending an email with a small typo | SereneMind CBT",
+      "descriptionLength": 146,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/perfectionism-starting-a-task-without-a-complete-plan.html",
+      "title": "Starting a task without a complete plan | SereneMind CBT",
+      "descriptionLength": 138,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/perfectionism-taking-a-creative-risk.html",
+      "title": "Taking a creative risk | SereneMind CBT",
+      "descriptionLength": 145,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/perimenopause-a-familiar-routine-no-longer-fitting.html",
+      "title": "A familiar routine no longer fitting | SereneMind CBT",
+      "descriptionLength": 140,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/perimenopause-a-word-slipping-your-mind-in-a-meeting.html",
+      "title": "A word slipping your mind in a meeting | SereneMind CBT",
+      "descriptionLength": 163,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/perimenopause-adjusting-social-plans-around-your-energy.html",
+      "title": "Adjusting social plans around your energy | SereneMind CBT",
+      "descriptionLength": 128,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/perimenopause-comparing-your-experience-with-a-friends.html",
+      "title": "Comparing your experience with a friend's | SereneMind CBT",
+      "descriptionLength": 167,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/perimenopause-feeling-frustrated-with-changing-needs.html",
+      "title": "Feeling frustrated with changing needs | SereneMind CBT",
+      "descriptionLength": 157,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/perimenopause-feeling-self-conscious-about-asking-for-support.html",
+      "title": "Feeling self-conscious about asking for support | SereneMind CBT",
+      "descriptionLength": 125,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/perimenopause-not-knowing-which-concern-to-raise-first.html",
+      "title": "Not knowing which concern to raise first | SereneMind CBT",
+      "descriptionLength": 116,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/perimenopause-preparing-questions-about-a-change-you-noticed.html",
+      "title": "Preparing questions about a change you noticed | SereneMind CBT",
+      "descriptionLength": 142,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/perimenopause-receiving-sweeping-claims-online.html",
+      "title": "Receiving sweeping claims online | SereneMind CBT",
+      "descriptionLength": 142,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/perimenopause-talking-about-changes-with-family.html",
+      "title": "Talking about changes with family | SereneMind CBT",
+      "descriptionLength": 158,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/pms-anxiety-overwhelm-journal.html",
+      "title": "PMS Anxiety & Overwhelm: A Reflection Guide | SereneMind CBT",
+      "descriptionLength": 160,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 4
+    },
+    {
+      "path": "articles/postpartum-adjustment-a-plan-changing-after-a-broken-night.html",
+      "title": "A plan changing after a broken night | SereneMind CBT",
+      "descriptionLength": 161,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/postpartum-adjustment-feeling-different-from-the-picture-you-imagined.html",
+      "title": "Feeling different from the picture you imagined | SereneMind CBT",
+      "descriptionLength": 155,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/postpartum-adjustment-feeling-unable-to-put-your-experience-into-words.html",
+      "title": "Feeling unable to put your experience into words | SereneMind CBT",
+      "descriptionLength": 132,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/postpartum-adjustment-missing-an-old-routine.html",
+      "title": "Missing an old routine | SereneMind CBT",
+      "descriptionLength": 128,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/postpartum-adjustment-needing-practical-support.html",
+      "title": "Needing practical support | SereneMind CBT",
+      "descriptionLength": 148,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/postpartum-adjustment-preparing-for-a-postpartum-appointment.html",
+      "title": "Preparing for a postpartum appointment | SereneMind CBT",
+      "descriptionLength": 147,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/postpartum-adjustment-receiving-conflicting-everyday-advice.html",
+      "title": "Receiving conflicting everyday advice | SereneMind CBT",
+      "descriptionLength": 159,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/postpartum-adjustment-returning-a-message-slowly.html",
+      "title": "Returning a message slowly | SereneMind CBT",
+      "descriptionLength": 133,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/postpartum-adjustment-visitors-wanting-to-stay-longer.html",
+      "title": "Visitors wanting to stay longer | SereneMind CBT",
+      "descriptionLength": 131,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/postpartum-adjustment-wanting-privacy-around-your-recovery.html",
+      "title": "Wanting privacy around your recovery | SereneMind CBT",
+      "descriptionLength": 121,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/presentations-a-shaky-voice-during-a-presentation.html",
+      "title": "A shaky voice during a presentation | SereneMind CBT",
+      "descriptionLength": 144,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/presentations-a-small-audience-that-does-not-react.html",
+      "title": "A small audience that does not react | SereneMind CBT",
+      "descriptionLength": 139,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/presentations-being-interrupted-mid-sentence.html",
+      "title": "Being interrupted mid-sentence | SereneMind CBT",
+      "descriptionLength": 126,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/presentations-listening-to-a-recording-of-yourself.html",
+      "title": "Listening to a recording of yourself | SereneMind CBT",
+      "descriptionLength": 143,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/presentations-losing-your-place-in-the-slides.html",
+      "title": "Losing your place in the slides | SereneMind CBT",
+      "descriptionLength": 118,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/presentations-practising-in-front-of-a-friend.html",
+      "title": "Practising in front of a friend | SereneMind CBT",
+      "descriptionLength": 158,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/presentations-preparing-a-short-introduction.html",
+      "title": "Preparing a short introduction | SereneMind CBT",
+      "descriptionLength": 133,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/presentations-presenting-to-more-senior-colleagues.html",
+      "title": "Presenting to more senior colleagues | SereneMind CBT",
+      "descriptionLength": 114,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/presentations-questions-you-cannot-answer-immediately.html",
+      "title": "Questions you cannot answer immediately | SereneMind CBT",
+      "descriptionLength": 138,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/presentations-speaking-first-in-a-meeting.html",
+      "title": "Speaking first in a meeting | SereneMind CBT",
+      "descriptionLength": 152,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/relationships-a-partner-seeming-distracted.html",
+      "title": "A partner seeming distracted | SereneMind CBT",
+      "descriptionLength": 111,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/relationships-asking-for-reassurance-clearly.html",
+      "title": "Asking for reassurance clearly | SereneMind CBT",
+      "descriptionLength": 130,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/relationships-asking-for-time-alone.html",
+      "title": "Asking for time alone | SereneMind CBT",
+      "descriptionLength": 157,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/relationships-disagreeing-about-weekend-plans.html",
+      "title": "Disagreeing about weekend plans | SereneMind CBT",
+      "descriptionLength": 138,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/relationships-discussing-a-spending-limit.html",
+      "title": "Discussing a spending limit | SereneMind CBT",
+      "descriptionLength": 171,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/relationships-discussing-shared-chores.html",
+      "title": "Discussing shared chores | SereneMind CBT",
+      "descriptionLength": 149,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/relationships-expressing-a-preference.html",
+      "title": "Expressing a preference | SereneMind CBT",
+      "descriptionLength": 129,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/relationships-making-plans-with-different-energy-levels.html",
+      "title": "Making plans with different energy levels | SereneMind CBT",
+      "descriptionLength": 117,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/relationships-receiving-a-request-you-cannot-meet.html",
+      "title": "Receiving a request you cannot meet | SereneMind CBT",
+      "descriptionLength": 88,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/relationships-replaying-a-minor-disagreement.html",
+      "title": "Replaying a minor disagreement | SereneMind CBT",
+      "descriptionLength": 122,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/rest-guilt-an-unplanned-free-hour.html",
+      "title": "An unplanned free hour | SereneMind CBT",
+      "descriptionLength": 124,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/rest-guilt-cancelling-a-nonessential-commitment.html",
+      "title": "Cancelling a nonessential commitment | SereneMind CBT",
+      "descriptionLength": 139,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/rest-guilt-enjoying-an-activity-without-a-goal.html",
+      "title": "Enjoying an activity without a goal | SereneMind CBT",
+      "descriptionLength": 146,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/rest-guilt-feeling-guilty-after-saying-no.html",
+      "title": "Feeling guilty after saying no | SereneMind CBT",
+      "descriptionLength": 138,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/rest-guilt-letting-someone-else-handle-a-task.html",
+      "title": "Letting someone else handle a task | SereneMind CBT",
+      "descriptionLength": 116,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/rest-guilt-not-feeling-better-immediately-after-a-break.html",
+      "title": "Not feeling better immediately after a break | SereneMind CBT",
+      "descriptionLength": 144,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/rest-guilt-protecting-recovery-time-after-a-busy-week.html",
+      "title": "Protecting recovery time after a busy week | SereneMind CBT",
+      "descriptionLength": 135,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/rest-guilt-resting-while-others-are-busy.html",
+      "title": "Resting while others are busy | SereneMind CBT",
+      "descriptionLength": 136,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/rest-guilt-sitting-down-before-chores-are-finished.html",
+      "title": "Sitting down before chores are finished | SereneMind CBT",
+      "descriptionLength": 137,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/rest-guilt-taking-a-quieter-weekend.html",
+      "title": "Taking a quieter weekend | SereneMind CBT",
+      "descriptionLength": 129,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/sleep-wind-down-a-night-that-does-not-go-to-plan.html",
+      "title": "A night that does not go to plan | SereneMind CBT",
+      "descriptionLength": 114,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/sleep-wind-down-a-task-coming-to-mind-at-bedtime.html",
+      "title": "A task coming to mind at bedtime | SereneMind CBT",
+      "descriptionLength": 140,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/sleep-wind-down-checking-tomorrows-calendar-repeatedly.html",
+      "title": "Checking tomorrow's calendar repeatedly | SereneMind CBT",
+      "descriptionLength": 110,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/sleep-wind-down-comparing-sleep-with-somebody-elses.html",
+      "title": "Comparing sleep with somebody else's | SereneMind CBT",
+      "descriptionLength": 134,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/sleep-wind-down-feeling-pressure-to-relax-perfectly.html",
+      "title": "Feeling pressure to relax perfectly | SereneMind CBT",
+      "descriptionLength": 133,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/sleep-wind-down-remembering-an-unfinished-chore.html",
+      "title": "Remembering an unfinished chore | SereneMind CBT",
+      "descriptionLength": 139,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/sleep-wind-down-replaying-a-conversation-in-bed.html",
+      "title": "Replaying a conversation in bed | SereneMind CBT",
+      "descriptionLength": 140,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/sleep-wind-down-trying-many-routines-at-once.html",
+      "title": "Trying many routines at once | SereneMind CBT",
+      "descriptionLength": 152,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/sleep-wind-down-work-notifications-during-wind-down.html",
+      "title": "Work notifications during wind-down | SereneMind CBT",
+      "descriptionLength": 171,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/sleep-wind-down-worrying-about-a-difficult-morning.html",
+      "title": "Worrying about a difficult morning | SereneMind CBT",
+      "descriptionLength": 145,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/social-nerves-a-pause-in-a-conversation.html",
+      "title": "A pause in a conversation | SereneMind CBT",
+      "descriptionLength": 97,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/social-nerves-eating-alone-in-a-shared-space.html",
+      "title": "Eating alone in a shared space | SereneMind CBT",
+      "descriptionLength": 123,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/social-nerves-entering-a-room-where-people-are-talking.html",
+      "title": "Entering a room where people are talking | SereneMind CBT",
+      "descriptionLength": 138,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/social-nerves-introducing-yourself-to-a-new-group.html",
+      "title": "Introducing yourself to a new group | SereneMind CBT",
+      "descriptionLength": 133,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/social-nerves-leaving-a-gathering-earlier-than-others.html",
+      "title": "Leaving a gathering earlier than others | SereneMind CBT",
+      "descriptionLength": 141,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/social-nerves-not-understanding-a-joke.html",
+      "title": "Not understanding a joke | SereneMind CBT",
+      "descriptionLength": 117,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/social-nerves-remembering-an-awkward-sentence-later.html",
+      "title": "Remembering an awkward sentence later | SereneMind CBT",
+      "descriptionLength": 132,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/social-nerves-sharing-an-ordinary-opinion.html",
+      "title": "Sharing an ordinary opinion | SereneMind CBT",
+      "descriptionLength": 126,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/social-nerves-starting-a-conversation-with-an-acquaintance.html",
+      "title": "Starting a conversation with an acquaintance | SereneMind CBT",
+      "descriptionLength": 110,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/social-nerves-trying-a-new-class-alone.html",
+      "title": "Trying a new class alone | SereneMind CBT",
+      "descriptionLength": 117,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/stop-anxiety-thought-spirals.html",
+      "title": "How to Work Through Anxious Thought Spirals | SereneMind CBT",
+      "descriptionLength": 143,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 4
+    },
+    {
+      "path": "articles/uncertainty-a-change-in-someone-elses-tone.html",
+      "title": "A change in someone else's tone | SereneMind CBT",
+      "descriptionLength": 131,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/uncertainty-a-choice-with-incomplete-information.html",
+      "title": "A choice with incomplete information | SereneMind CBT",
+      "descriptionLength": 123,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/uncertainty-a-day-without-a-fixed-schedule.html",
+      "title": "A day without a fixed schedule | SereneMind CBT",
+      "descriptionLength": 112,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/uncertainty-a-plan-depending-on-another-person.html",
+      "title": "A plan depending on another person | SereneMind CBT",
+      "descriptionLength": 126,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/uncertainty-an-unclear-plan-for-next-month.html",
+      "title": "An unclear plan for next month | SereneMind CBT",
+      "descriptionLength": 105,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/uncertainty-asking-for-repeated-reassurance.html",
+      "title": "Asking for repeated reassurance | SereneMind CBT",
+      "descriptionLength": 149,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/uncertainty-feeling-anxious-about-a-good-opportunity.html",
+      "title": "Feeling anxious about a good opportunity | SereneMind CBT",
+      "descriptionLength": 152,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/uncertainty-imagining-a-worst-case-outcome.html",
+      "title": "Imagining a worst-case outcome | SereneMind CBT",
+      "descriptionLength": 133,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/uncertainty-trying-to-prepare-for-every-possible-difficulty.html",
+      "title": "Trying to prepare for every possible difficulty | SereneMind CBT",
+      "descriptionLength": 133,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/uncertainty-waiting-for-an-important-reply.html",
+      "title": "Waiting for an important reply | SereneMind CBT",
+      "descriptionLength": 134,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/work-boundaries-a-boundary-that-gets-ignored.html",
+      "title": "A boundary that gets ignored | SereneMind CBT",
+      "descriptionLength": 173,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/work-boundaries-a-colleague-repeatedly-interrupting.html",
+      "title": "A colleague repeatedly interrupting | SereneMind CBT",
+      "descriptionLength": 145,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/work-boundaries-a-meeting-during-lunch.html",
+      "title": "A meeting during lunch | SereneMind CBT",
+      "descriptionLength": 157,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/work-boundaries-a-project-with-an-unclear-deadline.html",
+      "title": "A project with an unclear deadline | SereneMind CBT",
+      "descriptionLength": 136,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/work-boundaries-a-request-during-annual-leave.html",
+      "title": "A request during annual leave | SereneMind CBT",
+      "descriptionLength": 152,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/work-boundaries-an-after-hours-message.html",
+      "title": "An after-hours message | SereneMind CBT",
+      "descriptionLength": 155,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/work-boundaries-an-overloaded-calendar.html",
+      "title": "An overloaded calendar | SereneMind CBT",
+      "descriptionLength": 147,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/work-boundaries-another-task-before-your-day-ends.html",
+      "title": "Another task before your day ends | SereneMind CBT",
+      "descriptionLength": 156,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/work-boundaries-being-asked-to-take-all-the-notes.html",
+      "title": "Being asked to take all the notes | SereneMind CBT",
+      "descriptionLength": 162,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles/work-boundaries-work-calls-on-a-personal-phone.html",
+      "title": "Work calls on a personal phone | SereneMind CBT",
+      "descriptionLength": 158,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "articles.html",
+      "title": "CBT Articles for Women — Mood, PMS & Anxiety | SereneMind CBT",
+      "descriptionLength": 171,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "cbt/cbt-exercises-without-signup.html",
+      "title": "CBT Exercises Without Signup | SereneMind CBT",
+      "descriptionLength": 167,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 4
+    },
+    {
+      "path": "cbt/cbt-journaling.html",
+      "title": "CBT Journaling: Prompts & Examples | SereneMind CBT",
+      "descriptionLength": 164,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 4
+    },
+    {
+      "path": "cbt/fear-ladders-and-behavioural-experiments.html",
+      "title": "Fear Ladders & Behavioural Experiments | SereneMind CBT",
+      "descriptionLength": 158,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 4
+    },
+    {
+      "path": "cbt/free-online-cbt-tools.html",
+      "title": "Free Online CBT Tools: Where to Start | SereneMind CBT",
+      "descriptionLength": 174,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 4
+    },
+    {
+      "path": "cbt/online-thought-records.html",
+      "title": "Online Thought Records: A CBT Guide | SereneMind CBT",
+      "descriptionLength": 171,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 4
+    },
+    {
+      "path": "cbt/private-mood-tracking.html",
+      "title": "Private Mood Tracking Without an Account | SereneMind CBT",
+      "descriptionLength": 166,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 4
+    },
+    {
+      "path": "cbt/thinking-traps.html",
+      "title": "Thinking Traps: Examples & CBT Exercises | SereneMind CBT",
+      "descriptionLength": 162,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 4
+    },
+    {
+      "path": "cbt/womens-wellbeing-and-cbt.html",
+      "title": "CBT for Women: Mood, Cycles & Life Changes | SereneMind CBT",
+      "descriptionLength": 177,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 4
+    },
+    {
+      "path": "cbt.html",
+      "title": "Learn CBT — Free Self-Help Guides for Women | SereneMind CBT",
+      "descriptionLength": 177,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 3
+    },
+    {
+      "path": "content-library.html",
+      "title": "Free Self-Help Articles & Worksheets for Women | SereneMind CBT",
+      "descriptionLength": 169,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 1
+    },
+    {
+      "path": "delete-account.html",
+      "title": "Delete Local Data & Account Information | SereneMind CBT",
+      "descriptionLength": 120,
+      "h1": 1,
+      "indexable": false,
+      "structuredBlocks": 1
+    },
+    {
+      "path": "index.html",
+      "title": "SereneMind CBT for Women — Free Anxiety & Mood Tools",
+      "descriptionLength": 160,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 3
+    },
+    {
+      "path": "privacy.html",
+      "title": "Privacy Policy | SereneMind CBT",
+      "descriptionLength": 172,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 1
+    },
+    {
+      "path": "terms.html",
+      "title": "Terms of Use | SereneMind CBT",
+      "descriptionLength": 138,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 1
+    },
+    {
+      "path": "tools/breakup-emotional-reset-tool.html",
+      "title": "Breakup Emotional Reset Tool | SereneMind CBT",
+      "descriptionLength": 178,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 3
+    },
+    {
+      "path": "tools/burnout-vs-anxiety-check.html",
+      "title": "Burnout vs Anxiety Check | SereneMind CBT",
+      "descriptionLength": 179,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 3
+    },
+    {
+      "path": "tools/career-direction-confidence-check.html",
+      "title": "Career Direction Confidence Check | SereneMind CBT",
+      "descriptionLength": 164,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 3
+    },
+    {
+      "path": "tools/confidence-before-presentation-tool.html",
+      "title": "Presentation Confidence Reset Tool | SereneMind CBT",
+      "descriptionLength": 157,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 3
+    },
+    {
+      "path": "tools/cycle-mood-insight-check.html",
+      "title": "Cycle Mood Check — A Gentle Self-Reflection | SereneMind CBT",
+      "descriptionLength": 134,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 3
+    },
+    {
+      "path": "tools/decision-anxiety-clarity-tool.html",
+      "title": "Decision Anxiety Clarity Tool | SereneMind CBT",
+      "descriptionLength": 174,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 3
+    },
+    {
+      "path": "tools/health-anxiety-reality-check.html",
+      "title": "Health Anxiety Reality Check Tool | SereneMind CBT",
+      "descriptionLength": 196,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 3
+    },
+    {
+      "path": "tools/imposter-syndrome-reframe-tool.html",
+      "title": "Imposter Syndrome Reframe Tool | SereneMind CBT",
+      "descriptionLength": 182,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 3
+    },
+    {
+      "path": "tools/interview-anxiety-planner.html",
+      "title": "Interview Anxiety Planner | SereneMind CBT",
+      "descriptionLength": 177,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 3
+    },
+    {
+      "path": "tools/job-rejection-reset.html",
+      "title": "Job Rejection Reset Tool (CBT) | SereneMind CBT",
+      "descriptionLength": 193,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 3
+    },
+    {
+      "path": "tools/mom-guilt-reframe-tool.html",
+      "title": "Mom Guilt Reframe Tool | SereneMind CBT",
+      "descriptionLength": 161,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 3
+    },
+    {
+      "path": "tools/overthinking-stop-plan.html",
+      "title": "Overthinking Stop Plan | SereneMind CBT",
+      "descriptionLength": 164,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 3
+    },
+    {
+      "path": "tools/panic-episode-recovery-plan.html",
+      "title": "Panic Episode Recovery Plan Tool | SereneMind CBT",
+      "descriptionLength": 177,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 3
+    },
+    {
+      "path": "tools/perfectionism-reset-tool.html",
+      "title": "Perfectionism Reset Tool | SereneMind CBT",
+      "descriptionLength": 151,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 3
+    },
+    {
+      "path": "tools/period-pain-stress-check.html",
+      "title": "Period Pain & Stress Check — Self-Reflection | SereneMind CBT",
+      "descriptionLength": 148,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 3
+    },
+    {
+      "path": "tools/pms-overwhelm-reset.html",
+      "title": "PMS Overwhelm Check — Free Reflection Tool | SereneMind CBT",
+      "descriptionLength": 144,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 3
+    },
+    {
+      "path": "tools/postpartum-stress-check.html",
+      "title": "Postpartum Stress Check | SereneMind CBT",
+      "descriptionLength": 175,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 3
+    },
+    {
+      "path": "tools/relationship-boundary-anxiety-tool.html",
+      "title": "Relationship Boundary Anxiety Tool | SereneMind CBT",
+      "descriptionLength": 166,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 3
+    },
+    {
+      "path": "tools/salary-negotiation-anxiety-tool.html",
+      "title": "Salary Negotiation Anxiety Tool | SereneMind CBT",
+      "descriptionLength": 168,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 3
+    },
+    {
+      "path": "tools/sleep-anxiety-reset-tool.html",
+      "title": "Sleep Anxiety Reset Tool | SereneMind CBT",
+      "descriptionLength": 171,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 3
+    },
+    {
+      "path": "tools/social-anxiety-conversation-planner.html",
+      "title": "Social Anxiety Conversation Planner | SereneMind CBT",
+      "descriptionLength": 188,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 3
+    },
+    {
+      "path": "tools/workplace-boundary-script-builder.html",
+      "title": "Workplace Boundary Script Builder | SereneMind CBT",
+      "descriptionLength": 176,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 3
+    },
+    {
+      "path": "tools.html",
+      "title": "Free CBT Tools for Women — Mood, PMS & Anxiety | SereneMind CBT",
+      "descriptionLength": 194,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "topics/appointments.html",
+      "title": "Preparing for appointments: Guides & Worksheets | SereneMind CBT",
+      "descriptionLength": 155,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 1
+    },
+    {
+      "path": "topics/body-kindness.html",
+      "title": "Body-neutral self-talk: Guides & Worksheets | SereneMind CBT",
+      "descriptionLength": 151,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 1
+    },
+    {
+      "path": "topics/caregiving.html",
+      "title": "Caregiving and personal space: Guides & Worksheets | SereneMind CBT",
+      "descriptionLength": 158,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 1
+    },
+    {
+      "path": "topics/comparison.html",
+      "title": "Comparison and self-worth: Guides & Worksheets | SereneMind CBT",
+      "descriptionLength": 154,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 1
+    },
+    {
+      "path": "topics/cycle-reflection.html",
+      "title": "Mood and cycle reflections: Guides & Worksheets | SereneMind CBT",
+      "descriptionLength": 155,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 1
+    },
+    {
+      "path": "topics/decisions.html",
+      "title": "Decision pressure: Guides & Worksheets | SereneMind CBT",
+      "descriptionLength": 146,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 1
+    },
+    {
+      "path": "topics/family-expectations.html",
+      "title": "Family expectations: Guides & Worksheets | SereneMind CBT",
+      "descriptionLength": 148,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 1
+    },
+    {
+      "path": "topics/friendships.html",
+      "title": "Friendship worries: Guides & Worksheets | SereneMind CBT",
+      "descriptionLength": 147,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 1
+    },
+    {
+      "path": "topics/gentle-habits.html",
+      "title": "Gentle habits and daily rituals: Guides & Worksheets | SereneMind CBT",
+      "descriptionLength": 160,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 1
+    },
+    {
+      "path": "topics/interviews.html",
+      "title": "Interview nerves: Guides & Worksheets | SereneMind CBT",
+      "descriptionLength": 145,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 1
+    },
+    {
+      "path": "topics/job-search.html",
+      "title": "Job-search setbacks: Guides & Worksheets | SereneMind CBT",
+      "descriptionLength": 148,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 1
+    },
+    {
+      "path": "topics/life-transitions.html",
+      "title": "Life changes and transitions: Guides & Worksheets | SereneMind CBT",
+      "descriptionLength": 157,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 1
+    },
+    {
+      "path": "topics/loneliness.html",
+      "title": "Loneliness and connection: Guides & Worksheets | SereneMind CBT",
+      "descriptionLength": 154,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 1
+    },
+    {
+      "path": "topics/mental-load.html",
+      "title": "The everyday mental load: Guides & Worksheets | SereneMind CBT",
+      "descriptionLength": 153,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 1
+    },
+    {
+      "path": "topics/money-worries.html",
+      "title": "Money-related worry: Guides & Worksheets | SereneMind CBT",
+      "descriptionLength": 148,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 1
+    },
+    {
+      "path": "topics/motherhood.html",
+      "title": "Motherhood and everyday pressure: Guides & Worksheets | SereneMind CBT",
+      "descriptionLength": 161,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 1
+    },
+    {
+      "path": "topics/perfectionism.html",
+      "title": "Perfectionism: Guides & Worksheets | SereneMind CBT",
+      "descriptionLength": 142,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 1
+    },
+    {
+      "path": "topics/perimenopause.html",
+      "title": "Perimenopause and changing routines: Guides & Worksheets | SereneMind CBT",
+      "descriptionLength": 164,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 1
+    },
+    {
+      "path": "topics/postpartum-adjustment.html",
+      "title": "Postpartum everyday adjustments: Guides & Worksheets | SereneMind CBT",
+      "descriptionLength": 160,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 1
+    },
+    {
+      "path": "topics/presentations.html",
+      "title": "Speaking and presentations: Guides & Worksheets | SereneMind CBT",
+      "descriptionLength": 155,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 1
+    },
+    {
+      "path": "topics/relationships.html",
+      "title": "Everyday relationship conversations: Guides & Worksheets | SereneMind CBT",
+      "descriptionLength": 164,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 1
+    },
+    {
+      "path": "topics/rest-guilt.html",
+      "title": "Rest and guilt: Guides & Worksheets | SereneMind CBT",
+      "descriptionLength": 143,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 1
+    },
+    {
+      "path": "topics/sleep-wind-down.html",
+      "title": "Evening worry and winding down: Guides & Worksheets | SereneMind CBT",
+      "descriptionLength": 159,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 1
+    },
+    {
+      "path": "topics/social-nerves.html",
+      "title": "Everyday social nerves: Guides & Worksheets | SereneMind CBT",
+      "descriptionLength": 151,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 1
+    },
+    {
+      "path": "topics/uncertainty.html",
+      "title": "Living with uncertainty: Guides & Worksheets | SereneMind CBT",
+      "descriptionLength": 152,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 1
+    },
+    {
+      "path": "topics/work-boundaries.html",
+      "title": "Work boundaries: Guides & Worksheets | SereneMind CBT",
+      "descriptionLength": 144,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 1
+    },
+    {
+      "path": "worksheets/appointments-asking-for-an-explanation-in-plain-language.html",
+      "title": "Asking for an explanation in plain language: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 174,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/appointments-choosing-which-question-to-ask-first.html",
+      "title": "Choosing which question to ask first: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 167,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/appointments-describing-how-a-symptom-affects-your-day.html",
+      "title": "Describing how a symptom affects your day: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 172,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/appointments-feeling-nervous-in-a-waiting-room.html",
+      "title": "Feeling nervous in a waiting room: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 164,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/appointments-following-up-on-a-question-afterwards.html",
+      "title": "Following up on a question afterwards: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 168,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/appointments-keeping-appointment-notes-privately.html",
+      "title": "Keeping appointment notes privately: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 166,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/appointments-not-feeling-heard-in-a-conversation.html",
+      "title": "Not feeling heard in a conversation: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 166,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/appointments-wanting-a-support-person-at-a-visit.html",
+      "title": "Wanting a support person at a visit: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 166,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/appointments-worrying-you-will-forget-a-detail.html",
+      "title": "Worrying you will forget a detail: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 164,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/appointments-writing-down-a-concern-before-a-visit.html",
+      "title": "Writing down a concern before a visit: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 168,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/body-kindness-a-changing-body-through-life-stages.html",
+      "title": "A changing body through life stages: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 166,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/body-kindness-a-comment-about-your-appearance.html",
+      "title": "A comment about your appearance: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 162,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/body-kindness-a-feed-full-of-appearance-advice.html",
+      "title": "A feed full of appearance advice: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 163,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/body-kindness-avoiding-a-photo-with-friends.html",
+      "title": "Avoiding a photo with friends: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 160,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/body-kindness-clothes-fitting-differently.html",
+      "title": "Clothes fitting differently: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 158,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/body-kindness-comparing-your-body-with-an-edited-image.html",
+      "title": "Comparing your body with an edited image: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 171,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/body-kindness-feeling-pressure-to-earn-a-meal.html",
+      "title": "Feeling pressure to earn a meal: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 162,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/body-kindness-feeling-self-conscious-in-a-new-setting.html",
+      "title": "Feeling self-conscious in a new setting: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 170,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/body-kindness-judging-yourself-for-needing-comfortable-shoes.html",
+      "title": "Judging yourself for needing comfortable shoes: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 177,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/body-kindness-seeing-an-unflattering-photograph.html",
+      "title": "Seeing an unflattering photograph: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 164,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/caregiving-a-relative-questioning-your-approach.html",
+      "title": "A relative questioning your approach: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 167,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/caregiving-asking-another-person-to-help.html",
+      "title": "Asking another person to help: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 160,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/caregiving-comparing-care-with-another-household.html",
+      "title": "Comparing care with another household: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 168,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/caregiving-explaining-your-capacity-to-others.html",
+      "title": "Explaining your capacity to others: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 165,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/caregiving-feeling-alert-even-during-quiet-time.html",
+      "title": "Feeling alert even during quiet time: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 167,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/caregiving-feeling-mixed-emotions-about-caring.html",
+      "title": "Feeling mixed emotions about caring: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 166,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/caregiving-finding-time-for-an-appointment-of-your-own.html",
+      "title": "Finding time for an appointment of your own: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 174,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/caregiving-having-to-change-your-own-plans.html",
+      "title": "Having to change your own plans: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 162,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/caregiving-preparing-for-a-care-conversation.html",
+      "title": "Preparing for a care conversation: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 164,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/caregiving-taking-a-break-from-a-caring-role.html",
+      "title": "Taking a break from a caring role: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 164,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/comparison-a-fitness-milestone-online.html",
+      "title": "A fitness milestone online: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 157,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/comparison-a-friends-promotion.html",
+      "title": "A friend's promotion: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 156,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/comparison-a-highly-productive-morning-routine-online.html",
+      "title": "A highly productive morning routine online: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 173,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/comparison-a-sibling-receiving-praise.html",
+      "title": "A sibling receiving praise: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 157,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/comparison-comparing-earnings-with-a-friend.html",
+      "title": "Comparing earnings with a friend: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 163,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/comparison-comparing-parenting-choices.html",
+      "title": "Comparing parenting choices: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 158,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/comparison-different-relationship-timelines.html",
+      "title": "Different relationship timelines: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 163,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/comparison-feeling-envy-and-judging-yourself-for-it.html",
+      "title": "Feeling envy and judging yourself for it: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 171,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/comparison-measuring-yourself-against-an-earlier-version-of-you.html",
+      "title": "Measuring yourself against an earlier version of you: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 183,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/comparison-scrolling-through-polished-home-photos.html",
+      "title": "Scrolling through polished home photos: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 169,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/cycle-reflection-a-cycle-app-predicting-your-mood.html",
+      "title": "A cycle app predicting your mood: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 163,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/cycle-reflection-a-cycle-related-conversation-at-work.html",
+      "title": "A cycle-related conversation at work: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 167,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/cycle-reflection-comparing-symptoms-with-a-friend.html",
+      "title": "Comparing symptoms with a friend: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 163,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/cycle-reflection-explaining-a-need-for-a-quieter-day.html",
+      "title": "Explaining a need for a quieter day: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 166,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/cycle-reflection-feeling-frustrated-while-keeping-cycle-notes.html",
+      "title": "Feeling frustrated while keeping cycle notes: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 175,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/cycle-reflection-finding-tracking-makes-you-preoccupied.html",
+      "title": "Finding tracking makes you preoccupied: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 169,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/cycle-reflection-forgetting-to-make-a-cycle-note.html",
+      "title": "Forgetting to make a cycle note: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 162,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/cycle-reflection-interpreting-irritability-as-your-whole-personality.html",
+      "title": "Interpreting irritability as your whole personality: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 182,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/cycle-reflection-noticing-a-harder-day-before-your-period.html",
+      "title": "Noticing a harder day before your period: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 171,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/cycle-reflection-preparing-cycle-observations-for-an-appointment.html",
+      "title": "Preparing cycle observations for an appointment: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 178,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/decisions-asking-several-people-for-reassurance.html",
+      "title": "Asking several people for reassurance: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 168,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/decisions-choosing-a-course-or-qualification.html",
+      "title": "Choosing a course or qualification: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 165,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/decisions-choosing-between-two-reasonable-options.html",
+      "title": "Choosing between two reasonable options: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 170,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/decisions-deciding-how-to-spend-a-free-afternoon.html",
+      "title": "Deciding how to spend a free afternoon: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 169,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/decisions-leaving-a-decision-until-the-last-minute.html",
+      "title": "Leaving a decision until the last minute: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 171,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/decisions-making-a-decision-that-others-dislike.html",
+      "title": "Making a decision that others dislike: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 168,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/decisions-making-a-small-purchase-slowly.html",
+      "title": "Making a small purchase slowly: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 161,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/decisions-revisiting-a-decision-after-new-information.html",
+      "title": "Revisiting a decision after new information: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 174,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/decisions-saying-yes-before-checking-your-capacity.html",
+      "title": "Saying yes before checking your capacity: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 171,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/decisions-turning-down-an-otherwise-good-opportunity.html",
+      "title": "Turning down an otherwise good opportunity: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 173,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/family-expectations-a-family-question-about-your-life-timeline.html",
+      "title": "A family question about your life timeline: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 173,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/family-expectations-a-relative-comparing-you-with-someone-else.html",
+      "title": "A relative comparing you with someone else: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 173,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/family-expectations-being-expected-to-organise-every-gathering.html",
+      "title": "Being expected to organise every gathering: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 173,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/family-expectations-choosing-not-to-attend-an-event.html",
+      "title": "Choosing not to attend an event: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 162,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/family-expectations-ending-a-tiring-phone-conversation.html",
+      "title": "Ending a tiring phone conversation: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 165,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/family-expectations-explaining-a-boundary-more-than-once.html",
+      "title": "Explaining a boundary more than once: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 167,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/family-expectations-feeling-pulled-between-two-households.html",
+      "title": "Feeling pulled between two households: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 168,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/family-expectations-feeling-responsible-for-everyones-mood.html",
+      "title": "Feeling responsible for everyone's mood: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 175,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/family-expectations-protecting-a-tradition-that-no-longer-fits.html",
+      "title": "Protecting a tradition that no longer fits: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 173,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/family-expectations-unsolicited-advice-about-your-choices.html",
+      "title": "Unsolicited advice about your choices: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 168,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/friendships-a-friend-cancelling-twice.html",
+      "title": "A friend cancelling twice: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 156,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/friendships-a-friend-taking-longer-to-reply.html",
+      "title": "A friend taking longer to reply: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 162,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/friendships-a-friendship-changing-after-a-move.html",
+      "title": "A friendship changing after a move: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 165,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/friendships-asking-a-friend-for-support.html",
+      "title": "Asking a friend for support: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 158,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/friendships-declining-a-social-invitation.html",
+      "title": "Declining a social invitation: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 160,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/friendships-feeling-left-out-of-a-group-plan.html",
+      "title": "Feeling left out of a group plan: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 163,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/friendships-feeling-socially-tired.html",
+      "title": "Feeling socially tired: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 153,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/friendships-making-friends-in-a-new-place.html",
+      "title": "Making friends in a new place: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 160,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/friendships-naming-a-hurt-feeling.html",
+      "title": "Naming a hurt feeling: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 152,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/friendships-not-sharing-the-same-interests-anymore.html",
+      "title": "Not sharing the same interests anymore: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 169,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/gentle-habits-a-day-with-no-predictable-free-time.html",
+      "title": "A day with no predictable free time: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 166,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/gentle-habits-a-habit-tracker-showing-an-empty-square.html",
+      "title": "A habit tracker showing an empty square: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 170,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/gentle-habits-a-helpful-ritual-becoming-another-obligation.html",
+      "title": "A helpful ritual becoming another obligation: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 175,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/gentle-habits-a-routine-that-takes-too-much-effort.html",
+      "title": "A routine that takes too much effort: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 167,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/gentle-habits-comparing-your-routine-with-a-friends.html",
+      "title": "Comparing your routine with a friend's: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 174,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/gentle-habits-finishing-a-small-step-and-dismissing-it.html",
+      "title": "Finishing a small step and dismissing it: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 171,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/gentle-habits-missing-one-day-of-a-routine.html",
+      "title": "Missing one day of a routine: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 159,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/gentle-habits-not-feeling-motivated-before-a-small-task.html",
+      "title": "Not feeling motivated before a small task: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 172,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/gentle-habits-returning-after-an-illness-or-disruption.html",
+      "title": "Returning after an illness or disruption: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 171,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/gentle-habits-starting-several-habits-at-once.html",
+      "title": "Starting several habits at once: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 162,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/interviews-a-video-call-with-technical-problems.html",
+      "title": "A video call with technical problems: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 167,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/interviews-an-interview-after-a-poor-night-of-sleep.html",
+      "title": "An interview after a poor night of sleep: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 171,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/interviews-an-interviewer-with-a-neutral-expression.html",
+      "title": "An interviewer with a neutral expression: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 171,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/interviews-an-unfamiliar-interview-question.html",
+      "title": "An unfamiliar interview question: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 163,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/interviews-asking-about-flexible-work.html",
+      "title": "Asking about flexible work: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 157,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/interviews-comparing-yourself-with-other-candidates.html",
+      "title": "Comparing yourself with other candidates: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 171,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/interviews-discussing-salary-expectations.html",
+      "title": "Discussing salary expectations: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 161,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/interviews-forgetting-part-of-an-example.html",
+      "title": "Forgetting part of an example: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 160,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/interviews-replaying-an-interview-afterwards.html",
+      "title": "Replaying an interview afterwards: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 164,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/interviews-waiting-for-an-interview-to-begin.html",
+      "title": "Waiting for an interview to begin: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 164,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/job-search-a-job-description-with-a-long-wish-list.html",
+      "title": "A job description with a long wish list: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 170,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/job-search-a-recruiter-cancelling-a-call.html",
+      "title": "A recruiter cancelling a call: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 160,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/job-search-a-rejection-after-a-promising-interview.html",
+      "title": "A rejection after a promising interview: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 170,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/job-search-explaining-a-change-of-industry.html",
+      "title": "Explaining a change of industry: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 162,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/job-search-feeling-drained-by-job-boards.html",
+      "title": "Feeling drained by job boards: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 160,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/job-search-no-reply-to-an-application.html",
+      "title": "No reply to an application: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 157,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/job-search-receiving-vague-feedback.html",
+      "title": "Receiving vague feedback: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 155,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/job-search-returning-after-a-career-break.html",
+      "title": "Returning after a career break: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 161,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/job-search-rewriting-a-cv-for-the-tenth-time.html",
+      "title": "Rewriting a CV for the tenth time: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 164,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/job-search-seeing-a-peer-announce-a-new-job.html",
+      "title": "Seeing a peer announce a new job: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 163,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/life-transitions-a-child-becoming-more-independent.html",
+      "title": "A child becoming more independent: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 164,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/life-transitions-a-familiar-role-becoming-smaller.html",
+      "title": "A familiar role becoming smaller: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 163,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/life-transitions-a-friendship-changing-with-a-life-stage.html",
+      "title": "A friendship changing with a life stage: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 170,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/life-transitions-a-plan-ending-unexpectedly.html",
+      "title": "A plan ending unexpectedly: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 157,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/life-transitions-feeling-both-relieved-and-sad-about-change.html",
+      "title": "Feeling both relieved and sad about change: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 173,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/life-transitions-feeling-uncertain-on-a-milestone-birthday.html",
+      "title": "Feeling uncertain on a milestone birthday: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 172,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/life-transitions-moving-to-a-different-home.html",
+      "title": "Moving to a different home: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 157,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/life-transitions-returning-to-study.html",
+      "title": "Returning to study: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 149,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/life-transitions-starting-again-after-a-pause.html",
+      "title": "Starting again after a pause: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 159,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/life-transitions-starting-in-a-new-workplace.html",
+      "title": "Starting in a new workplace: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 158,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/loneliness-a-friend-being-unavailable.html",
+      "title": "A friend being unavailable: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 157,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/loneliness-a-quiet-weekend-with-no-plans.html",
+      "title": "A quiet weekend with no plans: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 160,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/loneliness-being-new-in-a-neighbourhood.html",
+      "title": "Being new in a neighbourhood: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 159,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/loneliness-feeling-disappointed-after-reaching-out.html",
+      "title": "Feeling disappointed after reaching out: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 170,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/loneliness-feeling-lonely-around-other-people.html",
+      "title": "Feeling lonely around other people: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 165,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/loneliness-finding-group-activities-tiring.html",
+      "title": "Finding group activities tiring: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 162,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/loneliness-missing-an-old-support-network.html",
+      "title": "Missing an old support network: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 161,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/loneliness-not-knowing-what-to-say-when-reconnecting.html",
+      "title": "Not knowing what to say when reconnecting: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 172,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/loneliness-seeing-social-plans-online.html",
+      "title": "Seeing social plans online: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 157,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/loneliness-sending-the-first-message.html",
+      "title": "Sending the first message: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 156,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/mental-load-a-list-that-grows-faster-than-it-shrinks.html",
+      "title": "A list that grows faster than it shrinks: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 171,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/mental-load-being-the-default-person-for-questions.html",
+      "title": "Being the default person for questions: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 169,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/mental-load-delegating-a-task-but-keeping-the-planning.html",
+      "title": "Delegating a task but keeping the planning: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 173,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/mental-load-explaining-how-to-help-repeatedly.html",
+      "title": "Explaining how to help repeatedly: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 164,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/mental-load-feeling-resentful-about-invisible-work.html",
+      "title": "Feeling resentful about invisible work: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 169,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/mental-load-leaving-a-task-undone-on-purpose.html",
+      "title": "Leaving a task undone on purpose: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 163,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/mental-load-planning-meals-while-handling-other-tasks.html",
+      "title": "Planning meals while handling other tasks: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 172,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/mental-load-remembering-every-household-appointment.html",
+      "title": "Remembering every household appointment: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 170,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/mental-load-tracking-birthdays-and-gifts-alone.html",
+      "title": "Tracking birthdays and gifts alone: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 165,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/mental-load-trying-to-rest-while-planning-tomorrow.html",
+      "title": "Trying to rest while planning tomorrow: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 169,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/money-worries-avoiding-a-conversation-about-pay.html",
+      "title": "Avoiding a conversation about pay: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 164,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/money-worries-comparing-savings-with-a-peer.html",
+      "title": "Comparing savings with a peer: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 160,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/money-worries-declining-an-expensive-outing.html",
+      "title": "Declining an expensive outing: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 160,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/money-worries-discussing-a-shared-household-cost.html",
+      "title": "Discussing a shared household cost: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 165,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/money-worries-feeling-embarrassed-about-asking-a-billing-question.html",
+      "title": "Feeling embarrassed about asking a billing question: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 182,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/money-worries-feeling-pressure-to-buy-a-gift-beyond-your-means.html",
+      "title": "Feeling pressure to buy a gift beyond your means: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 179,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/money-worries-making-a-small-budgeting-mistake.html",
+      "title": "Making a small budgeting mistake: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 163,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/money-worries-needing-qualified-financial-guidance.html",
+      "title": "Needing qualified financial guidance: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 167,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/money-worries-opening-a-routine-bill.html",
+      "title": "Opening a routine bill: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 153,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/money-worries-thinking-about-every-future-expense-at-once.html",
+      "title": "Thinking about every future expense at once: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 174,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/motherhood-a-child-not-enjoying-your-plan.html",
+      "title": "A child not enjoying your plan: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 161,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/motherhood-a-difficult-school-or-childcare-morning.html",
+      "title": "A difficult school or childcare morning: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 170,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/motherhood-a-home-that-does-not-look-organised.html",
+      "title": "A home that does not look organised: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 166,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/motherhood-asking-for-help-with-childcare.html",
+      "title": "Asking for help with childcare: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 161,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/motherhood-comparing-your-routine-with-another-parent.html",
+      "title": "Comparing your routine with another parent: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 173,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/motherhood-feeling-uncertain-about-a-parenting-decision.html",
+      "title": "Feeling uncertain about a parenting decision: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 175,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/motherhood-losing-patience-during-a-tiring-day.html",
+      "title": "Losing patience during a tiring day: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 166,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/motherhood-missing-a-nonessential-activity.html",
+      "title": "Missing a nonessential activity: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 162,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/motherhood-wanting-time-for-your-own-interests.html",
+      "title": "Wanting time for your own interests: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 166,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/motherhood-working-while-a-child-is-in-care.html",
+      "title": "Working while a child is in care: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 163,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/perfectionism-changing-a-plan-halfway-through.html",
+      "title": "Changing a plan halfway through: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 162,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/perfectionism-ending-the-day-with-tasks-remaining.html",
+      "title": "Ending the day with tasks remaining: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 166,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/perfectionism-finishing-something-at-a-good-enough-standard.html",
+      "title": "Finishing something at a good-enough standard: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 176,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/perfectionism-learning-something-slowly.html",
+      "title": "Learning something slowly: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 156,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/perfectionism-leaving-a-nonessential-chore-unfinished.html",
+      "title": "Leaving a nonessential chore unfinished: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 170,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/perfectionism-letting-someone-see-a-draft.html",
+      "title": "Letting someone see a draft: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 158,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/perfectionism-receiving-a-minor-suggestion.html",
+      "title": "Receiving a minor suggestion: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 159,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/perfectionism-sending-an-email-with-a-small-typo.html",
+      "title": "Sending an email with a small typo: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 165,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/perfectionism-starting-a-task-without-a-complete-plan.html",
+      "title": "Starting a task without a complete plan: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 170,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/perfectionism-taking-a-creative-risk.html",
+      "title": "Taking a creative risk: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 153,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/perimenopause-a-familiar-routine-no-longer-fitting.html",
+      "title": "A familiar routine no longer fitting: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 167,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/perimenopause-a-word-slipping-your-mind-in-a-meeting.html",
+      "title": "A word slipping your mind in a meeting: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 169,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/perimenopause-adjusting-social-plans-around-your-energy.html",
+      "title": "Adjusting social plans around your energy: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 172,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/perimenopause-comparing-your-experience-with-a-friends.html",
+      "title": "Comparing your experience with a friend's: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 177,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/perimenopause-feeling-frustrated-with-changing-needs.html",
+      "title": "Feeling frustrated with changing needs: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 169,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/perimenopause-feeling-self-conscious-about-asking-for-support.html",
+      "title": "Feeling self-conscious about asking for support: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 178,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/perimenopause-not-knowing-which-concern-to-raise-first.html",
+      "title": "Not knowing which concern to raise first: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 171,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/perimenopause-preparing-questions-about-a-change-you-noticed.html",
+      "title": "Preparing questions about a change you noticed: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 177,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/perimenopause-receiving-sweeping-claims-online.html",
+      "title": "Receiving sweeping claims online: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 163,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/perimenopause-talking-about-changes-with-family.html",
+      "title": "Talking about changes with family: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 164,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/postpartum-adjustment-a-plan-changing-after-a-broken-night.html",
+      "title": "A plan changing after a broken night: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 167,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/postpartum-adjustment-feeling-different-from-the-picture-you-imagined.html",
+      "title": "Feeling different from the picture you imagined: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 178,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/postpartum-adjustment-feeling-unable-to-put-your-experience-into-words.html",
+      "title": "Feeling unable to put your experience into words: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 179,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/postpartum-adjustment-missing-an-old-routine.html",
+      "title": "Missing an old routine: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 153,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/postpartum-adjustment-needing-practical-support.html",
+      "title": "Needing practical support: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 156,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/postpartum-adjustment-preparing-for-a-postpartum-appointment.html",
+      "title": "Preparing for a postpartum appointment: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 169,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/postpartum-adjustment-receiving-conflicting-everyday-advice.html",
+      "title": "Receiving conflicting everyday advice: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 168,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/postpartum-adjustment-returning-a-message-slowly.html",
+      "title": "Returning a message slowly: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 157,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/postpartum-adjustment-visitors-wanting-to-stay-longer.html",
+      "title": "Visitors wanting to stay longer: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 162,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/postpartum-adjustment-wanting-privacy-around-your-recovery.html",
+      "title": "Wanting privacy around your recovery: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 167,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/presentations-a-shaky-voice-during-a-presentation.html",
+      "title": "A shaky voice during a presentation: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 166,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/presentations-a-small-audience-that-does-not-react.html",
+      "title": "A small audience that does not react: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 167,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/presentations-being-interrupted-mid-sentence.html",
+      "title": "Being interrupted mid-sentence: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 161,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/presentations-listening-to-a-recording-of-yourself.html",
+      "title": "Listening to a recording of yourself: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 167,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/presentations-losing-your-place-in-the-slides.html",
+      "title": "Losing your place in the slides: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 162,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/presentations-practising-in-front-of-a-friend.html",
+      "title": "Practising in front of a friend: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 162,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/presentations-preparing-a-short-introduction.html",
+      "title": "Preparing a short introduction: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 161,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/presentations-presenting-to-more-senior-colleagues.html",
+      "title": "Presenting to more senior colleagues: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 167,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/presentations-questions-you-cannot-answer-immediately.html",
+      "title": "Questions you cannot answer immediately: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 170,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/presentations-speaking-first-in-a-meeting.html",
+      "title": "Speaking first in a meeting: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 158,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/relationships-a-partner-seeming-distracted.html",
+      "title": "A partner seeming distracted: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 159,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/relationships-asking-for-reassurance-clearly.html",
+      "title": "Asking for reassurance clearly: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 161,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/relationships-asking-for-time-alone.html",
+      "title": "Asking for time alone: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 152,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/relationships-disagreeing-about-weekend-plans.html",
+      "title": "Disagreeing about weekend plans: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 162,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/relationships-discussing-a-spending-limit.html",
+      "title": "Discussing a spending limit: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 158,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/relationships-discussing-shared-chores.html",
+      "title": "Discussing shared chores: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 155,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/relationships-expressing-a-preference.html",
+      "title": "Expressing a preference: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 154,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/relationships-making-plans-with-different-energy-levels.html",
+      "title": "Making plans with different energy levels: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 172,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/relationships-receiving-a-request-you-cannot-meet.html",
+      "title": "Receiving a request you cannot meet: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 166,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/relationships-replaying-a-minor-disagreement.html",
+      "title": "Replaying a minor disagreement: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 161,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/rest-guilt-an-unplanned-free-hour.html",
+      "title": "An unplanned free hour: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 153,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/rest-guilt-cancelling-a-nonessential-commitment.html",
+      "title": "Cancelling a nonessential commitment: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 167,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/rest-guilt-enjoying-an-activity-without-a-goal.html",
+      "title": "Enjoying an activity without a goal: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 166,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/rest-guilt-feeling-guilty-after-saying-no.html",
+      "title": "Feeling guilty after saying no: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 161,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/rest-guilt-letting-someone-else-handle-a-task.html",
+      "title": "Letting someone else handle a task: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 165,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/rest-guilt-not-feeling-better-immediately-after-a-break.html",
+      "title": "Not feeling better immediately after a break: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 175,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/rest-guilt-protecting-recovery-time-after-a-busy-week.html",
+      "title": "Protecting recovery time after a busy week: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 173,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/rest-guilt-resting-while-others-are-busy.html",
+      "title": "Resting while others are busy: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 160,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/rest-guilt-sitting-down-before-chores-are-finished.html",
+      "title": "Sitting down before chores are finished: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 170,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/rest-guilt-taking-a-quieter-weekend.html",
+      "title": "Taking a quieter weekend: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 155,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/sleep-wind-down-a-night-that-does-not-go-to-plan.html",
+      "title": "A night that does not go to plan: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 163,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/sleep-wind-down-a-task-coming-to-mind-at-bedtime.html",
+      "title": "A task coming to mind at bedtime: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 163,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/sleep-wind-down-checking-tomorrows-calendar-repeatedly.html",
+      "title": "Checking tomorrow's calendar repeatedly: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 175,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/sleep-wind-down-comparing-sleep-with-somebody-elses.html",
+      "title": "Comparing sleep with somebody else's: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 172,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/sleep-wind-down-feeling-pressure-to-relax-perfectly.html",
+      "title": "Feeling pressure to relax perfectly: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 166,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/sleep-wind-down-remembering-an-unfinished-chore.html",
+      "title": "Remembering an unfinished chore: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 162,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/sleep-wind-down-replaying-a-conversation-in-bed.html",
+      "title": "Replaying a conversation in bed: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 162,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/sleep-wind-down-trying-many-routines-at-once.html",
+      "title": "Trying many routines at once: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 159,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/sleep-wind-down-work-notifications-during-wind-down.html",
+      "title": "Work notifications during wind-down: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 166,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/sleep-wind-down-worrying-about-a-difficult-morning.html",
+      "title": "Worrying about a difficult morning: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 165,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/social-nerves-a-pause-in-a-conversation.html",
+      "title": "A pause in a conversation: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 156,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/social-nerves-eating-alone-in-a-shared-space.html",
+      "title": "Eating alone in a shared space: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 161,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/social-nerves-entering-a-room-where-people-are-talking.html",
+      "title": "Entering a room where people are talking: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 171,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/social-nerves-introducing-yourself-to-a-new-group.html",
+      "title": "Introducing yourself to a new group: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 166,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/social-nerves-leaving-a-gathering-earlier-than-others.html",
+      "title": "Leaving a gathering earlier than others: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 170,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/social-nerves-not-understanding-a-joke.html",
+      "title": "Not understanding a joke: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 155,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/social-nerves-remembering-an-awkward-sentence-later.html",
+      "title": "Remembering an awkward sentence later: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 168,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/social-nerves-sharing-an-ordinary-opinion.html",
+      "title": "Sharing an ordinary opinion: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 158,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/social-nerves-starting-a-conversation-with-an-acquaintance.html",
+      "title": "Starting a conversation with an acquaintance: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 175,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/social-nerves-trying-a-new-class-alone.html",
+      "title": "Trying a new class alone: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 155,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/uncertainty-a-change-in-someone-elses-tone.html",
+      "title": "A change in someone else's tone: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 167,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/uncertainty-a-choice-with-incomplete-information.html",
+      "title": "A choice with incomplete information: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 167,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/uncertainty-a-day-without-a-fixed-schedule.html",
+      "title": "A day without a fixed schedule: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 161,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/uncertainty-a-plan-depending-on-another-person.html",
+      "title": "A plan depending on another person: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 165,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/uncertainty-an-unclear-plan-for-next-month.html",
+      "title": "An unclear plan for next month: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 161,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/uncertainty-asking-for-repeated-reassurance.html",
+      "title": "Asking for repeated reassurance: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 162,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/uncertainty-feeling-anxious-about-a-good-opportunity.html",
+      "title": "Feeling anxious about a good opportunity: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 171,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/uncertainty-imagining-a-worst-case-outcome.html",
+      "title": "Imagining a worst-case outcome: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 161,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/uncertainty-trying-to-prepare-for-every-possible-difficulty.html",
+      "title": "Trying to prepare for every possible difficulty: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 178,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/uncertainty-waiting-for-an-important-reply.html",
+      "title": "Waiting for an important reply: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 161,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/work-boundaries-a-boundary-that-gets-ignored.html",
+      "title": "A boundary that gets ignored: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 159,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/work-boundaries-a-colleague-repeatedly-interrupting.html",
+      "title": "A colleague repeatedly interrupting: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 166,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/work-boundaries-a-meeting-during-lunch.html",
+      "title": "A meeting during lunch: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 153,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/work-boundaries-a-project-with-an-unclear-deadline.html",
+      "title": "A project with an unclear deadline: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 165,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/work-boundaries-a-request-during-annual-leave.html",
+      "title": "A request during annual leave: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 160,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/work-boundaries-an-after-hours-message.html",
+      "title": "An after-hours message: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 153,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/work-boundaries-an-overloaded-calendar.html",
+      "title": "An overloaded calendar: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 153,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/work-boundaries-another-task-before-your-day-ends.html",
+      "title": "Another task before your day ends: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 164,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/work-boundaries-being-asked-to-take-all-the-notes.html",
+      "title": "Being asked to take all the notes: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 164,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    },
+    {
+      "path": "worksheets/work-boundaries-work-calls-on-a-personal-phone.html",
+      "title": "Work calls on a personal phone: Reflection Worksheet | SereneMind CBT",
+      "descriptionLength": 161,
+      "h1": 1,
+      "indexable": true,
+      "structuredBlocks": 2
+    }
+  ]
+}

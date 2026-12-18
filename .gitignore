@@ -34,3 +34,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+.wrangler/
+
+# isolated SEO export build
+/.next-seo/
