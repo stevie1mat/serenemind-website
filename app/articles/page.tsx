@@ -67,7 +67,7 @@ export default function ArticlesPage() {
               wellbeing. These articles are educational self-help and do not replace care from a qualified
               professional.
             </p>
-            <div className="button-row">
+            <div className="button-row"><Link href="/period-health" className="btn btn-secondary">Period health & myths</Link>
               <Link href="/app" className="btn btn-primary">
                 Open free CBT tools
               </Link>

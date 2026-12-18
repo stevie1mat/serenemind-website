@@ -9,6 +9,7 @@ import { guides } from "@/lib/guides";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
+    {url:`${siteConfig.url}/period-health`,lastModified:new Date("2026-12-18"),changeFrequency:"monthly",priority:0.85},
     {url:`${siteConfig.url}/content-library`,changeFrequency:"weekly",priority:0.8},
     ...libraryTopics.map(topic=>({url:`${siteConfig.url}/topics/${topic.id}`,changeFrequency:"monthly" as const,priority:0.7})),
     ...scenarios.flatMap(item=>["articles","worksheets"].map(section=>({url:`${siteConfig.url}/${section}/${item.id}`,lastModified:new Date("2026-12-18"),changeFrequency:"monthly" as const,priority:0.65}))),

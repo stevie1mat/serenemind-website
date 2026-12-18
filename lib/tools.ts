@@ -1,3 +1,4 @@
+import {toolExercises,type ToolExercise} from "./tool-exercises";
 export type ToolFaq = {
   question: string;
   answer: string;
@@ -18,6 +19,7 @@ export type ToolResultBand = {
 
 export type FreeTool = {
   slug: string;
+  exercise?: ToolExercise;
   title: string;
   shortTitle: string;
   description: string;
@@ -73,7 +75,7 @@ const makeBands = (high: string, medium: string, low: string): ToolResultBand[] 
   },
 ];
 
-export const freeTools: FreeTool[] = [
+const toolSeeds: FreeTool[] = [
   {
     slug: "job-rejection-reset",
     title: "Job Rejection Reset Tool (CBT)",
@@ -492,6 +494,14 @@ export const freeTools: FreeTool[] = [
     resultBands: makeBands("High Relationship Boundary Strain", "Moderate Relationship Boundary Strain", "Boundary Confidence Growth"),
   },
 ];
+
+export const freeTools:FreeTool[]=toolSeeds.map(tool=>{
+ const exercise=toolExercises[tool.slug];
+ if(!exercise)throw new Error(`Missing exercise ${tool.slug}`);
+ return {...tool,description:exercise.description,intro:[exercise.step,exercise.limit],exercise,
+ ...(tool.slug==="burnout-vs-anxiety-check"?{title:"Workload & Anxiety Reflection",shortTitle:"Workload & Anxiety"}:{}),
+ faq:[{question:"What does this exercise help me do?",answer:exercise.step},{question:"What are its limits?",answer:exercise.limit},{question:"Are my answers saved or uploaded?",answer:"No. These optional notes stay only in the open page and disappear when you leave or refresh. Use the related browser tool if you want to save personal progress on this device."}]};
+});
 
 export function getToolBySlug(slug: string) {
   return freeTools.find((tool) => tool.slug === slug);

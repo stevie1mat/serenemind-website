@@ -7,6 +7,8 @@ import { freeTools, getToolBySlug } from "@/lib/tools";
 import { RelatedReading } from "@/components/RelatedReading";
 import { publicPageMetadata } from "@/lib/seo";
 import { toolSearchCopy } from "@/lib/content-links";
+import {toolTopics} from "@/lib/tool-exercises";
+import {libraryTopics} from "@/lib/library/scenarios";
 import { siteConfig } from "@/lib/site";
 import { GenericInsightTool } from "@/components/tools/GenericInsightTool";
 
@@ -38,7 +40,8 @@ export async function generateMetadata({ params }: ToolPageProps): Promise<Metad
 export default async function ToolPage({ params }: ToolPageProps) {
   const tool = getToolBySlug((await params).slug);
   if (!tool) notFound();
-  const relatedTools = freeTools.filter((item) => item.slug !== tool.slug).slice(0, 4);
+  const topic=libraryTopics.find(item=>item.id===toolTopics[tool.slug]);
+  const relatedTools = freeTools.filter((item) => item.slug !== tool.slug&&toolTopics[item.slug]===toolTopics[tool.slug]).slice(0, 3);
 
   const breadcrumbSchema = {
     "@context": "https://schema.org",
@@ -114,7 +117,8 @@ export default async function ToolPage({ params }: ToolPageProps) {
             </section>
 
             <section className="card">
-              <h2 className="card-title">Related tools</h2>
+              <h2 className="card-title">Keep exploring</h2>
+              {topic&&<p><Link className="text-link-inline" href={`/topics/${topic.id}`}>{topic.title}: practical guides and worksheets →</Link></p>}
               <div className="chip-row">
                 {relatedTools.map((item) => (
                   <Link key={item.slug} href={`/tools/${item.slug}`} className="tag">

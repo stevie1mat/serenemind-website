@@ -3,6 +3,10 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {join} from 'node:path';
 import {scenarios,libraryTopics} from '../lib/library/scenarios';
+import {getActionPlan} from '../lib/library/action-plans';
+import {topicGuidance} from '../lib/library/topic-guidance';
+import {toolExercises} from '../lib/tool-exercises';
+import {freeTools} from '../lib/tools';
 import {getEditorial} from '../lib/library/editorial';
 import {findTool} from '../lib/workspace';
 
@@ -39,4 +43,27 @@ test('worksheet notes do not use network or persistent browser storage',()=>{
  const source=readFileSync(join(import.meta.dirname,'../components/library/ScenarioWorksheet.tsx'),'utf8');
  assert.ok(!/\bfetch\s*\(|XMLHttpRequest|sendBeacon|indexedDB|localStorage|sessionStorage/.test(source));
  assert.match(source,/navigator.clipboard.writeText/);
+});
+
+test('every situation has a distinct intent and practical action plan',()=>{
+ const plans=scenarios.map(item=>getActionPlan(item.id));
+ assert.equal(new Set(plans.map(item=>item.title.toLowerCase())).size,260);
+ for(const plan of plans){
+  for(const key of ['prepare','do','pitfall','review'] as const)assert.ok(plan[key].length>25,`${plan.title}: ${key}`);
+  assert.ok(plan.title.length<=78,plan.title);
+ }
+ for(const topic of libraryTopics)assert.ok(topicGuidance[topic.id]?.scope&&topicGuidance[topic.id]?.intro,topic.id);
+});
+test('public exercises use topic-specific prompts without invented clinical scores',()=>{
+ assert.equal(Object.keys(toolExercises).length,freeTools.length);
+ const prompts=new Set<string>();
+ for(const tool of freeTools){
+  assert.ok(tool.exercise,tool.slug);
+  assert.equal(tool.exercise.prompts.length,3);
+  assert.ok(findTool(tool.exercise.href.replace('/app/','')),tool.slug);
+  prompts.add(tool.exercise.prompts.join('|'));
+ }
+ assert.equal(prompts.size,freeTools.length);
+ const source=readFileSync(join(import.meta.dirname,'../components/tools/GenericInsightTool.tsx'),'utf8');
+ assert.ok(!/score|resultBands|fetch\s*\(|localStorage|sessionStorage/.test(source));
 });

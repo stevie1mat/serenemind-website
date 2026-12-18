@@ -9,6 +9,7 @@ import { publicPageMetadata } from "@/lib/seo";
 import {scenarios,findScenario} from "@/lib/library/scenarios";
 import {ScenarioContent,contentDate} from "@/components/library/PublishedContent";
 import {getEditorial} from "@/lib/library/editorial";
+import {getActionPlan} from "@/lib/library/action-plans";
 import { siteConfig } from "@/lib/site";
 
 type ArticlePageProps = {
@@ -32,7 +33,7 @@ export async function generateMetadata({ params }: ArticlePageProps): Promise<Me
   const slug=(await params).slug;
   const scenario=findScenario(slug);
   const article = getArticleBySlug(slug);
-  if(scenario)return publicPageMetadata({title:scenario.title,description:getEditorial(scenario.id).insight,path:`/articles/${scenario.id}`,type:"article",publishedTime:contentDate,modifiedTime:contentDate});
+  if(scenario)return publicPageMetadata({title:getActionPlan(scenario.id).title,description:getEditorial(scenario.id).insight,path:`/articles/${scenario.id}`,type:"article",publishedTime:contentDate,modifiedTime:contentDate});
   if (!article) {
     return {
       title: "Article Not Found",

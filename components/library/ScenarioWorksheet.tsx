@@ -1,17 +1,16 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
 import type { Scenario } from "@/lib/library/scenarios";
 
-export function ScenarioWorksheet({scenario}:{scenario:Scenario}) {
+export function ScenarioWorksheet({scenario,prompts}:{scenario:Scenario;prompts:{question:string;action:string;review:string;example:string}}) {
   const [values,setValues]=useState({situation:"",thought:"",balanced:"",step:""});
   const [message,setMessage]=useState("");
   const fields=[
     {id:"situation" as const,label:"What happened?",placeholder:"Describe one specific moment, in your own words."},
-    {id:"thought" as const,label:"What went through your mind?",placeholder:"A prediction, a rule or a judgement you noticed."},
-    {id:"balanced" as const,label:"What else could be true?",placeholder:"Consider the facts, what is uncertain and a fairer response."},
-    {id:"step" as const,label:"One small next step",placeholder:"Choose something realistic. You can also decide to pause."},
+    {id:"thought" as const,label:"What went through your mind?",placeholder:prompts.example},
+    {id:"balanced" as const,label:prompts.question,placeholder:"Use observations, including any facts that make this genuinely difficult."},
+    {id:"step" as const,label:"One small next step",placeholder:prompts.action},
   ];
   async function copy(){
     try{
@@ -20,10 +19,11 @@ export function ScenarioWorksheet({scenario}:{scenario:Scenario}) {
     }catch{setMessage("Copy is unavailable in this browser. You can select and copy your notes instead.");}
   }
   return <section className="card form-card" aria-label="Your private worksheet">
-    <h2>Make this about your own experience.</h2>
+    <h2>Your reflection</h2><p>{prompts.action}</p>
     <p className="muted">Optional notes, held only in this open page. They are not saved or uploaded.</p>
     {fields.map(field=><label className="field" key={field.id}><span className="field-label">{field.label}</span><textarea rows={3} maxLength={3000} value={values[field.id]} placeholder={field.placeholder} onChange={event=>{setValues(current=>({...current,[field.id]:event.target.value}));setMessage("");}} /></label>)}
-    <div className="button-row"><button type="button" className="btn btn-primary" disabled={!Object.values(values).some(value=>value.trim())} onClick={()=>void copy()}>Copy my reflection</button><Link href={`/app/${scenario.tool}`} className="btn btn-secondary">Open the related tool</Link></div>
+    <p className="small">When you return to your notes: {prompts.review}</p>
+    <div className="button-row"><button type="button" className="btn btn-primary" disabled={!Object.values(values).some(value=>value.trim())} onClick={()=>void copy()}>Copy my reflection</button></div>
     <p className="small" role="status">{message||"Leaving or refreshing clears these fields. Copy anything you want to keep."}</p>
   </section>;
 }

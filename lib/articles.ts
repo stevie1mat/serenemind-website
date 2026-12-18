@@ -9,6 +9,7 @@ export type ArticleFaq = {
   answer: string;
 };
 
+import { periodArticles } from "./period-articles";
 import { womenArticles } from "./women-articles";
 
 export type Article = {
@@ -32,8 +33,9 @@ export type Article = {
   faq: ArticleFaq[];
 };
 
-export const articles: Article[] = [
+const articleSeeds: Article[] = [
   ...womenArticles,
+  ...periodArticles,
   {
     slug: "cbt-for-anxiety-step-by-step",
     seoTitle: "CBT for Anxiety: A Practical Daily Guide",
@@ -55,14 +57,14 @@ export const articles: Article[] = [
       "anxiety relief techniques",
     ],
     publishedAt: "2026-02-17T08:00:00.000Z",
-    updatedAt: "2026-02-17T08:00:00.000Z",
+    updatedAt: "2026-12-18T12:00:00.000Z",
     readTime: "8 min read",
     sections: [
       {
-        heading: "Why CBT works for anxiety",
+        heading: "What a CBT-informed reflection can do",
         paragraphs: [
           "Anxiety often grows when thoughts, feelings, and behaviors reinforce each other. CBT helps break that cycle. You learn to notice fear-based thoughts, test whether they are accurate, and choose actions that reduce avoidance.",
-          "The key is consistency, not perfection. Small daily reps make anxious thoughts feel less automatic and less believable over time.",
+          "This page describes an educational reflection, not therapist-delivered CBT. You can adapt or stop it; no particular emotional outcome is required.",
         ],
       },
       {
@@ -129,11 +131,11 @@ export const articles: Article[] = [
   {
     slug: "stop-anxiety-thought-spirals",
     seoTitle: "How to Work Through Anxious Thought Spirals",
-    title: "How to Stop Anxiety Thought Spirals Before They Take Over",
+    title: "Working Through an Anxious Thought Spiral",
     description:
       "A practical guide to interrupt anxious rumination. Learn how to catch thought spirals early, regulate your body, and redirect to useful action.",
     excerpt:
-      "Learn the exact sequence to interrupt rumination and regain mental control.",
+      "Separate a practical question from repeated mental review and choose a useful next action.",
     imageSrc:
       "https://images.pexels.com/photos/6802935/pexels-photo-6802935.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
     imageAlt: "Woman meditating indoors in a calm home space",
@@ -147,7 +149,7 @@ export const articles: Article[] = [
       "anxiety reframe",
     ],
     publishedAt: "2026-02-17T08:00:00.000Z",
-    updatedAt: "2026-02-17T08:00:00.000Z",
+    updatedAt: "2026-12-18T12:00:00.000Z",
     readTime: "7 min read",
     sections: [
       {
@@ -310,11 +312,11 @@ export const articles: Article[] = [
   {
     slug: "anxiety-journal-prompts-that-help",
     seoTitle: "Anxiety Journal Prompts: Examples & Next Steps",
-    title: "20 Anxiety Journal Prompts That Help You Reframe Faster",
+    title: "20 Anxiety Journal Prompts With Practical Examples",
     description:
       "Use these anxiety journal prompts to identify thought patterns, challenge fear-based beliefs, and build balanced responses you can reuse.",
     excerpt:
-      "A practical list of journal prompts to reduce overthinking and build clarity.",
+      "Choose a prompt to describe a thought, examine the facts and decide whether a practical response would help.",
     imageSrc:
       "https://images.pexels.com/photos/8055493/pexels-photo-8055493.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
     imageAlt: "Close-up of a person writing in a notebook",
@@ -328,7 +330,7 @@ export const articles: Article[] = [
       "reframing anxious thoughts",
     ],
     publishedAt: "2026-02-17T08:00:00.000Z",
-    updatedAt: "2026-02-17T08:00:00.000Z",
+    updatedAt: "2026-12-18T12:00:00.000Z",
     readTime: "9 min read",
     sections: [
       {
@@ -399,7 +401,7 @@ export const articles: Article[] = [
       {
         question: "Should I journal during panic?",
         answer:
-          "Start with breathing or grounding first. Once intensity lowers, journaling can help process the episode and prevent future spirals.",
+          "You do not need to journal during panic. If reflection feels difficult or unhelpful, stop and use appropriate support. This exercise cannot identify the cause of symptoms or prevent future episodes.",
       },
     ],
   },
@@ -408,9 +410,9 @@ export const articles: Article[] = [
     seoTitle: "Fear Ladder for Anxiety: A Gentle Starting Guide",
     title: "Exposure Therapy Ladder for Anxiety: Build Confidence Step by Step",
     description:
-      "Create an exposure ladder to reduce avoidance and anxiety. Learn how to rank fears, choose starting steps, and track progress safely.",
+      "Learn how a fear ladder organises small, safe everyday practice, with an example and clear limits on self-guided exercises.",
     excerpt:
-      "A clear guide to creating and using an exposure ladder for social anxiety, panic, and phobias.",
+      "An everyday speaking example, practical review questions and when to seek a qualified therapist’s guidance.",
     imageSrc:
       "https://images.pexels.com/photos/5104098/pexels-photo-5104098.jpeg?auto=compress&cs=tinysrgb&w=1200&h=630&fit=crop",
     imageAlt: "Person walking up metal stairs",
@@ -424,7 +426,7 @@ export const articles: Article[] = [
       "cbt exposure practice",
     ],
     publishedAt: "2026-02-17T08:00:00.000Z",
-    updatedAt: "2026-02-17T08:00:00.000Z",
+    updatedAt: "2026-12-18T12:00:00.000Z",
     readTime: "8 min read",
     sections: [
       {
@@ -455,17 +457,17 @@ export const articles: Article[] = [
         ],
       },
       {
-        heading: "Step 3: Repeat each step until anxiety drops",
+        heading: "Step 3: Review what you learned",
         paragraphs: [
-          "Stay with a step long enough for anxiety to reduce during the practice. Repetition matters more than intensity.",
-          "Track your pre and post anxiety score each session. Move up only when the current step feels meaningfully easier.",
+          "For safe, everyday practice, compare the prediction with what you observed. A lower anxiety rating is not a required result or a test you must pass.",
+          "Adapt the next step to what you learned and your current capacity. Ask a qualified professional about significant avoidance or distress rather than escalating a self-guided exercise.",
         ],
       },
       {
-        heading: "Step 4: Prevent safety behaviors",
+        heading: "Step 4: Distinguish preparation from repeated checking",
         paragraphs: [
           "Safety behaviors can hide progress. For example, over-rehearsing every sentence or constantly checking for reassurance may keep fear alive.",
-          "Aim for reasonable preparation, then complete the exposure without extra protection behaviors.",
+          "Keep genuine safety measures, accessibility support and any professional care advice. Do not remove them because a general article calls them safety behaviours.",
         ],
       },
       {
@@ -487,16 +489,26 @@ export const articles: Article[] = [
       {
         question: "How long should I stay on one ladder step?",
         answer:
-          "Stay until anxiety is more manageable and your confidence increases. This often takes multiple reps over several days.",
+          "There is no universal duration for a self-guided step. Focus on what you observe and whether the task is appropriate; a qualified therapist can help with a personalised approach.",
       },
       {
         question: "Can exposure make anxiety worse?",
         answer:
-          "Temporary discomfort is expected, but structured, gradual exposure typically reduces fear over time when paced correctly.",
+          "Practice can feel difficult and is not suitable for every situation. Stop if the activity is unsafe or inappropriate, and seek professional guidance for severe symptoms, trauma-related distress or a clinical exposure plan.",
       },
     ],
   },
 ];
+
+export const articles:Article[]=articleSeeds.map(article=>{
+ const words=article.sections.flatMap(section=>[section.heading,...section.paragraphs,...(section.bullets||[])]).join(' ').split(/\s+/).length;
+ const source=article.slug==='exposure-therapy-ladder-for-anxiety'
+  ? {label:'NHS Every Mind Matters — Facing your fears',url:'https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/facing-your-fears/'}
+  : article.slug==='breathing-exercises-for-panic-and-anxiety'
+  ? {label:'NHS — Breathing exercises for stress',url:'https://www.nhs.uk/mental-health/self-help/guides-tools-and-activities/breathing-exercises-for-stress/'}
+  : {label:'NHS Every Mind Matters — Thought records',url:'https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/thought-record/'};
+ return {...article,title:article.seoTitle||article.title,readTime:`${Math.max(1,Math.ceil(words/200))} min read`,sources:article.sources?.length?article.sources:[source]};
+});
 
 export function getArticleBySlug(slug: string) {
   return articles.find((article) => article.slug === slug);

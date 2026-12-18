@@ -105,8 +105,9 @@ test("sitemap includes public guides and excludes private screens", () => {
   ]) {
     assert.ok(!sitemap.includes(path), `sitemap must exclude ${path}`);
   }
-  // Existing article dates are preserved.
-  assert.ok(sitemap.includes("<lastmod>2026-02-17T08:00:00.000Z</lastmod>"));
+  // Real edits update lastmod while original publication dates remain intact.
+  assert.ok(sitemap.includes("<lastmod>2026-12-18T12:00:00.000Z</lastmod>"));
+  assert.ok(readOut("articles/cbt-for-anxiety-step-by-step.html").includes("2026-02-17T08:00:00.000Z"));
 });
 
 test("robots.txt disallows private screens and API routes", () => {
