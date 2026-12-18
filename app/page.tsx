@@ -27,6 +27,7 @@ export const metadata: Metadata = {
 };
 
 const homeFaq = [
+  { question: "Which CBT tool should I start with?", answer: "Use a mood check-in to describe today, a thought journal to examine one worry, or care notes to prepare a question. Choose the tool that fits your next step; there is no required sequence." },
   { question: "Do I need an account?", answer: "No. Use the tools without signing in. Entries you save stay in this browser on your device." },
   { question: "What if I clear my browser data?", answer: "Clearing site data or losing your device can erase your entries. Keep an encrypted backup somewhere safe. You’ll need its password to restore it." },
   { question: "Is this a replacement for therapy?", answer: "No. These are educational self-help exercises, not diagnosis or treatment. A qualified professional can help you find the right support." },
@@ -171,15 +172,15 @@ export default function HomePage() {
             <div className="quiet-copy">
               <p className="eyebrow">Made for your everyday</p>
               <h2>Support for women.<br /><span>Through every season.</span></h2>
-              <p>Explore mood and cycle patterns, PMS overwhelm and life changes with CBT-informed reflections. Your experience leads the way.</p>
+              <p>Work towards a calmer mind with one small step you choose: a mood check-in, a thought journal or notes for a care conversation. Cycle reflections describe your experience without assuming hormones explain every feeling.</p>
               <Link href="/cbt/womens-wellbeing-and-cbt" className="quiet-link">Learn about CBT for women <ArrowUpRight size={17} aria-hidden="true" /></Link>
-              <p><Link href="/articles" className="quiet-link">Read mood and anxiety articles →</Link></p>
+              <p><Link href="/period-health" className="quiet-link">Period health facts and myths →</Link></p>
             </div>
             <div className="quiet-panel quiet-reflection">
               <Leaf className="quiet-feature-icon" size={28} aria-hidden="true" />
               <p className="quiet-reflection-prompt">A little space for what you’re carrying.</p>
               <p>Cycle reflections, perimenopause, postpartum and the everyday mental load.</p>
-              <Link href="/app?category=Women%2B" className="quiet-action">Explore women’s tools <span aria-hidden="true">→</span></Link>
+              <Link href="/app/cycle" className="quiet-action">Open your private cycle journal <span aria-hidden="true">→</span></Link>
             </div>
           </div>
         </section>
@@ -196,13 +197,24 @@ export default function HomePage() {
                 <summary>{item.question}<span aria-hidden="true">+</span></summary>
                 <p>{item.answer}</p>
               </details>)}
+              <details>
+                <summary>How do CBT-informed tools work?<span aria-hidden="true">+</span></summary>
+                <p>CBT means cognitive behavioural therapy. These exercises use ideas about the connections between thoughts, feelings and actions. For example, a thought journal separates what happened from a prediction such as “Everyone will think I failed,” then helps you consider a fairer response and a practical action.</p>
+                <p>A short app exercise is not the same as therapy with a qualified professional. It does not diagnose a condition, promise symptom relief or replace assessment of physical symptoms.</p>
+                <p>Read the <a href="https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/">NHS introduction to self-help CBT techniques</a> for background, or see <Link href="/about">how SereneMind content is written and sourced</Link>. The NHS does not endorse this app.</p>
+              </details>
+              <details>
+                <summary>Where can I find guides for my situation?<span aria-hidden="true">+</span></summary>
+                <p>The <Link href="/content-library">practical guide and worksheet library</Link> covers situations such as an <Link href="/articles/work-boundaries-an-after-hours-message">after-hours work message</Link>, <Link href="/articles/rest-guilt-feeling-guilty-after-saying-no">guilt after saying no</Link> and <Link href="/articles/sleep-wind-down-a-task-coming-to-mind-at-bedtime">remembering a task at bedtime</Link>. Each guide offers a concrete next step and a private worksheet you can adapt.</p>
+                <p>The <Link href="/period-health">period-health guides</Link> separate medical information from emotional support. Use appointment notes to prepare for a healthcare conversation; do not wait for an exercise or tracking pattern before seeking appropriate care.</p>
+              </details>
             </div>
           </div>
         </section>
 
         <section className="quiet-finish container-page">
           <h2>One small step is enough.</h2>
-          <Link href="/app" className="btn btn-primary">Find your starting point <ArrowUpRight size={17} aria-hidden="true" /></Link>
+          <Link href="/app" className="btn btn-primary">Open the free CBT toolkit <ArrowUpRight size={17} aria-hidden="true" /></Link>
         </section>
       </main>
       <Footer compact />

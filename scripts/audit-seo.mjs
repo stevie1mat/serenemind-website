@@ -12,6 +12,15 @@ for(const file of pages){
  const currentPath=file.slice(root.length+1).replace(/\.html$/,'')==='index'?'/':'/'+file.slice(root.length+1).replace(/\.html$/,'');
  graph.set(currentPath,new Set());
  const h1=(html.match(/<h1[\s>]/g)||[]).length;
+ if(!/<html[^>]*lang="[^"]+"/.test(html))issues.push(`${file}: missing document language`);
+ const appleTag=[...html.matchAll(/<link\b[^>]*>/g)].find(match=>/rel="apple-touch-icon"/.test(match[0]))?.[0];
+ const appleHref=appleTag?.match(/href="([^"]+)"/)?.[1];
+ if(!appleHref)issues.push(`${file}: missing Apple touch icon`);
+ else if(appleHref.startsWith('/')&&!existsSync(join(root,appleHref.split('?')[0])))issues.push(`${file}: missing Apple icon asset`);
+ if(!isPrivate&&canonical){
+  try{const parsed=new URL(canonical);if(parsed.origin!=='https://serenemindcbt.com'||parsed.pathname.replace(/\/$/,'')!==currentPath.replace(/\/$/,''))issues.push(`${file}: canonical does not match page URL`);}catch{issues.push(`${file}: invalid canonical URL`);}
+ }
+
  for(const [name,v] of Object.entries({title,description,canonical})){if(!v)issues.push(`${file}: missing ${name}`);}
  if(h1!==1)issues.push(`${file}: ${h1} H1 headings`);
  if(!isPrivate){for(const [kind,v,map] of [['title',title,titles],['description',description,descriptions]]){if(map.has(v))issues.push(`${file}: duplicate ${kind} with ${map.get(v)}`);map.set(v,file);}}

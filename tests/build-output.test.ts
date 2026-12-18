@@ -198,7 +198,7 @@ test("landing page includes privacy, backup, tools, women's wellness, limits and
   for (const text of [
     "Your progress", "stays yours.", "Support for women.", "Through every season.",
     "Backup &amp; restore", "Do I need an account?", "replacement for professional care",
-    "CBT designed for women", "Read mood and anxiety articles",
+    "CBT designed for women", "Period health facts and myths",
 
   ]) {
     assert.ok(home.includes(text), `landing page should include "${text}"`);
@@ -222,4 +222,17 @@ test("privacy policy covers local storage, backups, hosting logs, AI and communi
     assert.ok(privacy.includes(text), `privacy page should include "${text}"`);
   }
   assert.ok(!/we collect nothing/i.test(privacy));
+});
+
+
+test("landing reference fixes are rendered without changing its main headline",()=>{
+ const home=readOut('index.html');
+ assert.match(home,/A calmer mind/);
+ assert.match(home,/Work towards a calmer mind with one small step/);
+ assert.match(home,/rel="apple-touch-icon"/);
+ assert.ok(home.includes('href="/app/cycle"'));
+ assert.ok(home.includes('href="/period-health"'));
+ assert.ok(home.includes('href="/content-library"'));
+ assert.ok(home.includes('https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/'));
+ assert.ok(!home.includes('/app?category='));
 });
