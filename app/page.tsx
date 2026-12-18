@@ -3,6 +3,7 @@ import Link from "next/link";
 import { ArrowUpRight, Lock, KeyRound, Leaf } from "lucide-react";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import {ShareSite} from "@/components/landing/ShareSite";
 import { BreathingMoment } from "@/components/landing/BreathingMoment";
 import { WebappPreview } from "@/components/landing/WebappPreview";
 import { siteConfig } from "@/lib/site";
@@ -27,7 +28,6 @@ export const metadata: Metadata = {
 };
 
 const homeFaq = [
-  { question: "Which CBT tool should I start with?", answer: "Use a mood check-in to describe today, a thought journal to examine one worry, or care notes to prepare a question. Choose the tool that fits your next step; there is no required sequence." },
   { question: "Do I need an account?", answer: "No. Use the tools without signing in. Entries you save stay in this browser on your device." },
   { question: "What if I clear my browser data?", answer: "Clearing site data or losing your device can erase your entries. Keep an encrypted backup somewhere safe. You’ll need its password to restore it." },
   { question: "Is this a replacement for therapy?", answer: "No. These are educational self-help exercises, not diagnosis or treatment. A qualified professional can help you find the right support." },
@@ -121,7 +121,7 @@ export default function HomePage() {
             <div className="scenic-copy">
               <p className="eyebrow">CBT designed for women</p>
               <h1 className="hero-title" id="hero-heading">A calmer mind,<br /><span>one small step.</span></h1>
-              <p className="hero-lead">Free CBT tools for women navigating anxiety, overthinking and everyday overwhelm. Check in, track your mood and take one small step.</p>
+              <p className="hero-lead">Free CBT tools for women navigating anxiety, overthinking and period-related overwhelm. Check in, track your mood and take one small step.</p>
               <div className="button-row hero-actions">
                 <Link href="/app" className="btn btn-primary">Find your starting point <ArrowUpRight size={17} aria-hidden="true" /></Link>
               </div>
@@ -149,18 +149,47 @@ export default function HomePage() {
           </div>
         </section>
 
+        <section className="quiet-section period-section" id="period-health" aria-labelledby="period-heading">
+          <div className="container-page quiet-split">
+            <div className="quiet-copy">
+              <p className="eyebrow">Your period. Your experience.</p>
+              <h2 id="period-heading">Period health,<br /><span>without the guesswork.</span></h2>
+              <p>Find clear, sourced information on period pain, heavy or irregular bleeding, PMS and PMDD. Common symptoms can still deserve care; you do not need a perfect diary or a high app score to ask for help.</p>
+              <p>Our period guides separate health information from emotional support. A thought journal can help you put a worry into words, but it cannot diagnose a physical symptom or replace a healthcare conversation.</p>
+              <Link href="/period-health" className="quiet-link">Explore period health and myths <ArrowUpRight size={17} aria-hidden="true" /></Link>
+              <div className="period-reading" aria-label="Period-health reading">
+                <Link href="/articles/period-pain-when-to-get-help">Period pain &amp; when to seek help <span aria-hidden="true">↗</span></Link>
+                <Link href="/articles/period-changes-heavy-irregular-missed">Heavy, irregular or missed periods <span aria-hidden="true">↗</span></Link>
+                <Link href="/articles/pms-pmdd-difference-and-support">PMS &amp; PMDD: differences and support <span aria-hidden="true">↗</span></Link>
+                <Link href="/articles/period-myths-and-facts">Period myths &amp; the facts behind them <span aria-hidden="true">↗</span></Link>
+              </div>
+            </div>
+            <div className="quiet-panel quiet-reflection">
+              <Leaf className="quiet-feature-icon" size={28} aria-hidden="true" />
+              <h3>Notice your own pattern.</h3>
+              <p>Keep period dates, mood and everyday context together in a private cycle journal. Record what you actually feel rather than what a calendar predicts.</p>
+              <p>For example, note when discomfort interrupted work, what support you needed and which question you want to bring to an appointment. Leave uncertain details blank; a record is a conversation aid, not proof of a cause.</p>
+              <Link href="/app/cycle" className="quiet-action">Open your private cycle journal <span aria-hidden="true">→</span></Link>
+              <p><Link href="/app/care-notes" className="quiet-link">Prepare notes for an appointment →</Link></p>
+              <p className="quiet-note">For symptoms that are severe, worsening or disrupting your life, seek appropriate healthcare advice. Self-help should not delay care.</p>
+            </div>
+          </div>
+        </section>
+
         <section className="quiet-section" id="progress">
           <div className="container-page quiet-split">
             <div className="quiet-copy">
               <p className="eyebrow">Your space. Your pace.</p>
               <h2>Your progress<br /><span>stays yours.</span></h2>
               <p>Your entries stay in this browser. No account, no uploading your personal notes.</p>
+              <p>Personal progress tools save on this device. Standalone worksheets hold notes only in the open page unless you copy them. On a shared device, another person using the same unlocked browser may be able to see saved entries.</p>
               <Link href="/privacy" className="quiet-link">How we protect your privacy <ArrowUpRight size={17} aria-hidden="true" /></Link>
             </div>
             <div className="quiet-panel">
               <Lock className="quiet-feature-icon" size={28} aria-hidden="true" />
               <h3>A little peace of mind.</h3>
               <p>Keep a password-protected backup somewhere safe, so your progress can come with you.</p>
+              <p>Download an encrypted copy when you want to keep your notes, store its password separately and use restore when moving to another browser. There is no account-based recovery if your device data is lost.</p>
               <Link href="/app/backup" className="quiet-action"><KeyRound size={18} aria-hidden="true" /> Backup &amp; restore <span aria-hidden="true">→</span></Link>
               <p className="quiet-note">Clearing site data or losing your device can erase entries. We can’t recover a forgotten backup password.</p>
             </div>
@@ -170,17 +199,21 @@ export default function HomePage() {
         <section className="quiet-section" id="about-cbt">
           <div className="container-page quiet-split quiet-split-reverse">
             <div className="quiet-copy">
-              <p className="eyebrow">Made for your everyday</p>
-              <h2>Support for women.<br /><span>Through every season.</span></h2>
-              <p>Work towards a calmer mind with one small step you choose: a mood check-in, a thought journal or notes for a care conversation. Cycle reflections describe your experience without assuming hormones explain every feeling.</p>
-              <Link href="/cbt/womens-wellbeing-and-cbt" className="quiet-link">Learn about CBT for women <ArrowUpRight size={17} aria-hidden="true" /></Link>
-              <p><Link href="/period-health" className="quiet-link">Period health facts and myths →</Link></p>
+              <p className="eyebrow">Support for women. Through every season.</p>
+              <h2>One thought.<br /><span>A little more room.</span></h2>
+              <p>Work towards a calmer mind with one small step you choose. Use a mood check-in to describe today, a thought journal to examine one worry, or care notes to prepare a question.</p>
+              <p>CBT means cognitive behavioural therapy. These educational tools use ideas about the connections between thoughts, feelings and actions. The aim is a fairer perspective and a useful next step, rather than forcing yourself to feel positive.</p>
+              <Link href="/app/journal" className="quiet-link">Work through a thought privately <ArrowUpRight size={17} aria-hidden="true" /></Link>
+              <p><Link href="/content-library" className="quiet-link">Find a guide for your situation →</Link></p>
+              <p className="quiet-note">For background, read the <a href="https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/">NHS guide to self-help CBT techniques</a>. This app is not endorsed by the NHS and is not clinician-delivered therapy.</p>
             </div>
-            <div className="quiet-panel quiet-reflection">
-              <Leaf className="quiet-feature-icon" size={28} aria-hidden="true" />
-              <p className="quiet-reflection-prompt">A little space for what you’re carrying.</p>
-              <p>Cycle reflections, perimenopause, postpartum and the everyday mental load.</p>
-              <Link href="/app/cycle" className="quiet-action">Open your private cycle journal <span aria-hidden="true">→</span></Link>
+            <div className="quiet-panel thought-example">
+              <p className="eyebrow">A thought journal, in practice</p>
+              <h3>A late message.<br />A rush to reply.</h3>
+              <p>A work notification arrives and the thought follows: “If I do not answer tonight, I will seem unreliable.”</p>
+              <p>First check the facts: does the message give a deadline, and are you actually expected to be available? Then choose a practical response, such as clarifying timing or replying in your next agreed work period.</p>
+              <p>A balanced response can acknowledge a real problem. You do not need to keep writing until you feel calm. If you are repeating the same thought without new information, pause and choose practical support instead.</p>
+              <Link href="/articles/work-boundaries-an-after-hours-message" className="quiet-action">Read the worked example <span aria-hidden="true">→</span></Link>
             </div>
           </div>
         </section>
@@ -197,17 +230,6 @@ export default function HomePage() {
                 <summary>{item.question}<span aria-hidden="true">+</span></summary>
                 <p>{item.answer}</p>
               </details>)}
-              <details>
-                <summary>How do CBT-informed tools work?<span aria-hidden="true">+</span></summary>
-                <p>CBT means cognitive behavioural therapy. These exercises use ideas about the connections between thoughts, feelings and actions. For example, a thought journal separates what happened from a prediction such as “Everyone will think I failed,” then helps you consider a fairer response and a practical action.</p>
-                <p>A short app exercise is not the same as therapy with a qualified professional. It does not diagnose a condition, promise symptom relief or replace assessment of physical symptoms.</p>
-                <p>Read the <a href="https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/">NHS introduction to self-help CBT techniques</a> for background, or see <Link href="/about">how SereneMind content is written and sourced</Link>. The NHS does not endorse this app.</p>
-              </details>
-              <details>
-                <summary>Where can I find guides for my situation?<span aria-hidden="true">+</span></summary>
-                <p>The <Link href="/content-library">practical guide and worksheet library</Link> covers situations such as an <Link href="/articles/work-boundaries-an-after-hours-message">after-hours work message</Link>, <Link href="/articles/rest-guilt-feeling-guilty-after-saying-no">guilt after saying no</Link> and <Link href="/articles/sleep-wind-down-a-task-coming-to-mind-at-bedtime">remembering a task at bedtime</Link>. Each guide offers a concrete next step and a private worksheet you can adapt.</p>
-                <p>The <Link href="/period-health">period-health guides</Link> separate medical information from emotional support. Use appointment notes to prepare for a healthcare conversation; do not wait for an exercise or tracking pattern before seeking appropriate care.</p>
-              </details>
             </div>
           </div>
         </section>
@@ -215,6 +237,7 @@ export default function HomePage() {
         <section className="quiet-finish container-page">
           <h2>One small step is enough.</h2>
           <Link href="/app" className="btn btn-primary">Open the free CBT toolkit <ArrowUpRight size={17} aria-hidden="true" /></Link>
+          <ShareSite />
         </section>
       </main>
       <Footer compact />

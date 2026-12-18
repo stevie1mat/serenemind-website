@@ -15,7 +15,7 @@ The supplied screenshot reports a 78% on-page score: metadata 100%, page structu
 - Link directly to the cycle journal rather than a filtered-query URL where a direct destination meets the reader's need.
 - Add contextual links to the period-health hub, content library and specific relevant guides.
 - Link to authoritative CBT background with clear limits and no implied endorsement.
-- Keep supplemental explanations in accessible, server-rendered details elements so the visible layout stays calm.
+- Keep substantial explanation in the relevant visible section; reserve FAQs for short recurring questions.
 
 ## Reusable checklist for other pages
 
@@ -40,3 +40,14 @@ Sources: [Google helpful-content guidance](https://developers.google.com/search/
 ## Verification for this repair
 
 Production export succeeded. All 40 automated tests and ESLint passed. The shared export audit checked 626 HTML pages and 619 public sitemap URLs with zero issues, including the new icon, language and self-canonical checks. Sampled mobile checks at 390px and 320px showed no horizontal overflow with the additional explanation expanded. The calm hero layout and headline remain unchanged. A new third-party score is not implied by these local checks.
+
+## Further landing-page improvement
+
+Expanded the useful guidance with a concrete thought-record example, when to stop repeated reflection, the difference between saved progress and temporary worksheets, shared-device privacy and backup limits. The guidance is now integrated into visible period-health, thought-journal and privacy sections rather than added FAQ groups. Added a native sharing control with a copy-link fallback; it loads no third-party sharing plugin and does not upload personal notes.
+
+The prior 78% is not a target or an assertion that the changes made no difference. A new score must come from a fresh third-party crawl. Genuine backlinks remain external work; do not manufacture links or claim they were fixed by page-copy changes.
+
+
+## Visible section layout correction
+
+The homepage now names period-related overwhelm in its hero introduction. Immediately after the live check-in, a dedicated period-health section links to pain, bleeding changes, PMS/PMDD and myth guides, with a cycle-journal and appointment-note panel alongside it. The main CBT section explains the method and shows a concrete work-message reflection. The privacy section explains temporary versus saved notes and backup limitations. The three original FAQs remain; the additional FAQ groups were removed. This supersedes the earlier disclosure-based layout.

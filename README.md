@@ -4,6 +4,8 @@
 
 Free CBT tools in your browser. No account needed for personal tools. Save progress on your device and download an encrypted backup whenever you choose.
 
+[Use SereneMind CBT](https://serenemindcbt.com/) · [Browse period-health information](https://serenemindcbt.com/period-health)
+
 ## What is here
 
 - **Landing site** (`app/page.tsx`): privacy-first positioning, live webapp preview, progress/backup walkthrough, CBT categories, women's wellness tools, CBT self-help limits, privacy/backup FAQs, final CTA.
@@ -23,10 +25,10 @@ npm run dev          # http://localhost:3000
 ## Build, preview and checks
 
 ```bash
-npm run build        # static export to out/ (78 pages)
+npm run build        # static export to out/ (626 HTML pages)
 npm run typecheck    # tsc --noEmit
 npm run lint         # eslint .
-npm test             # 33 unit/static/build-output tests (run build first for build-output tests)
+npm test             # 40 unit/static/build-output tests (run build first for build-output tests)
 ```
 
 To preview the static export locally, serve `out/` with a static server that maps extensionless URLs to `.html` files (for example `npx serve out` or a small Node server). `npm run preview:cloudflare` runs `wrangler dev` against `out/` and the worker.

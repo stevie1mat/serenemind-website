@@ -198,7 +198,7 @@ test("landing page includes privacy, backup, tools, women's wellness, limits and
   for (const text of [
     "Your progress", "stays yours.", "Support for women.", "Through every season.",
     "Backup &amp; restore", "Do I need an account?", "replacement for professional care",
-    "CBT designed for women", "Period health facts and myths",
+    "CBT designed for women", "Period health,", "without the guesswork.",
 
   ]) {
     assert.ok(home.includes(text), `landing page should include "${text}"`);
@@ -231,6 +231,9 @@ test("landing reference fixes are rendered without changing its main headline",(
  assert.match(home,/Work towards a calmer mind with one small step/);
  assert.match(home,/rel="apple-touch-icon"/);
  assert.ok(home.includes('href="/app/cycle"'));
+ assert.ok(home.includes('id="period-health"'));
+ assert.ok(home.includes('A thought journal, in practice'));
+ assert.ok(!home.includes('More guidance on using the tools'));
  assert.ok(home.includes('href="/period-health"'));
  assert.ok(home.includes('href="/content-library"'));
  assert.ok(home.includes('https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/'));
