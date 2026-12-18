@@ -28,7 +28,6 @@ export async function generateMetadata({
     description: guide.description, keywords: guide.keywords,
     path: `/cbt/${guide.slug}`, type: "article",
     publishedTime: guide.publishedAt, modifiedTime: guide.updatedAt,
-    image: "/images/faq-garden.webp",
   });
 }
 
@@ -54,7 +53,7 @@ export default async function GuidePage({
     author: { "@type": "Organization", name: siteConfig.name, url: `${siteConfig.url}/about` },
     publisher: { "@type": "Organization", name: siteConfig.name, url: siteConfig.url },
     keywords: guide.keywords.join(", "),
-    image: `${siteConfig.url}/images/faq-garden.webp`,
+    image: `${siteConfig.url}/opengraph-image`,
     inLanguage: "en",
     isPartOf: { "@id": `${siteConfig.url}/#website` },
   };

@@ -12,7 +12,8 @@
     "deploy": "npm run build && wrangler deploy",
     "db:local": "wrangler d1 migrations apply DB --local",
     "db:remote": "wrangler d1 migrations apply DB --remote",
-    "test": "node --import tsx --test tests/*.test.ts"
+    "test": "node --import tsx --test tests/*.test.ts",
+    "preview:static": "node scripts/preview-export.mjs"
   },
   "dependencies": {
     "clsx": "^2.1.1",

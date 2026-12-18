@@ -31,7 +31,7 @@ npm run lint         # eslint .
 npm test             # 40 unit/static/build-output tests (run build first for build-output tests)
 ```
 
-To preview the static export locally, serve `out/` with a static server that maps extensionless URLs to `.html` files (for example `npx serve out` or a small Node server). `npm run preview:cloudflare` runs `wrangler dev` against `out/` and the worker.
+To preview the static export locally, run `npm run preview:static` (port 3001). For an isolated SEO build, use `SEO_EXPORT_DIR=.next-seo npm run preview:static`. The preview resolves extensionless article URLs before the matching Next.js RSC directories. `npm run preview:cloudflare` runs `wrangler dev` against `out/` and the worker.
 
 ## Privacy model
 

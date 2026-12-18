@@ -44,7 +44,7 @@ export async function generateMetadata({ params }: ArticlePageProps): Promise<Me
   return publicPageMetadata({
     title: article.seoTitle ?? article.title, description: article.description,
     keywords: article.keywords, path: `/articles/${article.slug}`,
-    image: article.imageSrc, type: "article", publishedTime: article.publishedAt, modifiedTime: article.updatedAt,
+    image: article.imageSrc.replace(/\.svg$/, ".png"), type: "article", publishedTime: article.publishedAt, modifiedTime: article.updatedAt,
   });
 }
 
@@ -79,7 +79,7 @@ export default async function ArticlePage({ params }: ArticlePageProps) {
     dateModified: article.updatedAt,
     author: { "@type": "Organization", name: siteConfig.name, url: `${siteConfig.url}/about` },
     publisher: { "@type": "Organization", name: siteConfig.name, url: siteConfig.url },
-    image: toAbsoluteUrl(article.imageSrc),
+    image: toAbsoluteUrl(article.imageSrc.replace(/\.svg$/, ".png")),
     keywords: article.keywords.join(", "),
     inLanguage: "en",
     isPartOf: { "@id": `${siteConfig.url}/#website` },

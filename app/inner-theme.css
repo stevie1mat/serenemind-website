@@ -33,11 +33,11 @@
   position:relative;
   isolation:isolate;
   padding:72px 0 64px;
-  background:linear-gradient(90deg,#fff7f9e8,#fff0f3b8),url('/images/faq-garden.webp') center 45%/cover;
+  background:linear-gradient(120deg,#fff7f9 15%,#fce8ef 100%);
   border:0;
 }
 .page-shell[data-scene=pond] .page-hero {
-  background-image:linear-gradient(90deg,#fff7f9ed,#fff0f3c4),url('/images/privacy-pond.webp');
+  background:linear-gradient(120deg,#fff7f9,#f9e9ef);
 }
 .page-shell .page-hero h1 { max-width:850px;font-size:clamp(38px,5vw,62px);line-height:1.12;margin:14px 0 24px; }
 .page-shell .page-hero p:not(.eyebrow):not(.small) { max-width:720px;font-size:18px;line-height:1.8;color:#795965; }
@@ -93,7 +93,7 @@
 .workspace-shell .workspace-main { padding:36px 0 56px; }
 .workspace-shell .dashboard-hero {
   padding:36px;gap:32px;border:0;border-radius:28px;
-  background:linear-gradient(90deg,#fff0f3ed,#fff0f3d9),url('/images/privacy-pond.webp') center/cover;
+  background:linear-gradient(120deg,#fff4f7,#f8e1ea);
 }
 .workspace-shell .dashboard-hero h1 { font-size:clamp(36px,4.4vw,54px);font-weight:400;line-height:1.15; }
 .workspace-shell .dashboard-hero-copy>p:not(.eyebrow) { font-size:18px;line-height:1.8; }
